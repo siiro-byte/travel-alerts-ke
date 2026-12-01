@@ -45,6 +45,9 @@ Added 1 December 2026. Links not yet checked; open each in a browser before firs
 | SADC | https://www.sadc.int/ | Southern African regional policy and cooperation |
 | COMESA | https://www.comesa.int/ | Eastern and Southern African trade and regional movement context |
 
+| ECCAS / CEEAC | https://www.ceeac-eccas.in/en | Central African integration, movement and transport policy; official site retrieved 1 December 2026 |
+| CEMAC | https://cemac.int/ | Central African common-market and movement policy; official site retrieved 1 December 2026 |
+
 Regional-body statements must be checked against the national authority responsible for implementation.
 
 ## Weather and natural-hazard sources (Africa and global)
@@ -71,7 +74,7 @@ For each country, identify and record the national meteorological service and th
 
 ## National authorities — pilot table (Africa)
 
-Added 1 December 2026 as a starting list for 12 countries across the five regions. **All links unchecked**: open each in a browser before first use and record the check date here. Disaster-management authorities and further countries are still to be added; for any country not listed, use the checklist below.
+Added 1 December 2026 as a starting list for 12 countries across four regions, subsequently extended to Central Africa. **Original pilot links unchecked unless explicitly noted**: open each in a browser before first use and record the check date here. Disaster-management authorities and further countries are still to be added; for any country not listed, use the checklist below.
 
 | Country | Region | National weather service | Civil aviation authority |
 |---|---|---|---|
@@ -87,8 +90,11 @@ Added 1 December 2026 as a starting list for 12 countries across the five region
 | Senegal | West | ANACIM (weather and civil aviation) https://www.anacim.sn/ | ANACIM (same body) |
 | South Africa | Southern | South African Weather Service https://www.weather.co.za/ | South African Civil Aviation Authority https://www.caa.co.za/ |
 | Mozambique | Southern | INAM https://www.inam.gov.mz/ | IACM https://www.iacm.gov.mz/ |
+| Cameroon | Central | Not yet verified | CCAA https://ccaa.aero/index.php/en/ (official site retrieved 1 December 2026) |
+| DR Congo | Central | Not yet verified | AAC/RDC https://www.aacrdc.org/website/ (official site retrieved 1 December 2026) |
+| Gabon | Central | Not yet verified | ANAC identified in ASSA-AC member directory; direct website retrieval failed, URL not yet verified |
 
-Central Africa has no row yet; add a priority country once chosen.
+Central Africa additions checked 1 December 2026 as indicated; remaining weather and authority links require verification.
 
 ## National authority discovery checklist
 
