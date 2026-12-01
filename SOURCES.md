@@ -23,6 +23,17 @@
 | Australian Smartraveller | https://www.smartraveller.gov.au/ | Country advisories and traveller guidance |
 | European Union consular protection information | https://consular-protection.ec.europa.eu/ | Consular protection guidance; verify country-specific entry rules with the competent authority |
 
+## African health, aviation and continental bodies
+
+Added 1 December 2026. Links not yet checked; open each in a browser before first use.
+
+| Source | Link | Use |
+|---|---|---|
+| Africa CDC | https://africacdc.org/ | Continental public-health alerts and outbreak updates; confirm entry measures with the national health authority |
+| AFRAA (African Airlines Association) | https://afraa.org/ | African airline industry information; not a substitute for airline or regulator confirmation |
+| ASECNA | https://www.asecna.aero/ | Air-navigation service for much of francophone Africa; airspace and air-traffic notices |
+| AFCAC (African Civil Aviation Commission) | https://au-afcac.org/ | Continental civil aviation policy; confirm operational status with the national authority |
+
 ## African regional bodies
 
 | Region / body | Link | Use |
@@ -58,6 +69,27 @@ Use the national meteorological service for the affected place as the primary au
 
 For each country, identify and record the national meteorological service and the disaster-management authority.
 
+## National authorities — pilot table (Africa)
+
+Added 1 December 2026 as a starting list for 12 countries across the five regions. **All links unchecked**: open each in a browser before first use and record the check date here. Disaster-management authorities and further countries are still to be added; for any country not listed, use the checklist below.
+
+| Country | Region | National weather service | Civil aviation authority |
+|---|---|---|---|
+| Kenya | East | Kenya Meteorological Department https://meteo.go.ke/ | Kenya Civil Aviation Authority https://www.kcaa.or.ke/ |
+| Tanzania | East | Tanzania Meteorological Authority https://www.meteo.go.tz/ | Tanzania Civil Aviation Authority https://www.tcaa.go.tz/ |
+| Uganda | East | Uganda National Meteorological Authority https://www.unma.go.ug/ | Uganda Civil Aviation Authority https://www.caa.go.ug/ |
+| Rwanda | East | Rwanda Meteorology Agency https://www.meteorwanda.gov.rw/ | Rwanda Civil Aviation Authority https://www.caa.gov.rw/ |
+| Ethiopia | East | Ethiopian Meteorology Institute https://www.ethiomet.gov.et/ | Ethiopian Civil Aviation Authority https://www.ecaa.gov.et/ |
+| Egypt | North | Egyptian Meteorological Authority https://ema.gov.eg/ | Egyptian Civil Aviation Authority https://www.civilaviation.gov.eg/ |
+| Morocco | North | Direction Générale de la Météorologie https://www.marocmeteo.ma/ | ONDA (airports operator) https://www.onda.ma/ |
+| Nigeria | West | Nigerian Meteorological Agency https://nimet.gov.ng/ | Nigerian Civil Aviation Authority https://ncaa.gov.ng/ |
+| Ghana | West | Ghana Meteorological Agency https://www.meteo.gov.gh/ | Ghana Civil Aviation Authority https://www.gcaa.com.gh/ |
+| Senegal | West | ANACIM (weather and civil aviation) https://www.anacim.sn/ | ANACIM (same body) |
+| South Africa | Southern | South African Weather Service https://www.weather.co.za/ | South African Civil Aviation Authority https://www.caa.co.za/ |
+| Mozambique | Southern | INAM https://www.inam.gov.mz/ | IACM https://www.iacm.gov.mz/ |
+
+Central Africa has no row yet; add a priority country once chosen.
+
 ## National authority discovery checklist
 
 For every country relevant to a candidate alert, identify and use the current official source for the specific subject:
@@ -83,6 +115,8 @@ Do not assume one ministry is authoritative for every subject. Record the exact 
 | Associated Press | https://apnews.com/hub/africa | Independent reporting and corroboration |
 | BBC News Africa | https://www.bbc.com/news/world/africa | Regional reporting and context |
 | Africanews | https://www.africanews.com/ | Pan-African reporting and discovery |
+| allAfrica | https://allafrica.com/ | Aggregated African news from many outlets; discovery only, trace each item to its original publisher |
+| The Africa Report | https://www.theafricareport.com/ | Pan-African political and business context |
 | Aviation Week | https://aviationweek.com/ | Aviation industry developments; verify operational claims with the airline, airport or regulator |
 
 Media reports help discover and corroborate developments. For legal restrictions, entry requirements and operational status, seek the responsible primary source.
@@ -132,20 +166,7 @@ For each source actually used in research, record:
 - Before any paid operation, disclose provider, purpose, data requested, estimated cost and maximum where known, currency and KES equivalent, and free alternatives; wait for specific approval.
 - Never bypass a provider credit limit or use another account to avoid a spending restriction.
 
-**Last registry structure review:** 11 November 2026. Individual source pages must be checked at the time of each research task.
+**Last registry structure review:** 1 December 2026. Individual source pages must be checked at the time of each research task.
 
-
-## Mandatory extra — Official, industry and legislative updates (29 November 2026)
-
-In every Travel Alerts.ke research session, including targeted searches and scheduled briefings, retain the existing Africa-first research priorities and add a distinct mandatory extra section titled “Official, industry and legislative updates”. Independently discover developments at original sources even when mainstream news has not covered them. For broad Africa research, cover East, West, North, Southern and Central Africa before global developments materially affecting travellers; for targeted research, apply the extra section to the requested geography/topic.
-
-Directly check relevant official notice pages, tourism ministries and boards, destination management organisations, travel and tour operator associations, hospitality associations, specialist travel publications, aviation/rail/maritime/road transport and labour unions, airlines and transport operators, immigration and border authorities, regulators, regional bodies (AU, EAC, ECOWAS, SADC, COMESA), UN Tourism and relevant international industry bodies (e.g. IATA, AFRAA, ATTA, WTTC, ITF). Independently check parliamentary proceedings, bills, official gazettes, enacted laws, regulations, ministerial circulars and relevant court decisions. Use direct page checks, domain-specific and multilingual searches, official feeds where accessible and official social accounts as leads; do not depend on general news indexing. Verify social leads against authoritative evidence. Do not claim persistent monitoring, feed coverage or page-change detection unless actually available and tested.
-
-Cover new visa and immigration requirements, border procedures, tourism taxes and fees, passenger rights, transport rules, park access, health entry requirements, industrial action, operational changes and positive travel opportunities. Distinguish proposed, passed, enacted and effective legislation; verify jurisdiction, affected travellers, effective date and transitional provisions where available. Never present a proposal as an operative requirement. An older law newly taking effect may qualify only when implementation is a verified material change within the preceding 24 hours EAT.
-
-Apply existing strict 24-hour EAT freshness, material-delta, verification, deduplication and zero-paid-API safeguards. For each qualifying extra item give event/announcement date, publication or material-update/check date (EAT), effective date where applicable, current status, confidence and practical proportionate traveller advice; place a Sources: line directly beneath the item linking the original notice and corroboration where needed. Do not duplicate main briefing items. If no qualifying developments are found, explicitly say so; distinguish checked sources with no new items from inaccessible or unchecked sources. Internally record source categories checked, coverage gaps and access failures. Never pad with stale items or imply exhaustive coverage.
-
-
-## Mandatory sector rule — Parks, conservancies and tourism operators: news–regulation cross-impact (29 November 2026)
-
-For every relevant research item involving national parks, game reserves, wildlife conservancies, safari businesses, tour operators, guides, lodges or wildlife tourism, perform a bidirectional news–regulation check. For news, identify applicable laws, gazettes, licences, park rules and policies; for regulatory developments, independently search for corresponding news, actual implementation, enforcement, disputes, industry and community responses and operational consequences. Check original legal instruments, amendments, commencement, exemptions, court orders and national/county/regional jurisdiction; consult park and wildlife authorities, tourism regulators, conservancy associations, operator associations, local communities and credible specialist and general media. Distinguish proposals, enacted and effective rules, challenges, suspensions and supersession; do not infer legal precedence or causal links without evidence. Compare dates and scope, explain how the news and regulation interact, identify confirmed versus potential effects on park access, fees, permits, bookings, routes, cancellations, safety and operator compliance, and record upcoming hearings or implementation deadlines. Cite both the news and governing instrument directly beneath each item; if either cannot be established, disclose the gap and do not invent a connection. Apply the existing 24-hour material-delta rule to fresh news, retain older operative rules as dated current references, and avoid repeating unchanged developments. Consult accessible private history before independent discovery; retain verified relationships only where approved storage exists. No automatic publication or paid calls.
+## Research rules
+The mandatory research rules (official, industry and legislative updates; parks and conservancies news–regulation check) live in [TRAVELALERTS_RESEARCH.md](https://github.com/siiro-byte/Chatgpt.-Md/blob/main/TRAVELALERTS_RESEARCH.md) in the Chatgpt.-Md repository. This file is a source directory only.
