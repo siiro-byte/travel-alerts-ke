@@ -45,7 +45,7 @@ Added 1 December 2026. Links not yet checked; open each in a browser before firs
 | SADC | https://www.sadc.int/ | Southern African regional policy and cooperation |
 | COMESA | https://www.comesa.int/ | Eastern and Southern African trade and regional movement context |
 
-| ECCAS / CEEAC | https://www.ceeac-eccas.in/en | Central African integration, movement and transport policy; official site retrieved 1 December 2026 |
+| ECCAS / CEEAC | https://ceeac-eccas.org/ | Central African integration, movement and transport policy; official site retrieved 1 December 2026 |
 | CEMAC | https://cemac.int/ | Central African common-market and movement policy; official site retrieved 1 December 2026 |
 
 Regional-body statements must be checked against the national authority responsible for implementation.
