@@ -51,12 +51,34 @@ Regional-body statements must be checked against the national authority responsi
 
 ## Middle East & maritime corridors
 
-Added 18 December 2026 to cover high-traffic Middle East aviation hubs and Red Sea/maritime transit corridors.
+Expanded 18 December 2026 to cover all **14 core Middle East countries** plus Red Sea/Gulf maritime corridors.
+
+### What we check in every Middle East country & corridor (`<24h` new or material deltas)
+
+1. **Airspace, NOTAMs & Aviation:** Airspace closures, missile/drone reroutings, airport suspensions (e.g., DXB, AUH, DOH, RUH, JED, MCT, KWI, BAH, AMM, BEY, TLV, BGW), airline cancellations, and regulator notices.
+2. **Maritime & Strait Corridors:** Red Sea, Bab el-Mandeb, Gulf of Aden, and Strait of Hormuz security advisories, vessel reroutings, and ferry/port disruptions.
+3. **Borders, Visas & Entry Rules:** Visa-on-arrival/e-visa updates, land-border closures, transit rules, and pilgrim/Umrah/Hajj entry requirements.
+4. **Safety & Security:** Conflict escalations, embassy/foreign-ministry alerts, curfews, protests, and security-zone advisories.
+5. **Weather & Natural Hazards:** Extreme heat warnings, sandstorms, flash floods, and earthquakes affecting flights or roads.
+
+### Full Middle East Registry (14 countries + maritime corridors)
 
 | Country / Corridor | Apify `regionLanguage` | Primary aviation, hub & maritime authorities | Official X handles to monitor / tag |
 |---|---|---|---|
 | United Arab Emirates (DXB / AUH) | `AE:ar` / `US:en` | GCAA https://www.gcaa.gov.ae/ | `@DXB`, `@emirates` |
 | Saudi Arabia (RUH / JED) | `SA:ar` / `US:en` | GACA https://gaca.gov.sa/ | `@GACA_KSA` |
+| Qatar (DOH) | `QA:ar` / `US:en` | Use checklist | Use checklist |
+| Oman (MCT) | `OM:ar` / `US:en` | Use checklist | Use checklist |
+| Kuwait (KWI) | `KW:ar` / `US:en` | Use checklist | Use checklist |
+| Bahrain (BAH) | `BH:ar` / `US:en` | Use checklist | Use checklist |
+| Jordan (AMM) | `JO:ar` / `US:en` | Use checklist | Use checklist |
+| Lebanon (BEY) | `LB:ar` / `US:en` | Use checklist | Use checklist |
+| Israel (TLV) | `IL:he` / `US:en` | Use checklist | Use checklist |
+| Palestine | `US:en` / `EG:ar` | Use checklist | Use checklist |
+| Iraq (BGW / EBL) | `IQ:ar` / `US:en` | Use checklist | Use checklist |
+| Iran (IKA) | `IR:fa` / `US:en` | Use checklist | Use checklist |
+| Syria (DAM) | `US:en` / `EG:ar` | Use checklist | Use checklist |
+| Yemen (ADE / SAH) | `US:en` / `SA:ar` | Use checklist | Use checklist |
 | Red Sea / Gulf of Aden (Maritime) | `US:en` / `GB:en` | UKMTO (United Kingdom Maritime Trade Operations) https://www.ukmto.org/ | `@UKMTO` |
 
 ## Europe — key hubs
