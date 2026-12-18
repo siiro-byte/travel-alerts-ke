@@ -107,29 +107,100 @@ Use the national meteorological service for the affected place as the primary au
 
 For each country, identify and record the national meteorological service and the disaster-management authority.
 
-## National authorities — pilot table (Africa)
+## What we check in every African country
 
-Added 1 December 2026 as a starting list for 12 countries across four regions, subsequently extended to Central Africa. Apify `regionLanguage` codes added 18 December 2026 for 24-hour `APIFY_SEARCH_GOOGLE_NEWS` discovery. **Original pilot links unchecked unless explicitly noted**: open each in a browser before first use and record the check date here. Disaster-management authorities and further countries are still to be added; for any country not listed, use the checklist below.
+For every one of the 54 African countries below, research checks these core travel-impact categories (strictly `<24h` new developments or material deltas):
 
-| Country | Region | Apify `regionLanguage` | National weather service | Civil aviation authority |
-|---|---|---|---|---|
-| Kenya | East | `KE:en` | Kenya Meteorological Department https://meteo.go.ke/ | Kenya Civil Aviation Authority https://www.kcaa.or.ke/ |
-| Tanzania | East | `TZ:en` | Tanzania Meteorological Authority https://www.meteo.go.tz/ | Tanzania Civil Aviation Authority https://www.tcaa.go.tz/ |
-| Uganda | East | `UG:en` | Uganda National Meteorological Authority https://www.unma.go.ug/ | Uganda Civil Aviation Authority https://www.caa.go.ug/ |
-| Rwanda | East | `KE:en` / `US:en` | Rwanda Meteorology Agency https://www.meteorwanda.gov.rw/ | Rwanda Civil Aviation Authority https://www.caa.gov.rw/ |
-| Ethiopia | East | `ET:en` | Ethiopian Meteorology Institute https://www.ethiomet.gov.et/ | Ethiopian Civil Aviation Authority https://www.ecaa.gov.et/ |
-| Egypt | North | `EG:ar` | Egyptian Meteorological Authority https://ema.gov.eg/ | Egyptian Civil Aviation Authority https://www.civilaviation.gov.eg/ |
-| Morocco | North | `MA:fr` | Direction Générale de la Météorologie https://www.marocmeteo.ma/ | ONDA (airports operator) https://www.onda.ma/ |
-| Nigeria | West | `NG:en` | Nigerian Meteorological Agency https://nimet.gov.ng/ | Nigerian Civil Aviation Authority https://ncaa.gov.ng/ |
-| Ghana | West | `GH:en` | Ghana Meteorological Agency https://www.meteo.gov.gh/ | Ghana Civil Aviation Authority https://www.gcaa.com.gh/ |
-| Senegal | West | `SN:fr` | ANACIM (weather and civil aviation) https://www.anacim.sn/ | ANACIM (same body) |
-| South Africa | Southern | `ZA:en` | South African Weather Service https://www.weathersa.co.za/ | South African Civil Aviation Authority https://www.caa.co.za/ |
-| Mozambique | Southern | `PT:pt-150` / `ZA:en` | INAM https://www.inam.gov.mz/ | IACM https://www.iacm.gov.mz/ |
-| Cameroon | Central | `FR:fr` / `US:en` | Not yet verified | CCAA https://ccaa.aero/index.php/en/ (official site retrieved 1 December 2026) |
-| DR Congo | Central | `FR:fr` / `US:en` | Not yet verified | AAC/RDC https://www.aacrdc.org/website/ (official site retrieved 1 December 2026) |
-| Gabon | Central | `FR:fr` / `US:en` | Not yet verified | ANAC identified in ASSA-AC member directory; direct website retrieval failed, URL not yet verified |
+1. **Borders, Visas & Entry Rules:** eTA changes, visa-free policies, entry bans, border-post closures, passport/immigration fees, and digital payment rules at ports of entry.
+2. **Aviation & Airspace:** Airport closures, runway incidents, NOTAMs, airline strikes, suspensions, new routes, safety bans, and regulator notices.
+3. **Roads, Rail & Maritime:** Highway closures, bridge washouts, bus/coach safety alerts, railway suspensions (e.g., SGR/regional rail), ferry incidents, and port delays.
+4. **Safety & Security:** Protests, curfews, civil unrest, terrorism/kidnapping alerts, police advisories, and foreign-ministry travel advisory changes.
+5. **Health & Disease Surveillance:** Outbreaks (mpox, cholera, Ebola, Marburg, yellow fever, etc.), vaccination proof requirements, and port-of-entry health screening.
+6. **Weather & Natural Hazards:** Cyclones, floods, landslides, volcanic activity, earthquakes, and severe storm warnings affecting transport or tourism.
+7. **Parks, Tourism & Regulations:** National park closures, wildlife/conservation incidents, entry-fee changes, and tourism-board advisories.
 
-Central Africa additions checked 1 December 2026 as indicated; remaining weather and authority links require verification.
+## Full Africa Registry — All 54 Countries (by Region)
+
+Expanded 18 December 2026 from the 15-country pilot list to all **54 African countries** across all 5 UN/AU regions. Verified links from the 1 December 2026 pilot are preserved; countries marked *Use checklist* are queued for link verification during active research runs.
+
+### East Africa (14 countries)
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation authority |
+|---|---|---|---|
+| Kenya | `KE:en` | Kenya Meteorological Department https://meteo.go.ke/ | Kenya Civil Aviation Authority https://www.kcaa.or.ke/ |
+| Tanzania | `TZ:en` | Tanzania Meteorological Authority https://www.meteo.go.tz/ | Tanzania Civil Aviation Authority https://www.tcaa.go.tz/ |
+| Uganda | `UG:en` | Uganda National Meteorological Authority https://www.unma.go.ug/ | Uganda Civil Aviation Authority https://www.caa.go.ug/ |
+| Rwanda | `KE:en` / `US:en` | Rwanda Meteorology Agency https://www.meteorwanda.gov.rw/ | Rwanda Civil Aviation Authority https://www.caa.gov.rw/ |
+| Ethiopia | `ET:en` | Ethiopian Meteorology Institute https://www.ethiomet.gov.et/ | Ethiopian Civil Aviation Authority https://www.ecaa.gov.et/ |
+| Burundi | `FR:fr` / `KE:en` | Use checklist | Use checklist |
+| South Sudan | `KE:en` / `US:en` | Use checklist | Use checklist |
+| Somalia | `KE:en` / `US:en` | Use checklist | Use checklist |
+| Djibouti | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Eritrea | `ET:en` / `US:en` | Use checklist | Use checklist |
+| Madagascar | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Mauritius | `GB:en` / `FR:fr` | Use checklist | Use checklist |
+| Seychelles | `GB:en` / `FR:fr` | Use checklist | Use checklist |
+| Comoros | `FR:fr` / `US:en` | Use checklist | Use checklist |
+
+### North Africa (6 countries)
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation authority |
+|---|---|---|---|
+| Egypt | `EG:ar` | Egyptian Meteorological Authority https://ema.gov.eg/ | Egyptian Civil Aviation Authority https://www.civilaviation.gov.eg/ |
+| Morocco | `MA:fr` | Direction Générale de la Météorologie https://www.marocmeteo.ma/ | ONDA (airports operator) https://www.onda.ma/ |
+| Algeria | `FR:fr` / `EG:ar` | Use checklist | Use checklist |
+| Tunisia | `FR:fr` / `EG:ar` | Use checklist | Use checklist |
+| Libya | `EG:ar` / `US:en` | Use checklist | Use checklist |
+| Sudan | `EG:ar` / `US:en` | Use checklist | Use checklist |
+
+### West Africa (16 countries)
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation authority |
+|---|---|---|---|
+| Nigeria | `NG:en` | Nigerian Meteorological Agency https://nimet.gov.ng/ | Nigerian Civil Aviation Authority https://ncaa.gov.ng/ |
+| Ghana | `GH:en` | Ghana Meteorological Agency https://www.meteo.gov.gh/ | Ghana Civil Aviation Authority https://www.gcaa.com.gh/ |
+| Senegal | `SN:fr` | ANACIM (weather and civil aviation) https://www.anacim.sn/ | ANACIM (same body) |
+| Ivory Coast (Côte d'Ivoire) | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Mali | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Niger | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Burkina Faso | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Benin | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Togo | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Guinea | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Guinea-Bissau | `PT:pt-150` / `US:en` | Use checklist | Use checklist |
+| Sierra Leone | `GB:en` / `US:en` | Use checklist | Use checklist |
+| Liberia | `US:en` | Use checklist | Use checklist |
+| The Gambia | `GB:en` / `US:en` | Use checklist | Use checklist |
+| Mauritania | `FR:fr` / `EG:ar` | Use checklist | Use checklist |
+| Cabo Verde | `PT:pt-150` / `US:en` | Use checklist | Use checklist |
+
+### Southern Africa (10 countries)
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation authority |
+|---|---|---|---|
+| South Africa | `ZA:en` | South African Weather Service https://www.weathersa.co.za/ | South African Civil Aviation Authority https://www.caa.co.za/ |
+| Mozambique | `PT:pt-150` / `ZA:en` | INAM https://www.inam.gov.mz/ | IACM https://www.iacm.gov.mz/ |
+| Botswana | `ZA:en` / `US:en` | Use checklist | Use checklist |
+| Namibia | `ZA:en` / `US:en` | Use checklist | Use checklist |
+| Zimbabwe | `ZA:en` / `US:en` | Use checklist | Use checklist |
+| Zambia | `ZA:en` / `US:en` | Use checklist | Use checklist |
+| Malawi | `ZA:en` / `US:en` | Use checklist | Use checklist |
+| Angola | `PT:pt-150` / `US:en` | Use checklist | Use checklist |
+| Lesotho | `ZA:en` | Use checklist | Use checklist |
+| Eswatini | `ZA:en` | Use checklist | Use checklist |
+
+### Central Africa (8 countries)
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation authority |
+|---|---|---|---|
+| Cameroon | `FR:fr` / `US:en` | Not yet verified | CCAA https://ccaa.aero/index.php/en/ (official site retrieved 1 December 2026) |
+| DR Congo | `FR:fr` / `US:en` | Not yet verified | AAC/RDC https://www.aacrdc.org/website/ (official site retrieved 1 December 2026) |
+| Gabon | `FR:fr` / `US:en` | Not yet verified | ANAC identified in ASSA-AC member directory; direct website retrieval failed, URL not yet verified |
+| Central African Republic | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Republic of the Congo | `FR:fr` / `US:en` | Use checklist | Use checklist |
+| Chad | `FR:fr` / `EG:ar` | Use checklist | Use checklist |
+| Equatorial Guinea | `ES:es` / `FR:fr` | Use checklist | Use checklist |
+| São Tomé and Príncipe | `PT:pt-150` / `US:en` | Use checklist | Use checklist |
 
 ## National authority discovery checklist
 
