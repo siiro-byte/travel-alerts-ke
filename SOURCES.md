@@ -59,6 +59,32 @@ Added 18 December 2026 to cover high-traffic Middle East aviation hubs and Red S
 | Saudi Arabia (RUH / JED) | `SA:ar` / `US:en` | GACA https://gaca.gov.sa/ | `@GACA_KSA` |
 | Red Sea / Gulf of Aden (Maritime) | `US:en` / `GB:en` | UKMTO (United Kingdom Maritime Trade Operations) https://www.ukmto.org/ | `@UKMTO` |
 
+## Europe — key hubs
+
+Added 18 December 2026 for high-traffic European aviation and rail corridors.
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & key transport authorities |
+|---|---|---|---|
+| United Kingdom | `GB:en` | Met Office https://www.metoffice.gov.uk/ | CAA https://www.caa.co.uk/ · Transport for London https://tfl.gov.uk/ · National Rail https://www.nationalrail.co.uk/ |
+| France | `FR:fr` | Météo-France https://meteofrance.com/ | DGAC https://www.ecologie.gouv.fr/direction-generale-laviation-civile-dgac · Paris Aéroport https://www.parisaeroport.fr/ · SNCF https://www.sncf.com/ |
+
+## North America — key hubs
+
+Added 18 December 2026 for transatlantic and North American aviation corridors.
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & border authorities |
+|---|---|---|---|
+| United States | `US:en` | National Weather Service https://www.weather.gov/ | FAA https://www.faa.gov/ · TSA https://www.tsa.gov/ · CBP https://www.cbp.gov/ |
+| Canada | `CA:en` / `CA:fr` | Environment and Climate Change Canada https://weather.gc.ca/ | Transport Canada https://tc.canada.ca/ · Nav Canada https://www.navcanada.ca/ |
+
+## South America — key hubs
+
+Added 18 December 2026 for South American aviation and labour-disruption corridors.
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & airport authorities |
+|---|---|---|---|
+| Argentina | `AR:es-419` | Servicio Meteorológico Nacional https://www.smn.gob.ar/ | ANAC Argentina https://www.argentina.gob.ar/anac · Aeropuertos Argentina https://www.aeropuertosargentina.com/ |
+
 ## Weather and natural-hazard sources (Africa and global)
 
 Use the national meteorological service for the affected place as the primary authority. The sources below are for corroboration and discovery; a warning, forecast or alert level is not proof of travel disruption. Links checked 22 November 2026: all load except JTWC, which blocks automated checks (open it in a browser). ReliefWeb returned a bot-check page to the automated check; open it in a browser too.
