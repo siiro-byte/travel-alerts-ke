@@ -1,0 +1,32 @@
+name: Zero-Cost RSS Poll (Travel Alerts.ke)
+
+on:
+  schedule:
+    # Runs daily at 06:00 EAT (03:00 UTC) and 18:00 EAT (15:00 UTC)
+    - cron: "0 3,15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  poll-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run zero-cost RSS poller
+        run: python3 scripts/poll_rss.py
+
+      - name: Upload 24h RSS digest artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: latest-rss-digest
+          path: latest_rss_digest.md
+          retention-days: 7
