@@ -114,6 +114,33 @@ Added 18 December 2026 to cover high-traffic Asia-Pacific transit hubs linking A
 | Philippines (MNL) | `PH:en` | Use checklist | Use checklist |
 | Vietnam (SGN / HAN) | `VN:vi` / `US:en` | Use checklist | Use checklist |
 
+## South Asia & Oceania
+
+Added 18 December 2026 to cover major South Asian and Oceania aviation, diaspora, and transit corridors connecting with Africa, the Middle East, and Asia-Pacific.
+
+### What we check in every South Asia & Oceania country (`<24h` new or material deltas)
+
+1. **Aviation, Airspace & Hub Disruptions:** Airport closures, fog/visibility disruptions, NOTAMs, airline strikes, suspensions, and delays across key hubs (`DEL`, `BOM`, `BLR`, `KHI`, `LHE`, `ISB`, `CMB`, `SYD`, `MEL`, `BNE`, `AKL`).
+2. **Weather, Cyclones & Natural Hazards:** Monsoon flooding, cyclones, heatwaves, bushfires, earthquakes, and volcanic ash advisories affecting flights, rail, or highways.
+3. **Borders, Visas & Biosecurity:** e-Visa/ETA updates, transit-visa changes, passport/immigration fees, and biosecurity/customs notices.
+4. **Rail, Ferry & Road Corridors:** Major rail disruptions, ferry cancellations, highway closures, and port delays.
+5. **Health & Safety Alerts:** Outbreak notices, port-of-entry health screenings, protests, curfews, and foreign-ministry travel advisories.
+
+### South Asia (3 key hubs)
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & key hub authorities |
+|---|---|---|---|
+| India (DEL / BOM / BLR) | `IN:en` | Use checklist | Use checklist |
+| Pakistan (KHI / LHE / ISB) | `PK:en` | Use checklist | Use checklist |
+| Sri Lanka (CMB) | `LK:en` / `US:en` | Use checklist | Use checklist |
+
+### Oceania (2 key hubs)
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & key hub authorities |
+|---|---|---|---|
+| Australia (SYD / MEL / BNE) | `AU:en` | Use checklist | Use checklist |
+| New Zealand (AKL) | `NZ:en` | Use checklist | Use checklist |
+
 ## Europe — key hubs
 
 Added 18 December 2026 for high-traffic European aviation and rail corridors.
