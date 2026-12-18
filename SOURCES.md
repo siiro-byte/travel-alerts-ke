@@ -81,6 +81,53 @@ Expanded 18 December 2026 to cover all **14 core Middle East countries** plus Re
 | Yemen (ADE / SAH) | `US:en` / `SA:ar` | Use checklist | Use checklist |
 | Red Sea / Gulf of Aden (Maritime) | `US:en` / `GB:en` | UKMTO (United Kingdom Maritime Trade Operations) https://www.ukmto.org/ | `@UKMTO` |
 
+## Far East (East & Southeast Asia), South Asia & Oceania
+
+Added 18 December 2026 to cover major Asia-Pacific aviation hubs, transit corridors connecting with Africa/Middle East, and natural-hazard zones.
+
+### What we check across Asia-Pacific (`<24h` new or material deltas)
+
+1. **Typhoons, Volcanic Ash & Seismic Alerts:** Tropical cyclones/typhoons, earthquakes, tsunamis, and volcanic-ash closures affecting major airports and coastal ferries.
+2. **Aviation & Airspace:** Hub suspensions (`SIN`, `BKK`, `HND`/`NRT`, `ICN`, `PEK`/`PVG`/`CAN`, `HKG`, `DEL`/`BOM`, `SYD`), airline strikes, and regulator notices.
+3. **Borders, Visas & Entry Rules:** Visa-free policy updates, digital arrival cards, e-visa changes, and transit-visa requirements.
+4. **Health & Weather:** Disease outbreaks, heatwaves, monsoon flooding, and severe haze/air-quality alerts affecting flights.
+
+### East Asia
+
+| Country / Territory | Apify `regionLanguage` | National weather / hazard service | Civil aviation & airport authorities |
+|---|---|---|---|
+| China (PEK / PVG / CAN) | `CN:zh-Hans` / `US:en` | Use checklist | Use checklist |
+| Japan (HND / NRT) | `JP:ja` / `US:en` | Use checklist | Use checklist |
+| South Korea (ICN) | `KR:ko` / `US:en` | Use checklist | Use checklist |
+| Hong Kong (HKG) | `HK:en` | Use checklist | Use checklist |
+| Taiwan (TPE) | `TW:zh-Hant` / `US:en` | Use checklist | Use checklist |
+
+### Southeast Asia
+
+| Country | Apify `regionLanguage` | National weather / hazard service | Civil aviation & airport authorities |
+|---|---|---|---|
+| Singapore (SIN) | `SG:en` | Use checklist | Use checklist |
+| Thailand (BKK / HKT) | `TH:th` / `US:en` | Use checklist | Use checklist |
+| Malaysia (KUL) | `MY:en` | Use checklist | Use checklist |
+| Indonesia (CGK / DPS) | `ID:id` / `US:en` | Use checklist | Use checklist |
+| Philippines (MNL) | `PH:en` | Use checklist | Use checklist |
+| Vietnam (HAN / SGN) | `VN:vi` / `US:en` | Use checklist | Use checklist |
+
+### South Asia
+
+| Country | Apify `regionLanguage` | National weather / hazard service | Civil aviation & airport authorities |
+|---|---|---|---|
+| India (DEL / BOM) | `IN:en` | Use checklist | Use checklist |
+| Pakistan (KHI / LHE / ISB) | `PK:en` | Use checklist | Use checklist |
+| Sri Lanka (CMB) | `LK:en` | Use checklist | Use checklist |
+
+### Oceania
+
+| Country | Apify `regionLanguage` | National weather / hazard service | Civil aviation & airport authorities |
+|---|---|---|---|
+| Australia (SYD / MEL) | `AU:en` | Use checklist | Use checklist |
+| New Zealand (AKL) | `NZ:en` | Use checklist | Use checklist |
+
 ## Europe — key hubs
 
 Added 18 December 2026 for high-traffic European aviation and rail corridors.
