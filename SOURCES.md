@@ -44,11 +44,20 @@ Added 1 December 2026. Links not yet checked; open each in a browser before firs
 | ECOWAS | https://www.ecowas.int/ | West African regional policy and movement developments |
 | SADC | https://www.sadc.int/ | Southern African regional policy and cooperation |
 | COMESA | https://www.comesa.int/ | Eastern and Southern African trade and regional movement context |
-
 | ECCAS / CEEAC | https://ceeac-eccas.org/ | Central African integration, movement and transport policy; official site retrieved 1 December 2026 |
 | CEMAC | https://cemac.int/ | Central African common-market and movement policy; official site retrieved 1 December 2026 |
 
 Regional-body statements must be checked against the national authority responsible for implementation.
+
+## Middle East & maritime corridors
+
+Added 18 December 2026 to cover high-traffic Middle East aviation hubs and Red Sea/maritime transit corridors.
+
+| Country / Corridor | Apify `regionLanguage` | Primary aviation, hub & maritime authorities | Official X handles to monitor / tag |
+|---|---|---|---|
+| United Arab Emirates (DXB / AUH) | `AE:ar` / `US:en` | GCAA https://www.gcaa.gov.ae/ | `@DXB`, `@emirates` |
+| Saudi Arabia (RUH / JED) | `SA:ar` / `US:en` | GACA https://gaca.gov.sa/ | `@GACA_KSA` |
+| Red Sea / Gulf of Aden (Maritime) | `US:en` / `GB:en` | UKMTO (United Kingdom Maritime Trade Operations) https://www.ukmto.org/ | `@UKMTO` |
 
 ## Weather and natural-hazard sources (Africa and global)
 
@@ -57,7 +66,7 @@ Use the national meteorological service for the affected place as the primary au
 | Source | Link | Use |
 |---|---|---|
 | WMO severe-weather warnings | https://severeweather.wmo.int/ | Official national warnings gathered worldwide; confirm with the issuing national service |
-| WMO Regional Climate Centres | https://wmo.int/activities/csis/rcc | Directory of regional climate centres, including those serving Africa |
+| WMO Regional Climate Centres | https://wmo.int/activities/csis/rcc | Directory of regional climate centers, including those serving Africa |
 | ACMAD | https://acmad.org/ | Continental Africa weather and climate watch; early warning on drought, tropical cyclones and extreme events |
 | ICPAC (IGAD) | https://www.icpac.net/ | Climate forecasts and early warning for the Greater Horn of Africa |
 | SADC Climate Services Centre | https://www.sadc.int/services-and-centres/climate-services-centre | Southern Africa climate and outlook products |
@@ -74,25 +83,25 @@ For each country, identify and record the national meteorological service and th
 
 ## National authorities — pilot table (Africa)
 
-Added 1 December 2026 as a starting list for 12 countries across four regions, subsequently extended to Central Africa. **Original pilot links unchecked unless explicitly noted**: open each in a browser before first use and record the check date here. Disaster-management authorities and further countries are still to be added; for any country not listed, use the checklist below.
+Added 1 December 2026 as a starting list for 12 countries across four regions, subsequently extended to Central Africa. Apify `regionLanguage` codes added 18 December 2026 for 24-hour `APIFY_SEARCH_GOOGLE_NEWS` discovery. **Original pilot links unchecked unless explicitly noted**: open each in a browser before first use and record the check date here. Disaster-management authorities and further countries are still to be added; for any country not listed, use the checklist below.
 
-| Country | Region | National weather service | Civil aviation authority |
-|---|---|---|---|
-| Kenya | East | Kenya Meteorological Department https://meteo.go.ke/ | Kenya Civil Aviation Authority https://www.kcaa.or.ke/ |
-| Tanzania | East | Tanzania Meteorological Authority https://www.meteo.go.tz/ | Tanzania Civil Aviation Authority https://www.tcaa.go.tz/ |
-| Uganda | East | Uganda National Meteorological Authority https://www.unma.go.ug/ | Uganda Civil Aviation Authority https://www.caa.go.ug/ |
-| Rwanda | East | Rwanda Meteorology Agency https://www.meteorwanda.gov.rw/ | Rwanda Civil Aviation Authority https://www.caa.gov.rw/ |
-| Ethiopia | East | Ethiopian Meteorology Institute https://www.ethiomet.gov.et/ | Ethiopian Civil Aviation Authority https://www.ecaa.gov.et/ |
-| Egypt | North | Egyptian Meteorological Authority https://ema.gov.eg/ | Egyptian Civil Aviation Authority https://www.civilaviation.gov.eg/ |
-| Morocco | North | Direction Générale de la Météorologie https://www.marocmeteo.ma/ | ONDA (airports operator) https://www.onda.ma/ |
-| Nigeria | West | Nigerian Meteorological Agency https://nimet.gov.ng/ | Nigerian Civil Aviation Authority https://ncaa.gov.ng/ |
-| Ghana | West | Ghana Meteorological Agency https://www.meteo.gov.gh/ | Ghana Civil Aviation Authority https://www.gcaa.com.gh/ |
-| Senegal | West | ANACIM (weather and civil aviation) https://www.anacim.sn/ | ANACIM (same body) |
-| South Africa | Southern | South African Weather Service https://www.weather.co.za/ | South African Civil Aviation Authority https://www.caa.co.za/ |
-| Mozambique | Southern | INAM https://www.inam.gov.mz/ | IACM https://www.iacm.gov.mz/ |
-| Cameroon | Central | Not yet verified | CCAA https://ccaa.aero/index.php/en/ (official site retrieved 1 December 2026) |
-| DR Congo | Central | Not yet verified | AAC/RDC https://www.aacrdc.org/website/ (official site retrieved 1 December 2026) |
-| Gabon | Central | Not yet verified | ANAC identified in ASSA-AC member directory; direct website retrieval failed, URL not yet verified |
+| Country | Region | Apify `regionLanguage` | National weather service | Civil aviation authority |
+|---|---|---|---|---|
+| Kenya | East | `KE:en` | Kenya Meteorological Department https://meteo.go.ke/ | Kenya Civil Aviation Authority https://www.kcaa.or.ke/ |
+| Tanzania | East | `TZ:en` | Tanzania Meteorological Authority https://www.meteo.go.tz/ | Tanzania Civil Aviation Authority https://www.tcaa.go.tz/ |
+| Uganda | East | `UG:en` | Uganda National Meteorological Authority https://www.unma.go.ug/ | Uganda Civil Aviation Authority https://www.caa.go.ug/ |
+| Rwanda | East | `KE:en` / `US:en` | Rwanda Meteorology Agency https://www.meteorwanda.gov.rw/ | Rwanda Civil Aviation Authority https://www.caa.gov.rw/ |
+| Ethiopia | East | `ET:en` | Ethiopian Meteorology Institute https://www.ethiomet.gov.et/ | Ethiopian Civil Aviation Authority https://www.ecaa.gov.et/ |
+| Egypt | North | `EG:ar` | Egyptian Meteorological Authority https://ema.gov.eg/ | Egyptian Civil Aviation Authority https://www.civilaviation.gov.eg/ |
+| Morocco | North | `MA:fr` | Direction Générale de la Météorologie https://www.marocmeteo.ma/ | ONDA (airports operator) https://www.onda.ma/ |
+| Nigeria | West | `NG:en` | Nigerian Meteorological Agency https://nimet.gov.ng/ | Nigerian Civil Aviation Authority https://ncaa.gov.ng/ |
+| Ghana | West | `GH:en` | Ghana Meteorological Agency https://www.meteo.gov.gh/ | Ghana Civil Aviation Authority https://www.gcaa.com.gh/ |
+| Senegal | West | `SN:fr` | ANACIM (weather and civil aviation) https://www.anacim.sn/ | ANACIM (same body) |
+| South Africa | Southern | `ZA:en` | South African Weather Service https://www.weathersa.co.za/ | South African Civil Aviation Authority https://www.caa.co.za/ |
+| Mozambique | Southern | `PT:pt-150` / `ZA:en` | INAM https://www.inam.gov.mz/ | IACM https://www.iacm.gov.mz/ |
+| Cameroon | Central | `FR:fr` / `US:en` | Not yet verified | CCAA https://ccaa.aero/index.php/en/ (official site retrieved 1 December 2026) |
+| DR Congo | Central | `FR:fr` / `US:en` | Not yet verified | AAC/RDC https://www.aacrdc.org/website/ (official site retrieved 1 December 2026) |
+| Gabon | Central | `FR:fr` / `US:en` | Not yet verified | ANAC identified in ASSA-AC member directory; direct website retrieval failed, URL not yet verified |
 
 Central Africa additions checked 1 December 2026 as indicated; remaining weather and authority links require verification.
 
@@ -172,7 +181,7 @@ For each source actually used in research, record:
 - Before any paid operation, disclose provider, purpose, data requested, estimated cost and maximum where known, currency and KES equivalent, and free alternatives; wait for specific approval.
 - Never bypass a provider credit limit or use another account to avoid a spending restriction.
 
-**Last registry structure review:** 1 December 2026. Individual source pages must be checked at the time of each research task.
+**Last registry structure review:** 18 December 2026. Individual source pages must be checked at the time of each research task.
 
 ## Research rules
-The mandatory research rules (official, industry and legislative updates; parks and conservancies news–regulation check) live in [TRAVELALERTS_RESEARCH.md](https://github.com/siiro-byte/Chatgpt.-Md/blob/main/TRAVELALERTS_RESEARCH.md) in the Chatgpt.-Md repository. This file is a source directory only.
+The mandatory research rules (official, industry and legislative updates; parks and conservancies news—regulation check) live in [TRAVELALERTS_RESEARCH.md](https://github.com/siiro-byte/Chatgpt.-Md/blob/main/TRAVELALERTS_RESEARCH.md) in the Chatgpt.-Md repository. This file is a source directory only.
