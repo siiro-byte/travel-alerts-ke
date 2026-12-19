@@ -60,26 +60,27 @@ Expanded 18 December 2026 to cover all **14 core Middle East countries** plus Re
 3. **Borders, Visas & Entry Rules:** Visa-on-arrival/e-visa updates, land-border closures, transit rules, and pilgrim/Umrah/Hajj entry requirements.
 4. **Safety & Security:** Conflict escalations, embassy/foreign-ministry alerts, curfews, protests, and security-zone advisories.
 5. **Weather & Natural Hazards:** Extreme heat warnings, sandstorms, flash floods, and earthquakes affecting flights or roads.
+6. **Roads, Rail, Airport-Access & Traffic Notices:** Major highway/expressway closures, cross-border road disruptions, rail suspensions, airport-access road blockages, and traffic-police diversion notices (search English + local-language terms).
 
 ### Full Middle East Registry (14 countries + maritime corridors)
 
-| Country / Corridor | Apify `regionLanguage` | Primary aviation, hub & maritime authorities | Official X handles to monitor / tag |
-|---|---|---|---|
-| United Arab Emirates (DXB / AUH) | `AE:ar` / `US:en` | GCAA https://www.gcaa.gov.ae/ | `@DXB`, `@emirates` |
-| Saudi Arabia (RUH / JED) | `SA:ar` / `US:en` | GACA https://gaca.gov.sa/ | `@GACA_KSA` |
-| Qatar (DOH) | `QA:ar` / `US:en` | Use checklist | Use checklist |
-| Oman (MCT) | `OM:ar` / `US:en` | Use checklist | Use checklist |
-| Kuwait (KWI) | `KW:ar` / `US:en` | Use checklist | Use checklist |
-| Bahrain (BAH) | `BH:ar` / `US:en` | Use checklist | Use checklist |
-| Jordan (AMM) | `JO:ar` / `US:en` | Use checklist | Use checklist |
-| Lebanon (BEY) | `LB:ar` / `US:en` | Use checklist | Use checklist |
-| Israel (TLV) | `IL:he` / `US:en` | Use checklist | Use checklist |
-| Palestine | `US:en` / `EG:ar` | Use checklist | Use checklist |
-| Iraq (BGW / EBL) | `IQ:ar` / `US:en` | Use checklist | Use checklist |
-| Iran (IKA) | `IR:fa` / `US:en` | Use checklist | Use checklist |
-| Syria (DAM) | `US:en` / `EG:ar` | Use checklist | Use checklist |
-| Yemen (ADE / SAH) | `US:en` / `SA:ar` | Use checklist | Use checklist |
-| Red Sea / Gulf of Aden (Maritime) | `US:en` / `GB:en` | UKMTO (United Kingdom Maritime Trade Operations) https://www.ukmto.org/ | `@UKMTO` |
+| Country / Corridor | Apify `regionLanguage` | Primary aviation, hub & maritime authorities | Official X handles to monitor / tag | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|
+| United Arab Emirates (DXB / AUH) | `AE:ar` / `US:en` | GCAA https://www.gcaa.gov.ae/ | `@DXB`, `@emirates` | Use checklist (pending verification) | Use checklist (pending verification) |
+| Saudi Arabia (RUH / JED) | `SA:ar` / `US:en` | GACA https://gaca.gov.sa/ | `@GACA_KSA` | Use checklist (pending verification) | Use checklist (pending verification) |
+| Qatar (DOH) | `QA:ar` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Oman (MCT) | `OM:ar` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Kuwait (KWI) | `KW:ar` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Bahrain (BAH) | `BH:ar` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Jordan (AMM) | `JO:ar` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Lebanon (BEY) | `LB:ar` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Israel (TLV) | `IL:he` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Palestine | `US:en` / `EG:ar` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Iraq (BGW / EBL) | `IQ:ar` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Iran (IKA) | `IR:fa` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Syria (DAM) | `US:en` / `EG:ar` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Yemen (ADE / SAH) | `US:en` / `SA:ar` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Red Sea / Gulf of Aden (Maritime) | `US:en` / `GB:en` | UKMTO (United Kingdom Maritime Trade Operations) https://www.ukmto.org/ | `@UKMTO` | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ## Far East — East Asia & Southeast Asia
 
@@ -90,29 +91,29 @@ Added 18 December 2026 to cover high-traffic Asia-Pacific transit hubs linking A
 1. **Aviation, Airspace & Hub Disruptions:** Airport closures, runway incidents, NOTAMs, airline strikes, suspensions, and delays across major transit hubs (`PEK`, `PVG`, `CAN`, `HND`, `NRT`, `ICN`, `HKG`, `TPE`, `SIN`, `BKK`, `KUL`, `CGK`, `DPS`, `MNL`, `SGN`, `HAN`).
 2. **Typhoons, Seismic & Volcanic Hazards:** Typhoon warnings, earthquakes, tsunami alerts, volcanic ash advisories affecting flights, and severe flooding disrupting airports, rail, or ferries.
 3. **Borders, Visas & Transit Rules:** Visa-free policy changes, digital arrival cards, transit-visa rules, e-visa updates, and customs/immigration notices.
-4. **Rail, Ferry & Maritime Corridors:** High-speed rail suspensions, ferry cancellations/incidents, port disruptions, and Strait of Malacca / South China Sea maritime advisories.
+4. **Roads, Rail, Ferry & Maritime Corridors:** Major highway/expressway closures, airport-access road blockages, traffic-police diversions, high-speed rail suspensions, ferry cancellations/incidents, port disruptions, and Strait of Malacca / South China Sea maritime advisories (search English + local-language terms).
 5. **Health & Safety Alerts:** Outbreak notices, port-of-entry health screenings, civil unrest, protests, and foreign-ministry travel advisories.
 
 ### East Asia (5 key hubs)
 
-| Country / Territory | Apify `regionLanguage` | National weather service | Civil aviation & key hub authorities |
-|---|---|---|---|
-| China (PEK / PVG / CAN) | `CN:zh-Hans` / `US:en` | Use checklist | Use checklist |
-| Japan (HND / NRT) | `JP:ja` / `US:en` | Use checklist | Use checklist |
-| South Korea (ICN) | `KR:ko` / `US:en` | Use checklist | Use checklist |
-| Hong Kong (HKG) | `HK:en` | Use checklist | Use checklist |
-| Taiwan (TPE) | `TW:zh-Hant` / `US:en` | Use checklist | Use checklist |
+| Country / Territory | Apify `regionLanguage` | National weather service | Civil aviation & key hub authorities | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|
+| China (PEK / PVG / CAN) | `CN:zh-Hans` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Japan (HND / NRT) | `JP:ja` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| South Korea (ICN) | `KR:ko` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Hong Kong (HKG) | `HK:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Taiwan (TPE) | `TW:zh-Hant` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ### Southeast Asia (6 key hubs)
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation & key hub authorities |
-|---|---|---|---|
-| Singapore (SIN) | `SG:en` | Use checklist | Use checklist |
-| Thailand (BKK) | `TH:th` / `US:en` | Use checklist | Use checklist |
-| Malaysia (KUL) | `MY:en` | Use checklist | Use checklist |
-| Indonesia (CGK / DPS) | `ID:id` / `US:en` | Use checklist | Use checklist |
-| Philippines (MNL) | `PH:en` | Use checklist | Use checklist |
-| Vietnam (SGN / HAN) | `VN:vi` / `US:en` | Use checklist | Use checklist |
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & key hub authorities | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|
+| Singapore (SIN) | `SG:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Thailand (BKK) | `TH:th` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Malaysia (KUL) | `MY:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Indonesia (CGK / DPS) | `ID:id` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Philippines (MNL) | `PH:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Vietnam (SGN / HAN) | `VN:vi` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ## South Asia & Oceania
 
@@ -123,23 +124,23 @@ Added 18 December 2026 to cover major South Asian and Oceania aviation, diaspora
 1. **Aviation, Airspace & Hub Disruptions:** Airport closures, fog/visibility disruptions, NOTAMs, airline strikes, suspensions, and delays across key hubs (`DEL`, `BOM`, `BLR`, `KHI`, `LHE`, `ISB`, `CMB`, `SYD`, `MEL`, `BNE`, `AKL`).
 2. **Weather, Cyclones & Natural Hazards:** Monsoon flooding, cyclones, heatwaves, bushfires, earthquakes, and volcanic ash advisories affecting flights, rail, or highways.
 3. **Borders, Visas & Biosecurity:** e-Visa/ETA updates, transit-visa changes, passport/immigration fees, and biosecurity/customs notices.
-4. **Rail, Ferry & Road Corridors:** Major rail disruptions, ferry cancellations, highway closures, and port delays.
+4. **Roads, Rail, Ferry & Airport-Access Corridors:** Named highway/expressway closures, airport-access blockages, traffic-police diversion notices, major rail disruptions, ferry cancellations, and port delays (search English + local-language terms).
 5. **Health & Safety Alerts:** Outbreak notices, port-of-entry health screenings, protests, curfews, and foreign-ministry travel advisories.
 
 ### South Asia (3 key hubs)
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation & key hub authorities |
-|---|---|---|---|
-| India (DEL / BOM / BLR) | `IN:en` | Use checklist | Use checklist |
-| Pakistan (KHI / LHE / ISB) | `PK:en` | Use checklist | Use checklist |
-| Sri Lanka (CMB) | `LK:en` / `US:en` | Use checklist | Use checklist |
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & key hub authorities | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|
+| India (DEL / BOM / BLR) | `IN:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Pakistan (KHI / LHE / ISB) | `PK:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Sri Lanka (CMB) | `LK:en` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ### Oceania (2 key hubs)
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation & key hub authorities |
-|---|---|---|---|
-| Australia (SYD / MEL / BNE) | `AU:en` | Use checklist | Use checklist |
-| New Zealand (AKL) | `NZ:en` | Use checklist | Use checklist |
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & key hub authorities | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|
+| Australia (SYD / MEL / BNE) | `AU:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| New Zealand (AKL) | `NZ:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ## Europe — key hubs
 
@@ -150,16 +151,17 @@ Expanded 18 December 2026 for high-traffic European aviation, rail, and Euro-Afr
 2. **Airspace, Weather & Natural Hazards:** Winter storms, fog/snow closures, volcanic ash, wildfires, and flooding affecting flights or rail.
 3. **Borders & Entry Rules:** Schengen/EES/ETIAS updates, UK ETA changes, and passport/border-control delays.
 4. **Safety & Security:** Protests, civil unrest, security incidents, and foreign-ministry advisories.
+5. **Roads, Highways, Airport-Access & Traffic Notices:** Motorway/tunnel/cross-border road closures, roadblock protests, major crashes closing named corridors, airport-access blockages, and traffic-police diversion notices (search English + local-language terms).
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation & key transport authorities |
-|---|---|---|---|
-| United Kingdom | `GB:en` | Met Office https://www.metoffice.gov.uk/ | CAA https://www.caa.co.uk/ · Transport for London https://tfl.gov.uk/ · National Rail https://www.nationalrail.co.uk/ |
-| France | `FR:fr` | Météo-France https://meteofrance.com/ | DGAC https://www.ecologie.gouv.fr/direction-generale-laviation-civile-dgac · Paris Aéroport https://www.parisaeroport.fr/ · SNCF https://www.sncf.com/ |
-| Germany (FRA / MUC) | `DE:de` / `US:en` | Use checklist | Use checklist |
-| Netherlands (AMS) | `NL:nl` / `US:en` | Use checklist | Use checklist |
-| Turkey (IST) | `TR:tr` / `US:en` | Use checklist | Use checklist |
-| Spain (MAD / BCN) | `ES:es` / `US:en` | Use checklist | Use checklist |
-| Italy (FCO / MXP) | `IT:it` / `US:en` | Use checklist | Use checklist |
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & key transport authorities | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|
+| United Kingdom | `GB:en` | Met Office https://www.metoffice.gov.uk/ | CAA https://www.caa.co.uk/ · Transport for London https://tfl.gov.uk/ · National Rail https://www.nationalrail.co.uk/ | Use checklist (pending verification) | Use checklist (pending verification) |
+| France | `FR:fr` | Météo-France https://meteofrance.com/ | DGAC https://www.ecologie.gouv.fr/direction-generale-laviation-civile-dgac · Paris Aéroport https://www.parisaeroport.fr/ · SNCF https://www.sncf.com/ | Use checklist (pending verification) | Use checklist (pending verification) |
+| Germany (FRA / MUC) | `DE:de` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Netherlands (AMS) | `NL:nl` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Turkey (IST) | `TR:tr` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Spain (MAD / BCN) | `ES:es` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Italy (FCO / MXP) | `IT:it` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ## North America — key hubs
 
@@ -169,23 +171,30 @@ Added 18 December 2026 for transatlantic and North American aviation corridors.
 1. **Aviation, ATC & Strikes:** Airport ground stops, ATC delays, pilot/crew strikes, airline suspensions, and customs/TSA bottlenecks.
 2. **Weather & Natural Hazards:** Hurricanes, blizzards, wildfires, earthquakes, and severe storm warnings closing airports or highways.
 3. **Borders & Visas:** CBP/ESTA/eTA updates, land-border closures, and immigration-rule changes.
-4. **Safety, Health & Transport:** Major rail/highway closures, protests, curfews, and outbreak notices.
+4. **Safety, Health & Transport:** Major highway/interstate closures, airport-access road blockages, traffic-police/DOT diversion notices, rail disruptions, protests, curfews, and outbreak notices (search English + local-language terms).
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation & border authorities |
-|---|---|---|---|
-| United States | `US:en` | National Weather Service https://www.weather.gov/ | FAA https://www.faa.gov/ · TSA https://www.tsa.gov/ · CBP https://www.cbp.gov/ |
-| Canada | `CA:en` / `CA:fr` | Environment and Climate Change Canada https://weather.gc.ca/ | Transport Canada https://tc.canada.ca/ · Nav Canada https://www.navcanada.ca/ |
-| Mexico (MEX / CUN) | `MX:es-419` / `US:en` | Use checklist | Use checklist |
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & border authorities | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|
+| United States | `US:en` | National Weather Service https://www.weather.gov/ | FAA https://www.faa.gov/ · TSA https://www.tsa.gov/ · CBP https://www.cbp.gov/ | Use checklist (pending verification) | Use checklist (pending verification) |
+| Canada | `CA:en` / `CA:fr` | Environment and Climate Change Canada https://weather.gc.ca/ | Transport Canada https://tc.canada.ca/ · Nav Canada https://www.navcanada.ca/ | Use checklist (pending verification) | Use checklist (pending verification) |
+| Mexico (MEX / CUN) | `MX:es-419` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ## South America — key hubs
 
 Expanded 18 December 2026 for South American aviation and labour-disruption corridors.
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation & airport authorities |
-|---|---|---|---|
-| Argentina | `AR:es-419` | Servicio Meteorológico Nacional https://www.smn.gob.ar/ | ANAC Argentina https://www.argentina.gob.ar/anac · Aeropuertos Argentina https://www.aeropuertosargentina.com/ |
-| Brazil (GRU / GIG) | `BR:pt-419` / `US:en` | Use checklist | Use checklist |
-| Colombia (BOG) | `CO:es-419` / `US:en` | Use checklist | Use checklist |
+### What we check in every South America hub (`<24h` new or material deltas)
+1. **Aviation, ATC & Labour Strikes:** Airport closures, ATC delays, airline/ground-staff walkouts, suspensions, and hub disruptions.
+2. **Weather & Natural Hazards:** Floods, landslides, storms, volcanic ash, wildfires, and earthquakes closing airports or roads.
+3. **Borders, Visas & Entry Rules:** Land-border closures, visa/entry-fee updates, and immigration delays.
+4. **Roads, Highways, Rail & Airport-Access Corridors:** Major highway closures, roadblock protests, airport-access disruptions, traffic-police diversion notices, and rail/port delays (search English + local-language terms).
+5. **Safety, Health & Security:** Protests, curfews, security incidents, outbreak notices, and foreign-ministry travel advisories.
+
+| Country | Apify `regionLanguage` | National weather service | Civil aviation & airport authorities | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|
+| Argentina | `AR:es-419` | Servicio Meteorológico Nacional https://www.smn.gob.ar/ | ANAC Argentina https://www.argentina.gob.ar/anac · Aeropuertos Argentina https://www.aeropuertosargentina.com/ | Use checklist (pending verification) | Use checklist (pending verification) |
+| Brazil (GRU / GIG) | `BR:pt-419` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Colombia (BOG) | `CO:es-419` / `US:en` | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ## Weather and natural-hazard sources (Africa and global)
 
@@ -215,7 +224,7 @@ For every one of the 54 African countries below, research checks these core trav
 
 1. **Borders, Visas & Entry Rules:** eTA changes, visa-free policies, entry bans, border-post closures, passport/immigration fees, and digital payment rules at ports of entry.
 2. **Aviation & Airspace:** Airport closures, runway incidents, NOTAMs, airline strikes, suspensions, new routes, safety bans, and regulator notices.
-3. **Roads, Rail & Maritime:** Highway closures, bridge washouts, bus/coach safety alerts, railway suspensions (e.g., SGR/regional rail), ferry incidents, and port delays.
+3. **Roads, Rail & Maritime:** Named national/intercity/border/airport-access highway closures and blockages, traffic-police diversion notices, bridge washouts, bus/coach safety alerts, railway suspensions (e.g., SGR/regional rail), ferry incidents, and port delays (search English + local-language terms).
 4. **Safety & Security:** Protests, curfews, civil unrest, terrorism/kidnapping alerts, police advisories, and foreign-ministry travel advisory changes.
 5. **Health & Disease Surveillance:** Outbreaks (mpox, cholera, Ebola, Marburg, yellow fever, etc.), vaccination proof requirements, and port-of-entry health screening.
 6. **Weather & Natural Hazards:** Cyclones, floods, landslides, volcanic activity, earthquakes, and severe storm warnings affecting transport or tourism.
@@ -223,86 +232,86 @@ For every one of the 54 African countries below, research checks these core trav
 
 ## Full Africa Registry — All 54 Countries (by Region)
 
-Expanded 18 December 2026 from the 15-country pilot list to all **54 African countries** across all 5 UN/AU regions. Verified links from the 1 December 2026 pilot are preserved; countries marked *Use checklist* are queued for link verification during active research runs.
+Expanded 18 December 2026 from the 15-country pilot list to all **54 African countries** across all 5 UN/AU regions. Verified links from the 1 December 2026 pilot are preserved; countries marked *Use checklist* or *Use checklist (pending verification)* are queued for progressive link verification during active research runs. **Uniform global schema (19 December 2026):** every regional table carries `Roads, rail & traffic authority + priority corridors` and `Domestic / local-language media & X handles`; Kenya is populated as the first verified template row.
 
 ### East Africa (14 countries)
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle |
-|---|---|---|---|---|
-| Kenya | `KE:en` | Kenya Meteorological Department https://meteo.go.ke/ | Kenya Civil Aviation Authority https://www.kcaa.or.ke/ | Use checklist |
-| Tanzania | `TZ:en` | Tanzania Meteorological Authority https://www.meteo.go.tz/ | Tanzania Civil Aviation Authority https://www.tcaa.go.tz/ | Use checklist |
-| Uganda | `UG:en` | Uganda National Meteorological Authority https://www.unma.go.ug/ | Uganda Civil Aviation Authority https://www.caa.go.ug/ | Use checklist |
-| Rwanda | `KE:en` / `US:en` | Rwanda Meteorology Agency https://www.meteorwanda.gov.rw/ | Rwanda Civil Aviation Authority https://www.caa.gov.rw/ | Use checklist |
-| Ethiopia | `ET:en` | Ethiopian Meteorology Institute https://www.ethiomet.gov.et/ | Ethiopian Civil Aviation Authority https://www.ecaa.gov.et/ | Use checklist |
-| Burundi | `FR:fr` / `KE:en` | Use checklist | Use checklist | Use checklist |
-| South Sudan | `KE:en` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Somalia | `KE:en` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Djibouti | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Eritrea | `ET:en` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Madagascar | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Mauritius | `GB:en` / `FR:fr` | Use checklist | Use checklist | Use checklist |
-| Seychelles | `GB:en` / `FR:fr` | Use checklist | Use checklist | Use checklist |
-| Comoros | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
+| Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|---|
+| Kenya | `KE:en` | Kenya Meteorological Department https://meteo.go.ke/ | Kenya Civil Aviation Authority https://www.kcaa.or.ke/ | Use checklist | KeNHA https://kenha.co.ke/ (`@KeNHAKenya`, verified on site 19 Dec 2026) · KURA https://kura.go.ke/ (`@KURAroads`, handle cited in K24/People Daily; direct site link check pending) · NTSA https://ntsa.go.ke/ (`@ntsa_kenya`, verified on site 19 Dec 2026) · National Police Service https://nationalpolice.go.ke/ (`@NPSOfficial_KE`, verified in NPS newsletters 19 Dec 2026) · Ministry of Roads and Transport https://www.transport.go.ke/ (verified 19 Dec 2026). Priority corridors: Mombasa Road (A8 / Nairobi–Mombasa), Northern Corridor (Nairobi–Nakuru–Eldoret–Malaba), Thika Road, JKIA & Wilson airport-access roads | Citizen Digital https://citizen.digital/ (EN) · The Standard https://www.standardmedia.co.ke/ (EN) · Capital FM https://capitalfm.africa/news/ (EN) · Taifa Leo https://taifaleo.nation.co.ke/ (SW) — all checked 19 Dec 2026. Lead-only traffic account: `@Ma3Route` (discovery lead only; verify before alerting) |
+| Tanzania | `TZ:en` | Tanzania Meteorological Authority https://www.meteo.go.tz/ | Tanzania Civil Aviation Authority https://www.tcaa.go.tz/ | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Uganda | `UG:en` | Uganda National Meteorological Authority https://www.unma.go.ug/ | Uganda Civil Aviation Authority https://www.caa.go.ug/ | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Rwanda | `KE:en` / `US:en` | Rwanda Meteorology Agency https://www.meteorwanda.gov.rw/ | Rwanda Civil Aviation Authority https://www.caa.gov.rw/ | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Ethiopia | `ET:en` | Ethiopian Meteorology Institute https://www.ethiomet.gov.et/ | Ethiopian Civil Aviation Authority https://www.ecaa.gov.et/ | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Burundi | `FR:fr` / `KE:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| South Sudan | `KE:en` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Somalia | `KE:en` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Djibouti | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Eritrea | `ET:en` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Madagascar | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Mauritius | `GB:en` / `FR:fr` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Seychelles | `GB:en` / `FR:fr` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Comoros | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ### North Africa (6 countries)
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle |
-|---|---|---|---|---|
-| Egypt | `EG:ar` | Egyptian Meteorological Authority https://ema.gov.eg/ | Egyptian Civil Aviation Authority https://www.civilaviation.gov.eg/ | Use checklist |
-| Morocco | `MA:fr` | Direction Générale de la Météorologie https://www.marocmeteo.ma/ | ONDA (airports operator) https://www.onda.ma/ | Use checklist |
-| Algeria | `FR:fr` / `EG:ar` | Use checklist | Use checklist | Use checklist |
-| Tunisia | `FR:fr` / `EG:ar` | Use checklist | Use checklist | Use checklist |
-| Libya | `EG:ar` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Sudan | `EG:ar` / `US:en` | Use checklist | Use checklist | Use checklist |
+| Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|---|
+| Egypt | `EG:ar` | Egyptian Meteorological Authority https://ema.gov.eg/ | Egyptian Civil Aviation Authority https://www.civilaviation.gov.eg/ | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Morocco | `MA:fr` | Direction Générale de la Météorologie https://www.marocmeteo.ma/ | ONDA (airports operator) https://www.onda.ma/ | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Algeria | `FR:fr` / `EG:ar` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Tunisia | `FR:fr` / `EG:ar` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Libya | `EG:ar` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Sudan | `EG:ar` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ### West Africa (16 countries)
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle |
-|---|---|---|---|---|
-| Nigeria | `NG:en` | Nigerian Meteorological Agency https://nimet.gov.ng/ | Nigerian Civil Aviation Authority https://ncaa.gov.ng/ | Use checklist |
-| Ghana | `GH:en` | Ghana Meteorological Agency https://www.meteo.gov.gh/ | Ghana Civil Aviation Authority https://www.gcaa.com.gh/ | Use checklist |
-| Senegal | `SN:fr` | ANACIM (weather and civil aviation) https://www.anacim.sn/ | ANACIM (same body) | Use checklist |
-| Ivory Coast (Côte d'Ivoire) | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Mali | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Niger | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Burkina Faso | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Benin | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Togo | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Guinea | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Guinea-Bissau | `PT:pt-150` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Sierra Leone | `GB:en` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Liberia | `US:en` | Use checklist | Use checklist | Use checklist |
-| The Gambia | `GB:en` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Mauritania | `FR:fr` / `EG:ar` | Use checklist | Use checklist | Use checklist |
-| Cabo Verde | `PT:pt-150` / `US:en` | Use checklist | Use checklist | Use checklist |
+| Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|---|
+| Nigeria | `NG:en` | Nigerian Meteorological Agency https://nimet.gov.ng/ | Nigerian Civil Aviation Authority https://ncaa.gov.ng/ | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Ghana | `GH:en` | Ghana Meteorological Agency https://www.meteo.gov.gh/ | Ghana Civil Aviation Authority https://www.gcaa.com.gh/ | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Senegal | `SN:fr` | ANACIM (weather and civil aviation) https://www.anacim.sn/ | ANACIM (same body) | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Ivory Coast (Côte d'Ivoire) | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Mali | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Niger | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Burkina Faso | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Benin | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Togo | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Guinea | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Guinea-Bissau | `PT:pt-150` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Sierra Leone | `GB:en` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Liberia | `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| The Gambia | `GB:en` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Mauritania | `FR:fr` / `EG:ar` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Cabo Verde | `PT:pt-150` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ### Southern Africa (10 countries)
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle |
-|---|---|---|---|---|
-| South Africa | `ZA:en` | South African Weather Service https://www.weathersa.co.za/ | South African Civil Aviation Authority https://www.caa.co.za/ | Use checklist |
-| Mozambique | `PT:pt-150` / `ZA:en` | INAM https://www.inam.gov.mz/ | IACM https://www.iacm.gov.mz/ | Use checklist |
-| Botswana | `ZA:en` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Namibia | `ZA:en` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Zimbabwe | `ZA:en` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Zambia | `ZA:en` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Malawi | `ZA:en` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Angola | `PT:pt-150` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Lesotho | `ZA:en` | Use checklist | Use checklist | Use checklist |
-| Eswatini | `ZA:en` | Use checklist | Use checklist | Use checklist |
+| Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|---|
+| South Africa | `ZA:en` | South African Weather Service https://www.weathersa.co.za/ | South African Civil Aviation Authority https://www.caa.co.za/ | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Mozambique | `PT:pt-150` / `ZA:en` | INAM https://www.inam.gov.mz/ | IACM https://www.iacm.gov.mz/ | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Botswana | `ZA:en` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Namibia | `ZA:en` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Zimbabwe | `ZA:en` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Zambia | `ZA:en` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Malawi | `ZA:en` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Angola | `PT:pt-150` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Lesotho | `ZA:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Eswatini | `ZA:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ### Central Africa (8 countries)
 
-| Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle |
-|---|---|---|---|---|
-| Cameroon | `FR:fr` / `US:en` | Not yet verified | CCAA https://ccaa.aero/index.php/en/ (official site retrieved 1 December 2026) | Use checklist |
-| DR Congo | `FR:fr` / `US:en` | Not yet verified | AAC/RDC https://www.aacrdc.org/website/ (official site retrieved 1 December 2026) | Use checklist |
-| Gabon | `FR:fr` / `US:en` | Not yet verified | ANAC identified in ASSA-AC member directory; direct website retrieval failed, URL not yet verified | Use checklist |
-| Central African Republic | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Republic of the Congo | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist |
-| Chad | `FR:fr` / `EG:ar` | Use checklist | Use checklist | Use checklist |
-| Equatorial Guinea | `ES:es` / `FR:fr` | Use checklist | Use checklist | Use checklist |
-| São Tomé and Príncipe | `PT:pt-150` / `US:en` | Use checklist | Use checklist | Use checklist |
+| Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
+|---|---|---|---|---|---|---|
+| Cameroon | `FR:fr` / `US:en` | Not yet verified | CCAA https://ccaa.aero/index.php/en/ (official site retrieved 1 December 2026) | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| DR Congo | `FR:fr` / `US:en` | Not yet verified | AAC/RDC https://www.aacrdc.org/website/ (official site retrieved 1 December 2026) | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Gabon | `FR:fr` / `US:en` | Not yet verified | ANAC identified in ASSA-AC member directory; direct website retrieval failed, URL not yet verified | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Central African Republic | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Republic of the Congo | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Chad | `FR:fr` / `EG:ar` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Equatorial Guinea | `ES:es` / `FR:fr` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| São Tomé and Príncipe | `PT:pt-150` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
 ## National authority discovery checklist
 
@@ -315,7 +324,11 @@ For every country relevant to a candidate alert, identify and use the current of
 - Airport operator and affected airline.
 - Police, emergency management and disaster-response authority.
 - National meteorological service.
-- Road, rail, port and ferry operator or transport regulator.
+- National highway/road authority and urban/rural roads agency.
+- Traffic police and emergency road-closure / incident desk.
+- Named priority corridors (intercity highways, freight/port corridors, cross-border links, and airport-access roads).
+- Live official road-status, traffic-advisory, and diversion feeds (web notices and verified official X handles).
+- Rail, port and ferry operator or transport regulator.
 - Tourism ministry or national tourism board for visitor access and destination information.
 - Official gazette or legal publication for regulatory changes.
 
@@ -335,6 +348,21 @@ Do not assume one ministry is authoritative for every subject. Record the exact 
 
 Media reports help discover and corroborate developments. For legal restrictions, entry requirements and operational status, seek the responsible primary source.
 
+### Per-region domestic & local-language newsroom starter directory
+
+Added 19 December 2026 so first-pass discovery checks domestic and native-language newsrooms directly rather than relying solely on broad web queries or international wires. Populate progressively during active country runs with verified URLs, language codes, and check dates.
+
+| Region / Country | Domestic & local-language outlets | Language | Last checked | Notes |
+|---|---|---|---|---|
+| Africa — Kenya | Citizen Digital https://citizen.digital/ · The Standard https://www.standardmedia.co.ke/ · Capital FM https://capitalfm.africa/news/ · Taifa Leo https://taifaleo.nation.co.ke/ | EN / SW | 19 Dec 2026 | Template verified row; expand with additional verified outlets progressively |
+| Africa — Other countries | Use checklist (pending verification) | Local + EN/FR/AR/PT | Pending | Add verified national dailies, broadcasters, and native-language editions per country |
+| Middle East | Use checklist (pending verification) | AR / FA / HE / EN | Pending | Add verified state agencies and domestic/native-language dailies per country |
+| Far East (East & Southeast Asia) | Use checklist (pending verification) | Local + EN | Pending | Add verified domestic dailies and native-language transport news desks |
+| South Asia & Oceania | Use checklist (pending verification) | Local + EN | Pending | Add verified domestic dailies and regional broadcasters |
+| Europe | Use checklist (pending verification) | Local + EN | Pending | Add verified national broadcasters and domestic traffic/transport desks |
+| North America | Use checklist (pending verification) | EN / FR / ES | Pending | Add verified national/state broadcasters and DOT news desks |
+| South America | Use checklist (pending verification) | ES / PT / EN | Pending | Add verified national dailies and domestic transport news desks |
+
 ## Traveller-signal sources
 
 - Reddit: https://www.reddit.com/
@@ -342,6 +370,15 @@ Media reports help discover and corroborate developments. For legal restrictions
 - Traveller forums and local reporting.
 
 Capture the original post URL, post date, event date if known, exact location and whether the author reports first-hand experience. Seek independent confirmation. Multiple reposts of one claim are not independent corroboration.
+
+### Per-country road-traffic & traveller-lead accounts (discovery leads only)
+
+Real-time road blockages, closures, and reopening updates frequently surface first on local traffic-crowdsourcing accounts. All entries below are **discovery leads only** — never standalone proof of an incident, closure, or reopening; verify against competent road/police authorities or independent newsrooms before alerting.
+
+| Country | Lead account / platform | Scope | Last checked | Verification rule |
+|---|---|---|---|---|
+| Kenya | `@Ma3Route` (X) | Crowdsourced road traffic & crash reports (documented by World Bank / IHSN datasets) | 19 Dec 2026 | Lead only; confirm with KeNHA/KURA/NTSA/NPS or independent media |
+| All other countries | Use checklist (pending verification) | Major highway, commuter & airport-access traffic feeds | Pending | Add progressively during country runs; never cite uncorroborated posts as confirmed |
 
 ## Required source record
 
@@ -355,7 +392,8 @@ For each source actually used in research, record:
 | Category | Safety, health, immigration, aviation, transport, weather, tourism or media |
 | Source class | Primary authority, independent media, specialist source or traveller lead |
 | What it establishes | The precise fact supported by the source |
-| Published / updated | Date shown by the source |
+| Original published date | Initial publication timestamp shown by the source |
+| Article-body / notice date | Date of the event/notice stated inside the body text (distinct from CMS `updated` timestamps) |
 | Event date | When the event occurred or measure takes effect |
 | Checked | Date and time checked in EAT |
 | Current status | Active, ended, superseded, unclear or not applicable |
@@ -380,7 +418,7 @@ For each source actually used in research, record:
 - Before any paid operation, disclose provider, purpose, data requested, estimated cost and maximum where known, currency and KES equivalent, and free alternatives; wait for specific approval.
 - Never bypass a provider credit limit or use another account to avoid a spending restriction.
 
-**Last registry structure review:** 18 December 2026. Individual source pages must be checked at the time of each research task.
+**Last registry structure review:** 19 December 2026 (uniform global road-corridor, domestic/local-language media, traffic-lead, and timestamp-integrity schema added across all regions; Kenya populated as the first verified template row). Individual source pages must be checked at the time of each research task.
 
 ## Research rules
 The mandatory research rules (official, industry and legislative updates; parks and conservancies news—regulation check) live in [TRAVELALERTS_RESEARCH.md](https://github.com/siiro-byte/Chatgpt.-Md/blob/main/TRAVELALERTS_RESEARCH.md) in the Chatgpt.-Md repository. This file is a source directory only.
