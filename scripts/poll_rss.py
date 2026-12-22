@@ -62,6 +62,54 @@ FEEDS: List[Dict[str, str]] = [
         "category": "Disaster & Humanitarian",
         "url": "https://reliefweb.int/updates/rss.xml",
     },
+    {
+        "name": "Al Jazeera English",
+        "region": "Global",
+        "category": "Independent Media",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    },
+    {
+        "name": "France 24 — Africa",
+        "region": "Africa",
+        "category": "Independent Media",
+        "url": "https://www.france24.com/en/africa/rss",
+    },
+    {
+        "name": "France 24 — World",
+        "region": "Global",
+        "category": "Independent Media",
+        "url": "https://www.france24.com/en/rss",
+    },
+    {
+        "name": "Africanews",
+        "region": "Africa",
+        "category": "Independent Media",
+        "url": "https://www.africanews.com/feed/",
+    },
+    {
+        "name": "AllAfrica — Latest Headlines",
+        "region": "Africa",
+        "category": "Independent Media",
+        "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+    },
+    {
+        "name": "Nation Africa (Kenya)",
+        "region": "East Africa",
+        "category": "Independent Media",
+        "url": "https://nation.africa/kenya/rss.xml",
+    },
+    {
+        "name": "Simple Flying",
+        "region": "Global",
+        "category": "Aviation",
+        "url": "https://simpleflying.com/feed/",
+    },
+    {
+        "name": "WHO News",
+        "region": "Global",
+        "category": "Health & Advisories",
+        "url": "https://www.who.int/rss-feeds/news-english.xml",
+    },
 ]
 
 
