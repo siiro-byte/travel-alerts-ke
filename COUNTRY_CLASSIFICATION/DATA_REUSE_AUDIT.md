@@ -65,7 +65,7 @@ The combined master register must not be described as complete until all of the 
 ## Current execution status
 
 - **Verified:** repository write access; official source pages; source vintages; source-specific reuse terms; successful GitHub Actions download and workbook inspection; source-file SHA-256 values.
-- **Completed:** source-specific World Bank FY2027 and UNDP HDR 2026 CSV snapshots are populated and validated. See `data/README.md` and `POPULATION_REPORT_2026-12-22.md`.
+- **Completed locally:** source-specific World Bank FY2027 and UNDP HDR 2026 CSV snapshots have been generated and passed three validation tests. The generated CSVs are not yet committed to the repository; run the manual `Classification Source Population` workflow to publish them. See `data/README.md` and `POPULATION_REPORT_2026-12-22.md`.
 - **Not completed:** no M49-derived country/area register or cross-source join has been created; the master register remains a template.
 - **Blocked:** IMF bulk dataset population pending explicit permission for automated bulk download and confirmation of any commercial reuse conditions. M49 redistribution remains on hold pending permission or an approved alternative reference strategy.
 - **Next safe execution step:** resolve M49 licensing/reference strategy, then create a reviewed mapping and merge only after unmatched and ambiguous entities are documented.
@@ -94,8 +94,8 @@ The combined master register must not be described as complete until all of the 
 ## Source-specific population completed — 22 December 2026
 
 - Retrieved and SHA-256 verified the official World Bank FY2027 and UNDP HDR 2026 XLSX workbooks from the successful manual GitHub Actions artifact; SHA values match the feasibility manifest.
-- Created `data/WORLD_BANK_FY2027.csv`: 218 economy rows; 48 aggregate/group rows excluded; all income groups present; 73 lending categories explicitly marked `NOT_CLASSIFIED` where not supplied.
-- Created `data/UNDP_HDR2026_HDI.csv`: 193 classified rows and two explicit no-HDI rows (Korea (Democratic People's Rep. of) and Monaco) with `NOT_AVAILABLE`.
+- Generated locally `data/WORLD_BANK_FY2027.csv`: 218 economy rows; 48 aggregate/group rows excluded; all income groups present; 73 lending categories explicitly marked `NOT_CLASSIFIED` where not supplied. Repository publication awaits the manual population workflow.
+- Generated locally `data/UNDP_HDR2026_HDI.csv`: 193 classified rows and two explicit no-HDI rows (Korea (Democratic People's Rep. of) and Monaco) with `NOT_AVAILABLE`. Repository publication awaits the manual population workflow.
 - Added a reproducible, hash-pinned extraction script, validation report, attribution/licence notes and three automated snapshot tests.
 - **Scope control:** no M49 data copied; no M49/ISO join; no cross-source name matching; no master-register population; no IMF data; no automated refresh.
 - UNDP attribution follows CC BY 3.0 IGO and includes the annual recalculation comparability warning. World Bank attribution follows CC BY 4.0 dataset terms and includes a no-endorsement statement.
