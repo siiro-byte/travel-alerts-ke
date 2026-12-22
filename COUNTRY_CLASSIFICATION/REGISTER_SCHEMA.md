@@ -9,6 +9,8 @@
 - Source-specific World Bank and UNDP snapshots remain independent and unchanged.
 - M49 and IMF data remain excluded until their reuse gates are cleared.
 
+- The Natural Earth Admin-0 map-unit layer is a cartographic baseline, not a complete sovereign-country register. It contains constituent units, dependencies and special cartographic areas, and may represent a parent state through several map units or omit the parent-level entity. Reconcile it against separately sourced country/economy lists before claiming global country coverage.
+
 ## Dataset contracts
 
 ### MASTER_ENTITY_REGISTER.csv
