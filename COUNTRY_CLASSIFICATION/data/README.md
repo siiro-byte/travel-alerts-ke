@@ -2,13 +2,15 @@
 
 **Snapshot date:** 22 December 2026. These are independent source datasets, not a merged country register.
 
-## Files
+## Published files
 
-**Publication status:** the CSVs have been generated and validated in the current implementation session, but are not yet committed to this folder. Run the manual [Classification Source Population workflow](https://github.com/siiro-byte/travel-alerts-ke/actions/workflows/classification_source_population.yml) on `main`; it will retrieve the pinned official workbooks, rebuild the CSVs, run tests and commit the generated snapshots. This workflow is manual-only; it does not schedule refreshes.
+The following files are committed to this repository and were verified on the `main` branch:
 
 - `WORLD_BANK_FY2027.csv` — 218 country/economy records from the World Bank FY2027 country and lending groups workbook. The workbook's 48 aggregate/group rows are excluded. World Bank codes and economy names are preserved as published. `NOT_CLASSIFIED` is used for lending category where the source has no lending assignment.
 - `UNDP_HDR2026_HDI.csv` — 193 classified country/territory rows plus two rows explicitly shown by UNDP under “Other countries or territories” with no HDI value: Korea (Democratic People's Rep. of) and Monaco. Those two are recorded as `NOT_AVAILABLE`, not zero and not assigned an HDI category.
 - `POPULATION_VALIDATION_REPORT.json` — row counts, source SHA-256 values, source references and scope controls.
+
+The snapshots were built from the SHA-256-pinned official workbooks and passed the repository's three snapshot validation tests. The manual-only [Classification Source Population workflow](https://github.com/siiro-byte/travel-alerts-ke/actions/workflows/classification_source_population.yml) rebuilds and publishes them. It does not schedule refreshes.
 
 ## Source attribution and reuse
 
@@ -19,8 +21,7 @@
 UNDP recalculates the HDI series annually. Values and rankings from different HDR vintages should not be compared directly without explaining the recalculation. The dataset does not measure travel safety, visa access or tourist readiness.
 
 ## Scope limits
-
-- No UN M49 rows, names, codes or geography were copied or derived into these files. M49 remains an external reference pending permission for redistribution of its table.
+- No UN M49 rows, names, codes or geography were copied or derived into these files. M49 remains an external reference pending written permission or an approved alternative reuse strategy.
 - No cross-source country-name matching was performed. In particular, do not join the UNDP names to World Bank codes without a separately documented, reviewed mapping.
 - These files do not populate `MASTER_COUNTRY_REGISTER_TEMPLATE.csv`.
 - IMF WEO bulk data is excluded pending explicit permission for automated bulk retrieval and confirmation of reuse conditions.
