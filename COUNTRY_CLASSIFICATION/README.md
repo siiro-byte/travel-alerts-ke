@@ -1,6 +1,6 @@
 # Global Country Classification System
 
-**Status:** Framework created; country-by-country data population and validation remain in progress.
+**Status:** First source-specific snapshots populated and validated for World Bank FY2027 and UNDP HDR 2026; the combined country/area register remains pending.
 **Owner:** Travel Alerts.ke
 **Scope:** All countries and territories relevant to global travel research.
 **Reference snapshot:** 22 December 2026
@@ -11,7 +11,9 @@ Provide a consistent, source-traceable country and territory reference layer for
 
 ## Files
 
-- `MASTER_COUNTRY_REGISTER_TEMPLATE.csv` — canonical schema for the eventual country/area register. It is a template, not a populated dataset.
+- `MASTER_COUNTRY_REGISTER_TEMPLATE.csv` — canonical schema for the eventual country/area register. It remains an unpopulated template.
+- `data/` — independent World Bank FY2027 and UNDP HDR 2026 CSV snapshots, attribution notes and validation report.
+- `POPULATION_REPORT_2026-12-22.md` — extraction scope, validation results and remaining gates.
 - `UN_CLASSIFICATIONS.md` — UN M49 geography and special development groupings.
 - `IMF_CLASSIFICATIONS.md` — IMF World Economic Outlook economy groups.
 - `WORLD_BANK_CLASSIFICATIONS.md` — World Bank income and operational groupings.
@@ -33,9 +35,9 @@ Provide a consistent, source-traceable country and territory reference layer for
 
 ## Data status and limitations
 
-The official source families and their methodologies have been identified and documented. The master register has **not yet been populated or validated for every M49 country/area**. IMF, World Bank and UNDP classifications also have different coverage universes; some entities may be absent or classified under a different name. No country-level value should be treated as complete until it has been matched to its primary source and assigned a vintage.
+The first source-specific snapshots are populated for 218 World Bank economies and 193 UNDP HDI-classified rows, plus two explicit UNDP unavailable records. They are intentionally kept separate. The master register has **not yet been populated or validated for every M49 country/area**. IMF, World Bank and UNDP classifications have different coverage universes; some entities may be absent or named differently. Do not infer a cross-source match from similar names.
 
-The first population pass must reconcile the full UN M49 country/area list, then join each institution's own classification dataset by ISO code where possible. Name-only matches require manual review. Do not manufacture a value to fill a gap.
+The eventual master-register pass must use a permission-cleared M49 reference strategy and then join each institution's dataset by verified identifiers where possible. Name-only matches require manual review. The current source-specific snapshots deliberately contain no M49-derived identifiers or cross-source name joins. Do not manufacture a value to fill a gap.
 
 ## Update cadence
 
