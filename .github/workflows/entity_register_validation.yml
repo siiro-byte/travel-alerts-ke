@@ -45,3 +45,43 @@ jobs:
           fi
       - name: Download and verify publisher-pinned Natural Earth source
         run: python scripts/import_natural_earth_map_units.py --download-source --check-only
+
+      - name: Build and validate Natural Earth staging import
+        if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          STAGE_DIR=".staging/natural-earth-register"
+          python scripts/import_natural_earth_map_units.py \
+            --download-source \
+            --output-dir "$STAGE_DIR" \
+            --verified-date "$(date -u -d '+3 hours' +%F)" \
+            > "$STAGE_DIR.import-report.json"
+          for table in ENTITY_RELATIONSHIPS.csv CLASSIFICATION_VALUES.csv ORGANISATION_MEMBERSHIPS.csv SOURCE_CROSSWALKS.csv; do
+            cp "COUNTRY_CLASSIFICATION/data/$table" "$STAGE_DIR/$table"
+          done
+          python scripts/validate_country_entity_register.py \
+            --data-dir "$STAGE_DIR" \
+            --report "$STAGE_DIR/validation-report.json"
+          python - <<'PY'
+          import csv, json
+          from pathlib import Path
+          p = Path(".staging/natural-earth-register")
+          with (p / "MASTER_ENTITY_REGISTER.csv").open(encoding="utf-8", newline="") as f:
+              rows = list(csv.DictReader(f))
+          assert len(rows) == 298, f"expected 298 entities, got {len(rows)}"
+          assert all(r["entity_type"] == "UNDETERMINED_PENDING_REVIEW" for r in rows)
+          assert all(r["record_status"] == "PENDING_REVIEW" for r in rows)
+          report = json.loads((p / "validation-report.json").read_text())
+          assert report["valid"] and report["population_complete"]
+          print(json.dumps({"staged_entities": len(rows), "validation": report}, indent=2))
+          PY
+      - name: Upload validated staging CSVs and reports
+        if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: natural-earth-entity-register-staging
+          path: |
+            .staging/natural-earth-register/
+            .staging/natural-earth-register.import-report.json
+          if-no-files-found: error
+          retention-days: 7
