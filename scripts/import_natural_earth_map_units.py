@@ -48,7 +48,7 @@ def read_source(source_dir: Path):
     shp = source_dir / "ne_10m_admin_0_map_units.shp"
     reader = shapefile.Reader(str(shp), encoding="utf-8")
     fields = [f[0] for f in reader.fields[1:]]
-    required = {"NE_ID", "NAME"}
+    required = {"NE_ID", "NAME", "NAME_LONG", "REGION_UN", "SUBREGION"}
     missing = required - set(fields)
     if missing:
         raise ValueError(f"Natural Earth schema missing required fields: {sorted(missing)}")
@@ -58,6 +58,8 @@ def read_source(source_dir: Path):
     ne_ids = [str(r.get("NE_ID", "")).strip() for r in records]
     if any(not x for x in ne_ids) or len(ne_ids) != len(set(ne_ids)):
         raise ValueError("NE_ID values must be populated and unique")
+    if any(not clean(r.get("REGION_UN")) or not clean(r.get("SUBREGION")) for r in records):
+        raise ValueError("every map unit must have a populated UN region and subregion")
     return fields, records
 
 def clean(value) -> str:

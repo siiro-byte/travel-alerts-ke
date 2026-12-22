@@ -1,6 +1,6 @@
 # Canonical entity register schema
 
-**Status:** implementation framework; no production entity population yet.
+**Status:** implementation framework with a staged Natural Earth candidate baseline; legal/entity-type review and source crosswalks remain incomplete.
 
 ## Design principles
 - `entity_id` is an internal immutable key and is not derived from an external identifier.

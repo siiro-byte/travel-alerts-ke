@@ -63,7 +63,8 @@ def validate(data_dir: Path, allow_empty: bool=False) -> dict:
         if r["entity_id"] not in entity_set: errors.append("crosswalk references unknown entity")
         if r["review_status"] not in {"PENDING_REVIEW","VERIFIED","REJECTED"}: errors.append("invalid crosswalk review_status")
         if r["match_method"]=="NAME_ONLY_AUTOMATIC": errors.append("prohibited automatic name-only crosswalk")
-    report={"entity_count":len(entities),"table_counts":{k:len(v) for k,v in tables.items()},"errors":errors,"valid":not errors,"population_complete":bool(entities) and not errors}
+    review_complete = bool(entities) and all(r["entity_type"] != "UNDETERMINED_PENDING_REVIEW" and r["record_status"] != "PENDING_REVIEW" for r in entities)
+    report={"entity_count":len(entities),"table_counts":{k:len(v) for k,v in tables.items()},"errors":errors,"valid":not errors,"register_nonempty":bool(entities),"structurally_valid":not errors,"review_complete":review_complete}
     if errors: raise ValueError(json.dumps(report,indent=2))
     return report
 

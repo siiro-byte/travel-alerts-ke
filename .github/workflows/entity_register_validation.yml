@@ -73,7 +73,7 @@ jobs:
           assert all(r["entity_type"] == "UNDETERMINED_PENDING_REVIEW" for r in rows)
           assert all(r["record_status"] == "PENDING_REVIEW" for r in rows)
           report = json.loads((p / "validation-report.json").read_text())
-          assert report["valid"] and report["population_complete"]
+          assert report["valid"] and report["register_nonempty"] and not report["review_complete"]
           print(json.dumps({"staged_entities": len(rows), "validation": report}, indent=2))
           PY
       - name: Upload validated staging CSVs and reports
