@@ -362,14 +362,14 @@ Expanded 18 December 2026 from the 15-country pilot list to all **54 African cou
 
 | Country | Apify `regionLanguage` | National weather service | Civil aviation authority | Disaster-management & X handle | Roads, rail & traffic authority + priority corridors | Domestic / local-language media & X handles |
 |---|---|---|---|---|---|---|
-| Cameroon | `FR:fr` / `US:en` | Not yet verified | CCAA https://ccaa.aero/index.php/en/ (official site retrieved 1 December 2026) | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
-| DR Congo | `FR:fr` / `US:en` | Not yet verified | AAC/RDC https://www.aacrdc.org/website/ (official site retrieved 1 December 2026) | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
-| Gabon | `FR:fr` / `US:en` | Not yet verified | ANAC identified in ASSA-AC member directory; direct website retrieval failed, URL not yet verified | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
-| Central African Republic | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
-| Republic of the Congo | `FR:fr` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
-| Chad | `FR:fr` / `EG:ar` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
-| Equatorial Guinea | `ES:es` / `FR:fr` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
-| São Tomé and Príncipe | `PT:pt-150` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
+| Cameroon | `FR:fr` / `US:en` | Not yet verified | Cameroon Civil Aviation Authority https://ccaa.aero/ (directly inspected 22 Dec 2026) | Border Police source discovery pending | Ministry of Public Works, priority corridors and live road status pending | French/English domestic newsroom inventory pending |
+| DR Congo | `FR:fr` / `US:en` | METTELSAT (aviation weather provider identified by AAC/RDC; direct feed pending) | AAC/RDC https://www.aacrdc.org/website/ (directly inspected 22 Dec 2026) | Direction Générale de Migration https://dgm.cd/ (official site search preview; current notices pending) | RVA https://projetsite1.rva.cd/ (airport/air-navigation operator; road corridors pending) | RTNC https://rtnc.cd/ (public national broadcaster; search preview inspected) |
+| Gabon | `FR:fr` / `US:en` | Use checklist | ANAC Gabon https://anacgabon.org/ (authority identity confirmed by airport stakeholder page; direct regulator access pending) | Police aux Frontières identified by airport stakeholder page; national immigration source pending | Road authority and priority corridors pending | French-language domestic newsroom inventory pending |
+| Central African Republic | `FR:fr` / `US:en` | Use checklist | ANAC identified in ICAO directory; direct official website pending | Use checklist | Road authority and named corridors pending | Radio Ndeke Luka https://www.hirondelle.org/en/our-work/projects/geographic/africa/central-african-republic (French/Sango newsroom directly inspected) |
+| Republic of the Congo | `FR:fr` / `US:en` | Use checklist | ANAC Congo https://anaccongo.cg/ (directly inspected) | Use checklist | Road authority and priority corridors pending | French-language domestic newsroom inventory pending |
+| Chad | `FR:fr` / `EG:ar` | ANAM (identified in 2025 ministry legal framework; direct weather page pending) | ADAC https://www.adac-td.org/ (authority identified in official gazette and ICAO directory; direct page pending) | Directorate of Immigration and Emigration identified in IOM 2023 profile; current official page pending | ONASER identified in official gazette; road authority and priority corridors pending | French/Arabic domestic newsroom inventory pending |
+| Equatorial Guinea | `ES:es` / `FR:fr` | ASECNA meteorology authority identified in eAIP; national service pending | AAGE https://minaviacion.gob.gq/departamentos/direccion-general-de-aduanas/ (official government search preview; direct retrieval failed) | Airport Border Police identified in ASECNA eAIP; current immigration page pending | Road authority and priority corridors pending | RTVGE / government portal https://www.guineaecuatorialpress.com/index.php/orgMinisterioComunicacion (official portal directly inspected) |
+| São Tomé and Príncipe | `PT:pt-150` / `US:en` | INM weather service identified in FAA AIP reference; direct page pending | INAC-STP https://inac.st/teste/index.php/quem-somos/sobre-o-inac (directly inspected) | Serviço de Migração e Fronteiras https://www.smf.st/ (official search preview; direct retrieval failed) | INAE identified as national roads manager in World Bank project document; official page and corridors pending | STP-Press https://www.stp-press.st/ (news search preview) · Polícia Judiciária https://pj.gov.st/ (directly inspected; not a road-traffic feed) |
 
 
 ## Global geographic coverage expansion — complete country and area inventory
@@ -895,3 +895,47 @@ The mandatory research rules (official, industry and legislative updates; parks 
 
 **Verification date:** 22 December 2026 EAT.  
 **Batch 2 status:** PARTIAL — additional primary aviation, road-safety, immigration and newsroom source identities recorded for ten countries; direct access, corridor mapping and full local-language verification remain open.
+
+
+## Central Africa source verification — batch 1 (22 December 2026)
+
+**Coverage:** Cameroon, Democratic Republic of the Congo, Gabon, Central African Republic, Republic of the Congo, Chad, Equatorial Guinea and São Tomé and Príncipe. Partial source discovery only; no country profile is complete.
+
+| Country | Source | Category / what it establishes | Language | Access and limitations |
+|---|---|---|---|---|
+| Cameroon | [Cameroon Civil Aviation Authority](https://ccaa.aero/facilitation/?lang=en) | National aviation authority; safety/security, facilitation, announcements and regulatory material | EN / FR | Direct page inspected. Describes the national air transport facilitation programme under Decree 2025/172. |
+| Cameroon | [General Delegation for National Security — Border Police reference](https://www.dgsn.cm/wp-content/uploads/2023/01/Servir-N%C2%B027.pdf) | Official police publication describes border-police responsibility for entry, stay, exit, travel documents and airport/port posts | FR | Search/PDF reference inspected; dated 2023, not a current entry-rule feed. |
+| DR Congo | [AAC/RDC](https://aacrdc.org/website/a-propos-de-nous) | National aviation regulator; statutory safety/security oversight and technical regulation remit | FR | Direct page inspected. |
+| DR Congo | [AAC/RDC — Air Navigation Services](https://aacrdc.org/website/navigation-aerienne) | Identifies RVA as air-navigation provider and METTELSAT as aviation meteorology provider | FR | Search result inspected; distinguish regulator from service providers. |
+| DR Congo | [RVA](https://projetsite1.rva.cd/) | State airport and air-navigation operator; describes management of national airport network | FR | Search preview inspected; airport operating notices still require direct checks. |
+| DR Congo | [Direction Générale de Migration](https://dgm.cd/) | Official immigration agency; describes entry/exit facilitation | FR | Search preview inspected; visible articles are older and not current entry-rule notices. |
+| DR Congo | [RTNC](https://rtnc.cd/) | Public national broadcaster and domestic news source | FR | Search preview inspected; independent and provincial-language media inventory pending. |
+| Gabon | [Libreville Airport — Stakeholders](https://www.libreville-aeroport.com/en/stakeholders/) | Identifies ANAC as civil aviation regulator, ONSFAG as airport security body, ASECNA as air-navigation provider and Police aux Frontières as border authority | EN / FR | Direct page inspected. ANAC direct website access remains pending. |
+| Gabon | [ANAC Gabon](https://anacgabon.org/) | National aviation regulator identity | FR | Identified via airport operator page and search; direct regulator retrieval not completed. |
+| Central African Republic | [Radio Ndeke Luka — Fondation Hirondelle](https://www.hirondelle.org/en/our-work/projects/geographic/africa/central-african-republic) | Independent newsroom broadcasting 24/7 in French and Sango, with community-radio network | FR / Sango | Direct page inspected. |
+| Central African Republic | [ANAC — ICAO AFIPlan directory](https://www.icao.int/afiplan-contractingstates) | Identifies national civil aviation authority and contact details | FR | Search result inspected; no direct ANAC website confirmed. |
+| Republic of the Congo | [ANAC Congo](https://anaccongo.cg/fr/2015/03/13/presentation-et-missions/) | National aviation regulator; site exposes airports, navigation, SAR, inspections, regulations and weather sections | FR | Direct page inspected; some content is old, so check each current notice. |
+| Republic of the Congo | [Official Gazette — ANAC framework](https://www.sgg.cg/JO/2025/congo-jo-2025-51-2.pdf) | Official legal source for ANAC's statutory remit | FR | Search/PDF reference inspected; not operational status. |
+| Chad | [Official Gazette — Ministry of Transport and Civil Aviation](https://journalofficiel.gouv.td/storage/v1/object/public/archiva/journaux/2025/11/1764341988840-lxjz5cgawd.pdf) | 2025 framework identifies ADAC, ANAM, ONASER and transport-sector agencies | FR | Search/PDF reference inspected; verify current notices with each authority. |
+| Chad | [ADAC](https://www.adac-td.org/) | Civil aviation authority identity | FR | Authority domain surfaced in aviation directories; direct retrieval pending. |
+| Chad | [IOM — Migration Governance Profile (2023)](https://chad.iom.int/sites/g/files/tmzbdl2471/files/documents/2023-11/pub2023-083-el-mgi-chad.pdf) | Identifies Directorate of Immigration and Emigration and Air/Border Police under public security/immigration ministry | FR / EN | Secondary historical institutional reference; current official source pending. |
+| Equatorial Guinea | [AAGE — Aeronautical Authority](https://minaviacion.gob.gq/departamentos/direccion-general-de-aduanas/) | Official government search result identifies AAGE as autonomous civil aviation authority under Ministry of Civil Aviation | ES | Search preview inspected; direct retrieval failed. |
+| Equatorial Guinea | [ASECNA eAIP — designated authorities](https://aim.asecna.aero/html/eAIP/FR-_08GEN-1.1-01-fr-FR.html) | Identifies AAGE, airport management, border police, customs and airport health authorities | FR / EN | Search result inspected; verify latest eAIP cycle before relying on contacts. |
+| Equatorial Guinea | [Government portal / RTVGE](https://www.guineaecuatorialpress.com/index.php/orgMinisterioComunicacion) | Government portal describes RTVGE as national television broadcaster and channel for official announcements | ES / EN / FR / PT | Direct portal inspected; government source, not independent corroboration. |
+| São Tomé and Príncipe | [INAC-STP](https://inac.st/teste/index.php/quem-somos/sobre-o-inac) | National aeronautical authority; site exposes safety, facilitation, passenger rights, licensing and occurrence-reporting sections | PT | Direct page inspected. Site path includes /teste/; verify it is the maintained production site before relying on it as the sole channel. |
+| São Tomé and Príncipe | [Serviço de Migração e Fronteiras](https://www.smf.st/) | Immigration/border service; search result describes e-visa and residence services | PT | Official search preview inspected; direct retrieval failed. |
+| São Tomé and Príncipe | [Polícia Judiciária](https://pj.gov.st/) | Official investigative police site with news, alerts, operations and contact channels | PT | Direct page inspected; not a substitute for a national road-traffic incident feed. |
+| São Tomé and Príncipe | [STP-Press](https://www.stp-press.st/) | Domestic news agency; Portuguese-language reports surfaced in search | PT | Search preview inspected; direct newsroom access pending. |
+| São Tomé and Príncipe | [World Bank — Transport Sector Development and Resilience Project](https://documents1.worldbank.org/curated/en/099110525062742541/pdf/P512160-32bfdaa7-f1b7-4f50-ab02-bafa31860482.pdf) | Identifies Ministry of Infrastructure and Natural Resources, INAE as national roads manager, transport directorate and road fund; refers to NR1/NR2 coastal exposure | EN | Search/PDF reference inspected; institutional discovery only, not current road status. |
+
+### Central Africa batch 1 — unresolved work
+
+- All eight country profiles remain **PARTIAL**; no Central African country is marked complete.
+- Priority road corridors have not been mapped comprehensively or searched route-by-route in English and local languages. The São Tomé and Príncipe NR1/NR2 references are discovery leads only.
+- Current immigration/border sources remain incomplete in most countries. Historical legal documents and secondary profiles are not current entry-rule notices.
+- Independent and local-language newsroom diversity remains incomplete outside the verified Radio Ndeke Luka entry; RTNC and RTVGE are public/government media sources.
+- Tourism/culture, event-occurrence and visitor-access sources remain pending for most countries. Do not report scheduled events as having occurred without occurrence evidence.
+- No continuously monitored road, police, airport, NOTAM or X feed was established in this batch. No conclusion about absence of incidents or alerts can be drawn.
+
+**Verification date:** 22 December 2026 EAT.  
+**Batch 1 status:** PARTIAL — aviation, border, road-institution and domestic-media sources identified across all eight Central African countries; corridor mapping and complete country-level source coverage remain open.
