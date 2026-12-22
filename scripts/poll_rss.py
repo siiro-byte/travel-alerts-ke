@@ -2,9 +2,9 @@
 """Zero-cost RSS poller for Travel Alerts.ke (stdlib only, no paid APIs).
 
 Fetches items published within the last 24 hours (EAT / UTC+3) from verified
-official and independent discovery RSS feeds, deduplicates against a local
-seen-URL state file, flags feeds that provide only pubDate without an explicit
-event date, and writes a Markdown digest.
+official and independent discovery RSS/Atom/RDF feeds, deduplicates against a
+local seen-URL state file, flags feeds that provide only pubDate without an
+explicit event date, and writes a Markdown digest.
 """
 
 from __future__ import annotations
@@ -79,6 +79,18 @@ FEEDS: List[Dict[str, str]] = [
         "region": "Global",
         "category": "Independent Media",
         "url": "https://www.france24.com/en/rss",
+    },
+    {
+        "name": "DW News — Africa",
+        "region": "Africa",
+        "category": "Independent Media",
+        "url": "https://rss.dw.com/rdf/rss-en-africa",
+    },
+    {
+        "name": "DW News — World",
+        "region": "Global",
+        "category": "Independent Media",
+        "url": "https://rss.dw.com/rdf/rss-en-world",
     },
     {
         "name": "Africanews",
@@ -189,6 +201,27 @@ def extract_items(xml_bytes: bytes, cutoff: dt.datetime) -> Tuple[List[Dict[str,
                     "link": link,
                     "published_eat": pub_dt.astimezone(EAT).strftime("%Y-%m-%d %H:%M EAT"),
                     "event_date": event_raw.strip() if event_raw else "",
+                }
+            )
+
+    # RSS 1.0 / RDF items (e.g., DW Africa, DW World)
+    rdf_ns = {
+        "rss": "http://purl.org/rss/1.0/",
+        "dc": "http://purl.org/dc/elements/1.1/",
+    }
+    for item in root.findall(".//rss:item", rdf_ns):
+        title = (item.findtext("rss:title", default="", namespaces=rdf_ns) or "").strip()
+        link = (item.findtext("rss:link", default="", namespaces=rdf_ns) or "").strip()
+        pub_raw = item.findtext("dc:date", default="", namespaces=rdf_ns)
+        pub_dt = parse_date(pub_raw)
+
+        if pub_dt and pub_dt >= cutoff and title and link:
+            items.append(
+                {
+                    "title": title,
+                    "link": link,
+                    "published_eat": pub_dt.astimezone(EAT).strftime("%Y-%m-%d %H:%M EAT"),
+                    "event_date": "",
                 }
             )
 
