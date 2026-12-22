@@ -51,6 +51,7 @@ jobs:
         run: |
           set -euo pipefail
           STAGE_DIR=".staging/natural-earth-register"
+          mkdir -p .staging
           python scripts/import_natural_earth_map_units.py \
             --download-source \
             --output-dir "$STAGE_DIR" \
