@@ -43,5 +43,34 @@ class ReviewQueueTests(unittest.TestCase):
         self.assertEqual(row["issue_type"], "AMBIGUOUS_WB_A3_MATCH")
         self.assertEqual(row["review_status"], "PENDING_REVIEW")
 
+
+    def test_multi_unit_code_is_separated_from_single_entity_candidate(self):
+        ne = self.ne + [
+            {"NE_ID":"7", "NAME":"Flemish", "NAME_LONG":"Flemish Region", "WB_A3":"-99", "ISO_A3_EH":"BEL"},
+            {"NE_ID":"8", "NAME":"Walloon", "NAME_LONG":"Walloon Region", "WB_A3":"-99", "ISO_A3_EH":"BEL"},
+        ]
+        wb = [{"world_bank_economy_name":"Belgium", "world_bank_code":"BEL"}]
+        rows, _ = build_queue(ne, wb, [])
+        row = rows[0]
+        self.assertEqual(row["issue_type"], "MULTI_MAP_UNIT_CODE_REVIEW")
+        self.assertEqual(row["suggested_action"], "REVIEW_MULTIPLE_MAP_UNITS_AND_PARENT_SCOPE")
+
+    def test_apostrophe_names_and_official_long_form_aliases(self):
+        undp = [
+            {"undp_country_or_territory_name":"Lao People's Democratic Republic"},
+            {"undp_country_or_territory_name":"Iran (Islamic Republic of)"},
+            {"undp_country_or_territory_name":"Korea (Democratic People's Rep. of)"},
+        ]
+        ne = self.ne + [
+            {"NE_ID":"9", "NAME":"Laos", "NAME_LONG":"Lao PDR"},
+            {"NE_ID":"10", "NAME":"Iran", "NAME_LONG":"Iran"},
+            {"NE_ID":"11", "NAME":"North Korea", "NAME_LONG":"Democratic People's Republic of Korea"},
+        ]
+        rows, _ = build_queue(ne, [], undp)
+        by_name = {r["source_identifier"]: r for r in rows}
+        self.assertEqual(by_name["Lao People's Democratic Republic"]["suggested_entity_names"], "Laos")
+        self.assertEqual(by_name["Iran (Islamic Republic of)"]["suggested_entity_names"], "Iran")
+        self.assertEqual(by_name["Korea (Democratic People's Rep. of)"]["suggested_entity_names"], "North Korea")
+
 if __name__ == "__main__":
     unittest.main()

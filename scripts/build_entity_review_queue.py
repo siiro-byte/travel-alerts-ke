@@ -28,6 +28,7 @@ NAME_ALIASES = {
     "bosnia and herzegovina": ["Fed. of Bos. & Herz.", "Rep. Srpska", "Brcko District"],
     "moldova republic of": ["Moldova"],
     "iran islamic republic": ["Iran"],
+    "iran islamic republic of": ["Iran"],
     "viet nam": ["Vietnam"],
     "bolivia plurinational state of": ["Bolivia"],
     "venezuela bolivarian republic of": ["Venezuela"],
@@ -61,7 +62,7 @@ def clean(value) -> str:
 
 
 def normalise(value: str) -> str:
-    value = unicodedata.normalize("NFKD", clean(value)).casefold()
+    value = unicodedata.normalize("NFKD", clean(value)).casefold().replace("’", "").replace("'", "")
     value = "".join(ch for ch in value if not unicodedata.combining(ch))
     return " ".join(re.findall(r"[a-z0-9]+", value))
 
@@ -135,9 +136,14 @@ def build_queue(ne_rows: list[dict], wb_rows: list[dict], undp_rows: list[dict])
             ids = sorted({eid for _, eid in secondary})
             names = [clean(by_ne_id[eid.removeprefix("NE-MU-")].get("NAME")) for eid in ids]
             basis = "; ".join(f"{field} exact code -> {eid}" for field, eid in secondary)
+            multiple = len(ids) > 1
             add("World Bank FY2027", code, name, WB_SOURCE_URL, "FY2027", "2025",
-                "ALTERNATE_IDENTIFIER_CANDIDATE", "REVIEW_CODE_NAMESPACE_AND_ENTITY_SCOPE", ids, names,
-                basis, "Candidate only: World Bank code equals a Natural Earth ISO/admin code field, not WB_A3. Verify namespace compatibility and whether the target map unit represents the source economy.")
+                "MULTI_MAP_UNIT_CODE_REVIEW" if multiple else "ALTERNATE_IDENTIFIER_CANDIDATE",
+                "REVIEW_MULTIPLE_MAP_UNITS_AND_PARENT_SCOPE" if multiple else "REVIEW_CODE_NAMESPACE_AND_ENTITY_SCOPE",
+                ids, names, basis,
+                "Candidate only: World Bank code equals a Natural Earth ISO/admin code field, not WB_A3. "
+                + ("The code occurs across multiple map units; review source scope and whether a parent/composite entity is required. " if multiple else "")
+                + "Verify namespace compatibility and whether the target map unit represents the source economy.")
             continue
         key = normalise(name)
         exact = sorted(name_index.get(key, set())) if key else []

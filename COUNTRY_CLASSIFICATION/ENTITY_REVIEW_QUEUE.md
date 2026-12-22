@@ -11,7 +11,7 @@ Natural Earth names and boundaries are cartographic. A source record may refer t
 ## Matching logic
 
 1. The existing first-pass World Bank candidates use exact `WB_A3` equality. The queue captures records not resolved by that pass.
-2. Secondary exact matches against Natural Earth `ISO_A3_EH`, `ISO_A3` or `ADM0_ISO` are suggestions only. The World Bank identifier namespace is not silently re-labelled as an ISO identifier.
+2. Secondary exact matches against Natural Earth `ISO_A3_EH`, `ISO_A3` or `ADM0_ISO` are suggestions only. The World Bank identifier namespace is not silently re-labelled as an ISO identifier. If a code appears on multiple map units, it is explicitly labelled `MULTI_MAP_UNIT_CODE_REVIEW` and cannot be selected automatically.
 3. Exact normalised names and the curated alias dictionary are discovery aids only. They never verify a crosswalk.
 4. Multi-unit suggestions indicate a possible missing parent entity or composite statistical unit. They do not establish the relationship type.
 5. Records with no defensible candidate remain unresolved and may require a new pending entity after scope and source identity review.
