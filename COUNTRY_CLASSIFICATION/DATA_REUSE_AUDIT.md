@@ -68,3 +68,12 @@ The master register must not be described as complete until all of the following
 - **Not yet done:** no World Bank or UNDP country-level CSV has been committed; no master register has been populated; no automated validation or refresh process has been installed.
 - **Blocked:** IMF bulk dataset population pending explicit permission for automated bulk download and confirmation of any commercial reuse conditions.
 - **Next safe execution step:** extract and validate World Bank FY2027 and UNDP HDR 2026 into separate source-specific datasets first. Merge into the canonical master register only after the agreed M49 lookup strategy and entity matching are applied.
+
+
+## Execution attempt — 22 December 2026
+
+- Located the World Bank's official FY2027 current-classification XLSX resource: https://ddh-openapi.worldbank.org/resources/DR0095333/download.
+- Located the official UNDP HDR 2026 Table 1 PDF: https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf.
+- Attempted to retrieve both official files into the available execution environment for structured parsing. Both file-download attempts failed. No local source file was obtained, parsed or transformed.
+- The web research view exposes the World Bank FY2027 group lists and parsed UNDP table content, but that is not a verified substitute for obtaining and validating the complete source files for a programmatic population run.
+- **Stop condition:** do not create country-level CSVs from partial excerpts or manually reconstructed lists. Population remains pending until the official files can be retrieved through a permitted, working route.
