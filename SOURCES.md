@@ -410,6 +410,25 @@ Australia and New Zealand remain in the existing Oceania table. The following so
 | Tonga | Polynesia | Pending verification |
 | Tuvalu | Polynesia | Pending verification |
 
+
+### Oceania — additional territory / area records
+
+| Area | Status | Source fields |
+|---|---|---|
+| American Samoa | United States territory | Pending verification |
+| Cook Islands | Self-governing state in free association with New Zealand | Pending verification |
+| French Polynesia | French overseas collectivity | Pending verification |
+| Guam | United States territory | Pending verification |
+| New Caledonia | French sui generis collectivity | Pending verification |
+| Niue | Self-governing state in free association with New Zealand | Pending verification |
+| Norfolk Island | External territory of Australia | Pending verification |
+| Northern Mariana Islands | United States commonwealth / territory | Pending verification |
+| Pitcairn Islands | British Overseas Territory | Pending verification |
+| Tokelau | Territory of New Zealand | Pending verification |
+| Wallis and Futuna | French overseas collectivity | Pending verification |
+| Christmas Island | External territory of Australia | Pending verification |
+| Cocos (Keeling) Islands | External territory of Australia | Pending verification |
+
 ### Europe — additional country records
 
 The existing Europe table retains the United Kingdom, France, Germany, Netherlands, Turkey, Spain and Italy. The following entries expand the registry to the remaining European countries. Russia is included as a transcontinental country; Turkey is already listed above.
