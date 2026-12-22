@@ -335,6 +335,214 @@ Expanded 18 December 2026 from the 15-country pilot list to all **54 African cou
 | Equatorial Guinea | `ES:es` / `FR:fr` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 | São Tomé and Príncipe | `PT:pt-150` / `US:en` | Use checklist | Use checklist | Use checklist | Use checklist (pending verification) | Use checklist (pending verification) |
 
+
+## Global geographic coverage expansion — complete country and area inventory
+
+Expanded 22 December 2026 following the regional coverage audit. Geographic grouping follows the UN Statistics Division M49 country/area framework as a consistent monitoring convention; it is a statistical geography, not a statement on sovereignty or political status. Existing detailed country rows above remain the operational records. The entries below fill geographic gaps and are **country/area coverage records**, not verified source directories.
+
+**Coverage rule:** Each named sovereign country is in scope on every relevant regional research pass. Areas and territories are listed separately and must not be counted as sovereign states. For every new entry, the national/territorial authority, aviation body, road/traffic authority, domestic newsroom, and official social accounts remain **pending verification** until directly checked. Do not infer that a placeholder is a usable source.
+
+### East Asia — additional country / area records
+
+| Country / area | Status | Source fields |
+|---|---|---|
+| Democratic People's Republic of Korea (DPRK) | Country | Pending verification |
+| Mongolia | Country | Pending verification |
+| Macao (Macao SAR) | Special administrative area | Pending verification |
+
+### Southeast Asia — additional country records
+
+| Country | Status | Source fields |
+|---|---|---|
+| Brunei Darussalam | Country | Pending verification |
+| Cambodia | Country | Pending verification |
+| Lao People's Democratic Republic (Laos) | Country | Pending verification |
+| Myanmar | Country | Pending verification |
+| Timor-Leste | Country | Pending verification |
+
+### South Asia — additional country records
+
+| Country | Status | Source fields |
+|---|---|---|
+| Afghanistan | Country | Pending verification |
+| Bangladesh | Country | Pending verification |
+| Bhutan | Country | Pending verification |
+| Maldives | Country | Pending verification |
+| Nepal | Country | Pending verification |
+
+### Central Asia — full country coverage
+
+| Country | Status | Source fields |
+|---|---|---|
+| Kazakhstan | Country | Pending verification |
+| Kyrgyzstan | Country | Pending verification |
+| Tajikistan | Country | Pending verification |
+| Turkmenistan | Country | Pending verification |
+| Uzbekistan | Country | Pending verification |
+
+### Western Asia / Caucasus — additional country records
+
+The existing Middle East section retains its 14-country operational core. These additional Western Asian countries are included here to close the wider geographic gap; Turkey remains in the existing Europe table but is also a Western Asian country under M49 geography. Cyprus is grouped with Western Asia for consistency with M49.
+
+| Country | Status | Source fields |
+|---|---|---|
+| Armenia | Country | Pending verification |
+| Azerbaijan | Country | Pending verification |
+| Cyprus | Country | Pending verification |
+| Georgia | Country | Pending verification |
+
+### Oceania — Pacific island country records
+
+Australia and New Zealand remain in the existing Oceania table. The following sovereign island states complete the country inventory across Melanesia, Micronesia and Polynesia.
+
+| Country | Subregion | Source fields |
+|---|---|---|
+| Fiji | Melanesia | Pending verification |
+| Papua New Guinea | Melanesia | Pending verification |
+| Solomon Islands | Melanesia | Pending verification |
+| Vanuatu | Melanesia | Pending verification |
+| Kiribati | Micronesia | Pending verification |
+| Marshall Islands | Micronesia | Pending verification |
+| Federated States of Micronesia | Micronesia | Pending verification |
+| Nauru | Micronesia | Pending verification |
+| Palau | Micronesia | Pending verification |
+| Samoa | Polynesia | Pending verification |
+| Tonga | Polynesia | Pending verification |
+| Tuvalu | Polynesia | Pending verification |
+
+### Europe — additional country records
+
+The existing Europe table retains the United Kingdom, France, Germany, Netherlands, Turkey, Spain and Italy. The following entries expand the registry to the remaining European countries. Russia is included as a transcontinental country; Turkey is already listed above.
+
+| Country | Status | Source fields |
+|---|---|---|
+| Albania | Country | Pending verification |
+| Andorra | Country | Pending verification |
+| Austria | Country | Pending verification |
+| Belarus | Country | Pending verification |
+| Belgium | Country | Pending verification |
+| Bosnia and Herzegovina | Country | Pending verification |
+| Bulgaria | Country | Pending verification |
+| Croatia | Country | Pending verification |
+| Czechia | Country | Pending verification |
+| Denmark | Country | Pending verification |
+| Estonia | Country | Pending verification |
+| Finland | Country | Pending verification |
+| Greece | Country | Pending verification |
+| Hungary | Country | Pending verification |
+| Iceland | Country | Pending verification |
+| Ireland | Country | Pending verification |
+| Latvia | Country | Pending verification |
+| Liechtenstein | Country | Pending verification |
+| Lithuania | Country | Pending verification |
+| Luxembourg | Country | Pending verification |
+| Malta | Country | Pending verification |
+| Moldova (Republic of Moldova) | Country | Pending verification |
+| Monaco | Country | Pending verification |
+| Montenegro | Country | Pending verification |
+| North Macedonia | Country | Pending verification |
+| Norway | Country | Pending verification |
+| Poland | Country | Pending verification |
+| Portugal | Country | Pending verification |
+| Romania | Country | Pending verification |
+| Russian Federation | Country (transcontinental) | Pending verification |
+| San Marino | Country | Pending verification |
+| Serbia | Country | Pending verification |
+| Slovakia | Country | Pending verification |
+| Slovenia | Country | Pending verification |
+| Sweden | Country | Pending verification |
+| Switzerland | Country | Pending verification |
+| Ukraine | Country | Pending verification |
+| Holy See | Country / sovereign entity | Pending verification |
+
+### Northern America — additional area records
+
+The United States, Canada and Mexico remain in the existing North America table. These additional areas are listed separately and are not sovereign countries.
+
+| Area | Status | Source fields |
+|---|---|---|
+| Bermuda | British Overseas Territory | Pending verification |
+| Greenland | Autonomous territory within the Kingdom of Denmark | Pending verification |
+| Saint Pierre and Miquelon | French overseas collectivity | Pending verification |
+
+### Central America — full country coverage
+
+| Country | Status | Source fields |
+|---|---|---|
+| Belize | Country | Pending verification |
+| Costa Rica | Country | Pending verification |
+| El Salvador | Country | Pending verification |
+| Guatemala | Country | Pending verification |
+| Honduras | Country | Pending verification |
+| Nicaragua | Country | Pending verification |
+| Panama | Country | Pending verification |
+
+### Caribbean — full sovereign-country coverage
+
+| Country | Status | Source fields |
+|---|---|---|
+| Antigua and Barbuda | Country | Pending verification |
+| The Bahamas | Country | Pending verification |
+| Barbados | Country | Pending verification |
+| Cuba | Country | Pending verification |
+| Dominica | Country | Pending verification |
+| Dominican Republic | Country | Pending verification |
+| Grenada | Country | Pending verification |
+| Haiti | Country | Pending verification |
+| Jamaica | Country | Pending verification |
+| Saint Kitts and Nevis | Country | Pending verification |
+| Saint Lucia | Country | Pending verification |
+| Saint Vincent and the Grenadines | Country | Pending verification |
+| Trinidad and Tobago | Country | Pending verification |
+
+### Caribbean — additional territory / area records
+
+| Area | Status | Source fields |
+|---|---|---|
+| Anguilla | British Overseas Territory | Pending verification |
+| Aruba | Kingdom of the Netherlands constituent country | Pending verification |
+| Bonaire, Sint Eustatius and Saba | Caribbean Netherlands special municipalities | Pending verification |
+| British Virgin Islands | British Overseas Territory | Pending verification |
+| Cayman Islands | British Overseas Territory | Pending verification |
+| Curaçao | Kingdom of the Netherlands constituent country | Pending verification |
+| Guadeloupe | French overseas department/region | Pending verification |
+| Martinique | French overseas territorial collectivity | Pending verification |
+| Montserrat | British Overseas Territory | Pending verification |
+| Puerto Rico | United States territory | Pending verification |
+| Saint Barthélemy | French overseas collectivity | Pending verification |
+| Saint Martin (French part) | French overseas collectivity | Pending verification |
+| Sint Maarten | Kingdom of the Netherlands constituent country | Pending verification |
+| Turks and Caicos Islands | British Overseas Territory | Pending verification |
+| United States Virgin Islands | United States territory | Pending verification |
+
+### Africa — additional area records
+
+The existing African registry retains all 54 sovereign African countries. These areas are listed separately for traveller-impact monitoring and are not included in the 54-country count.
+
+| Area | Status | Source fields |
+|---|---|---|
+| Western Sahara | Disputed territory / UN-listed Non-Self-Governing Territory | Pending verification |
+| Réunion | French overseas department/region | Pending verification |
+| Mayotte | French overseas department/region | Pending verification |
+| Canary Islands | Autonomous community of Spain | Pending verification |
+| Ceuta | Autonomous city of Spain | Pending verification |
+| Melilla | Autonomous city of Spain | Pending verification |
+
+### Europe — additional area records
+
+| Area | Status | Source fields |
+|---|---|---|
+| Faroe Islands | Autonomous territory within the Kingdom of Denmark | Pending verification |
+| Gibraltar | British Overseas Territory | Pending verification |
+| Guernsey | British Crown Dependency | Pending verification |
+| Isle of Man | British Crown Dependency | Pending verification |
+| Jersey | British Crown Dependency | Pending verification |
+| Åland Islands | Autonomous region of Finland | Pending verification |
+
+### Global source-completion requirement for added records
+
+For each added country or area, complete the existing source schema during country research: exact foreign-affairs and immigration authority; health authority; civil aviation regulator and air-navigation provider; airport operator; meteorological service; police/emergency authority; roads/highways and traffic-police authority with named priority corridors; rail/port/ferry operators where relevant; tourism authority; official gazette; verified domestic/local-language newsrooms; and official social accounts. Record direct URLs, language, date checked and the exact fact each source can establish. Until that work is completed, treat all source fields above as pending and use the national authority discovery checklist below.
+
 ## National authority discovery checklist
 
 For every country relevant to a candidate alert, identify and use the current official source for the specific subject:
