@@ -24,3 +24,12 @@
 - Attempts to retrieve both files into the available execution environment failed; no source file was obtained, parsed or transformed.
 - The official web pages and parsed excerpts are not being substituted for complete machine-readable source files.
 - **Stopped before data population:** no reconstructed or partial country-level CSVs were created. Resume only when the official files can be retrieved through a permitted working route.
+
+
+## 2026-12-22 — Manual source feasibility workflow added
+
+- Added a manual-only GitHub Actions workflow for official World Bank FY2027 and UNDP HDR 2026 XLSX download and workbook structure inspection.
+- Added a read-only downloader/inspector, synthetic workbook tests and feasibility documentation.
+- Local Python compilation and both unit tests passed.
+- GitHub Actions execution remains pending because no workflow-dispatch capability is exposed through the connected GitHub tools; manual owner trigger required.
+- No classification data was committed and the master register remains unpopulated.
