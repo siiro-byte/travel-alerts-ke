@@ -8,6 +8,7 @@ on:
       - "COUNTRY_CLASSIFICATION/**"
       - "scripts/**country*"
       - "scripts/import_natural_earth_map_units.py"
+      - "scripts/build_source_crosswalk_candidates.py"
       - "tests/**"
       - ".github/workflows/entity_register_validation.yml"
   pull_request:
@@ -57,10 +58,7 @@ jobs:
             --output-dir "$STAGE_DIR" \
             --verified-date "$(date -u -d '+3 hours' +%F)" \
             > "$STAGE_DIR.import-report.json"
-          python scripts/build_source_crosswalk_candidates.py \\
-            --source-dir .cache/natural-earth-map-units \\
-            --output-dir "$STAGE_DIR" \\
-            > "$STAGE_DIR.classification-candidate-report.json"
+          python scripts/build_source_crosswalk_candidates.py --source-dir .cache/natural-earth-map-units --output-dir "$STAGE_DIR" > "$STAGE_DIR.classification-candidate-report.json"
           for table in ENTITY_RELATIONSHIPS.csv ORGANISATION_MEMBERSHIPS.csv; do
             cp "COUNTRY_CLASSIFICATION/data/$table" "$STAGE_DIR/$table"
           done
