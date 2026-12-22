@@ -1,0 +1,70 @@
+# Classification data reuse and population audit
+
+**Audit date:** 22 December 2026  
+**Repository:** `siiro-byte/travel-alerts-ke`  
+**Purpose:** Establish which official classification datasets can be populated into repository data files without assuming that access equals permission to redistribute.
+
+## Decision summary
+
+| Source | Verified source / vintage | Reuse position | Population decision |
+|---|---|---|---|
+| UN Statistics Division M49 | Current online M49 table | Official online table provides the authoritative country/area names, codes and geographic hierarchy. This project has selected the live official table as its reference and lookup source rather than copying an unofficial mirror. | Keep as live reference/lookup. Do not import a substitute M49 master list in this phase. |
+| IMF WEO | October 2026 WEO | IMF's special statistical-data terms permit download, extraction, copying, derivative works, publication and distribution with accurate attribution. However, IMF terms prohibit automated bulk downloads without explicit permission and direct potential commercial reuse enquiries to copyright@imf.org. General content terms separately restrict systematic automated copying. | **HOLD bulk population.** Do not automate a bulk download or mirror the full IMF country-group composition file without explicit permission. Continue to cite the official WEO vintage and methodology. |
+| World Bank | FY2027 country and lending groups; 2025 Atlas GNI thresholds | World Bank dataset terms generally permit copying, adaptation and sharing under CC BY 4.0, with attribution, a link to terms, no implied endorsement and exceptions for third-party datasets. The official country-and-lending-groups page publishes the current group lists and thresholds. | **Eligible for population**, subject to extracting the official source, filtering aggregate records, preserving economy names and recording FY2027. No file has yet been imported or validated. |
+| UNDP | Human Development Report 2026; HDI data year 2025 | UNDP's HDR website materials are under CC BY 3.0 IGO. Attribution, license link and notice of changes are required. UNDP states HDI values and rankings are recalculated annually; historical vintages must not be treated as directly comparable. | **Eligible for population**, using the official 2026 Table 1 and its country/territory coverage. Preserve missing HDI values as unavailable, not zero. No file has yet been imported or validated. |
+
+## Verified source facts
+
+### UN Statistics Division — M49
+
+- Official source: https://unstats.un.org/unsd/methodology/M49/
+- The current online table supplies country/area names, three-digit M49 codes, ISO alpha-3 identifiers and geographic groupings.
+- M49 states that statistical group assignments do not imply political or sovereign status.
+- The project decision is to retain this official table as the live geographic reference and use its codes/geography as lookup keys. Do not replace it with a third-party mirror or infer political status from M49.
+
+### IMF — WEO
+
+- Official dataset: https://data.imf.org/Datasets/WEO
+- Vintage located: October 2026.
+- The official portal identifies a downloadable entire-dataset workbook with country, country-group and commodity-price sheets.
+- IMF statistical-data terms permit reuse with attribution and require data to be represented accurately; material transformation must be disclosed.
+- IMF site terms prohibit bulk downloads by automated technology without explicit permission. Potential commercial reuse requires contacting copyright@imf.org.
+- The repository is public and its future commercial use has not been ruled out. Therefore, no automated bulk extraction or redistribution of the WEO country-group composition dataset is approved by this audit.
+
+### World Bank
+
+- Official classification page: https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups-
+- Current fiscal year: FY2027, based on 2025 Atlas-method GNI per capita.
+- Thresholds published for FY2027: low income at USD 1,175 or less; lower-middle income USD 1,176–4,635; upper-middle income USD 4,636–14,375; high income above USD 14,375.
+- The World Bank page uses “country” and “economy” interchangeably for territories with separate statistical reporting; this does not imply political independence.
+- The API includes aggregate entities as well as country/economy records. Aggregate records must be excluded from the country/area register, not treated as countries.
+- Attribution must identify the World Bank, dataset and source URL. Do not imply World Bank endorsement. Check metadata for third-party exceptions before redistributing any particular dataset.
+
+### UNDP — HDI
+
+- Official report: https://hdr.undp.org/content/human-development-report-2026
+- Official Table 1: https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf
+- Report posted 1 December 2026; HDI reference data year is 2025.
+- Table 1 presents ranked country/territory rows across the four human-development categories and a separate “Other countries or territories” section with entries for which HDI values are unavailable.
+- The “Other countries or territories” rows must be retained as explicit non-availability records if included in the source-specific file; do not assign an HDI category or numeric value.
+- UNDP says the complete HDI series is recalculated annually using the latest data and methodology. Keep the report vintage and reference year and do not directly compare values from different report vintages without explaining the recalculation.
+
+## Data population gate
+
+The master register must not be described as complete until all of the following are true:
+
+1. The selected official source file or table has been retrieved and its actual file format and coverage recorded.
+2. Each source's reuse terms have been checked for the intended storage and redistribution.
+3. Records are joined by ISO identifiers where available; name-only matches are manually reviewed.
+4. Aggregate rows are excluded from country/area rows and separately documented where useful.
+5. Source-specific non-coverage is retained as `NOT_CLASSIFIED`, `NOT_AVAILABLE` or `NOT_APPLICABLE`; blanks are not interpreted as negative values.
+6. Dataset vintage, reference year, retrieval date and source URL are recorded.
+7. Duplicate keys, unmatched names, missing values and regional totals are validated.
+8. The final file is read back from GitHub and checked against the acceptance tests in `README.md`.
+
+## Current execution status
+
+- **Verified:** repository write access; official source pages; source vintages; source-specific reuse terms summarised above.
+- **Not yet done:** no World Bank or UNDP country-level CSV has been committed; no master register has been populated; no automated validation or refresh process has been installed.
+- **Blocked:** IMF bulk dataset population pending explicit permission for automated bulk download and confirmation of any commercial reuse conditions.
+- **Next safe execution step:** extract and validate World Bank FY2027 and UNDP HDR 2026 into separate source-specific datasets first. Merge into the canonical master register only after the agreed M49 lookup strategy and entity matching are applied.
