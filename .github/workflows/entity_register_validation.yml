@@ -9,6 +9,7 @@ on:
       - "scripts/**country*"
       - "scripts/import_natural_earth_map_units.py"
       - "scripts/build_source_crosswalk_candidates.py"
+      - "scripts/build_entity_review_queue.py"
       - "tests/**"
       - ".github/workflows/entity_register_validation.yml"
   pull_request:
@@ -17,6 +18,7 @@ on:
       - "scripts/**country*"
       - "scripts/import_natural_earth_map_units.py"
       - "scripts/build_source_crosswalk_candidates.py"
+      - "scripts/build_entity_review_queue.py"
       - "tests/**"
       - ".github/workflows/entity_register_validation.yml"
   workflow_dispatch:
@@ -60,6 +62,7 @@ jobs:
             --verified-date "$(date -u -d '+3 hours' +%F)" \
             > "$STAGE_DIR.import-report.json"
           python scripts/build_source_crosswalk_candidates.py --source-dir .cache/natural-earth-map-units --output-dir "$STAGE_DIR" > "$STAGE_DIR.classification-candidate-report.json"
+          python scripts/build_entity_review_queue.py --source-dir .cache/natural-earth-map-units --output-dir "$STAGE_DIR" > "$STAGE_DIR.review-queue-stdout.json"
           for table in ENTITY_RELATIONSHIPS.csv ORGANISATION_MEMBERSHIPS.csv; do
             cp "COUNTRY_CLASSIFICATION/data/$table" "$STAGE_DIR/$table"
           done
@@ -81,9 +84,15 @@ jobs:
               crosswalks = list(csv.DictReader(f))
           with (p / "CLASSIFICATION_VALUES.csv").open(encoding="utf-8", newline="") as f:
               classifications = list(csv.DictReader(f))
+          with (p / "ENTITY_REVIEW_QUEUE.csv").open(encoding="utf-8", newline="") as f:
+              review_queue = list(csv.DictReader(f))
+          queue_report = json.loads((p / "entity-review-queue-report.json").read_text())
           assert all(r["review_status"] == "PENDING_REVIEW" for r in crosswalks)
           assert all(r["record_status"] == "PENDING_REVIEW" for r in classifications)
-          print(json.dumps({"staged_entities": len(rows), "crosswalk_candidates": len(crosswalks), "classification_candidates": len(classifications), "validation": report}, indent=2))
+          assert len(review_queue) == 44, f"expected 44 review records, got {len(review_queue)}"
+          assert all(r["review_status"] == "PENDING_REVIEW" for r in review_queue)
+          assert queue_report["verified_mappings_created"] == 0 and queue_report["production_register_changes"] == 0
+          print(json.dumps({"staged_entities": len(rows), "crosswalk_candidates": len(crosswalks), "classification_candidates": len(classifications), "review_queue_records": len(review_queue), "review_queue_report": queue_report, "validation": report}, indent=2))
           PY
       - name: Upload validated staging CSVs and reports
         if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
