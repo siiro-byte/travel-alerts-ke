@@ -1,0 +1,41 @@
+name: Entity Register Validation
+
+on:
+  push:
+    branches:
+      - feature/global-entity-register-framework
+    paths:
+      - "COUNTRY_CLASSIFICATION/**"
+      - "scripts/validate_country_entity_register.py"
+      - "tests/test_country_entity_register.py"
+      - ".github/workflows/entity_register_validation.yml"
+  pull_request:
+    paths:
+      - "COUNTRY_CLASSIFICATION/**"
+      - "scripts/validate_country_entity_register.py"
+      - "tests/test_country_entity_register.py"
+      - ".github/workflows/entity_register_validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate empty scaffold structure
+        run: python scripts/validate_country_entity_register.py --allow-empty
+      - name: Confirm production gate remains closed
+        run: |
+          if python scripts/validate_country_entity_register.py; then
+            echo "Expected empty-register production validation to fail."
+            exit 1
+          fi
