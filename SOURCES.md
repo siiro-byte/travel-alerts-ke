@@ -825,6 +825,9 @@ Australia and New Zealand remain in the existing Oceania table. The following so
 | Wallis and Futuna | French overseas collectivity | Pending verification |
 | Christmas Island | External territory of Australia | Pending verification |
 | Cocos (Keeling) Islands | External territory of Australia | Pending verification |
+| Ashmore and Cartier Islands | External territory of Australia; restricted remote territory | Pending verification |
+| Coral Sea Islands | External territory of Australia; largely uninhabited | Pending verification |
+| Heard Island and McDonald Islands | External territory of Australia; remote subantarctic territory | Pending verification |
 
 ### Europe — additional country records
 
@@ -880,6 +883,7 @@ The United States, Canada and Mexico remain in the existing North America table.
 | Bermuda | British Overseas Territory | Pending verification |
 | Greenland | Autonomous territory within the Kingdom of Denmark | Pending verification |
 | Saint Pierre and Miquelon | French overseas collectivity | Pending verification |
+| British Indian Ocean Territory (Chagos Archipelago) | British Overseas Territory; sovereignty status disputed internationally | Pending verification |
 
 ### Central America — full country coverage
 
@@ -930,6 +934,7 @@ The United States, Canada and Mexico remain in the existing North America table.
 | Sint Maarten | Kingdom of the Netherlands constituent country | Pending verification |
 | Turks and Caicos Islands | British Overseas Territory | Pending verification |
 | United States Virgin Islands | United States territory | Pending verification |
+| British Indian Ocean Territory | British Overseas Territory; sovereignty status disputed internationally | Pending verification |
 
 ### Africa — additional area records
 
@@ -943,6 +948,9 @@ The existing African registry retains all 54 sovereign African countries. These 
 | Canary Islands | Autonomous community of Spain | Pending verification |
 | Ceuta | Autonomous city of Spain | Pending verification |
 | Melilla | Autonomous city of Spain | Pending verification |
+| Saint Helena, Ascension Island and Tristan da Cunha | British Overseas Territory; three distinct island groups under one territory | Pending verification |
+| South Georgia and the South Sandwich Islands | British Overseas Territory; sovereignty disputed with Argentina | Pending verification |
+| British Antarctic Territory | British Overseas Territory; Antarctic Treaty claims framework applies | Pending verification |
 
 ### Europe — additional area records
 
@@ -954,6 +962,17 @@ The existing African registry retains all 54 sovereign African countries. These 
 | Isle of Man | British Crown Dependency | Pending verification |
 | Jersey | British Crown Dependency | Pending verification |
 | Åland Islands | Autonomous region of Finland | Pending verification |
+| Svalbard | Norwegian archipelago under Norwegian sovereignty with treaty-specific rules | Pending verification |
+| Jan Mayen | Norwegian territory; sparsely populated/uninhabited administrative area | Pending verification |
+| Madeira | Autonomous region of Portugal | Pending verification |
+| Azores | Autonomous region of Portugal | Pending verification |
+| Akrotiri and Dhekelia | United Kingdom Sovereign Base Areas on Cyprus | Pending verification |
+
+### Asia — additional territory / area records
+
+| Area | Status | Source fields |
+|---|---|---|
+| Macau (Macao) | Special Administrative Region of China | Pending verification |
 
 ### Global source-completion requirement for added records
 
@@ -1859,3 +1878,25 @@ The mandatory research rules (official, industry and legislative updates; parks 
 
 **Verification date:** 22 December 2026 EAT.  
 **Batch 10 status:** PARTIAL — all nine USMOI island units have a verified federal refuge or memorial access route; routine visitor transport, current island-specific weather/emergency feeds, NOAA zone-specific marine rules and any permitted special-access opportunities require case-by-case verification.
+
+
+## Global territory and dependency coverage audit — batch 11 (22 December 2026)
+
+**Audit basis:** Existing regional territory tables and source entries were compared against the UK Foreign, Commonwealth & Development Office's current list of 14 UK Overseas Territories and the U.S. Department of State's Dependencies and Areas of Special Sovereignty reference. These are reference frameworks, not exhaustive universal lists; each jurisdiction's constitutional and sovereignty status must be represented separately. Sources: [UK FCDO — UK Overseas Territory names, updated 15 September 2026](https://www.gov.uk/csv-preview/6aa9384ff1f8d2a39605f801/FCDO_UK_Overseas_Territories_-_11_Sep_2026.csv); [U.S. Department of State — Dependencies and Areas of Special Sovereignty](https://2021-2025.state.gov/dependencies-and-areas-of-special-sovereignty/).
+
+**Coverage corrections added to the geographic inventory:** Saint Helena, Ascension and Tristan da Cunha; South Georgia and the South Sandwich Islands; British Antarctic Territory; British Indian Ocean Territory; Akrotiri and Dhekelia; Svalbard; Jan Mayen; Madeira; Azores; Macau; Ashmore and Cartier Islands; Coral Sea Islands; Heard Island and McDonald Islands. These rows are discovery tasks only: source fields remain pending until the responsible authorities and current links are individually inspected.
+
+**Classification controls:**
+- Saint Helena, Ascension and Tristan da Cunha form one UK Overseas Territory but are three geographically distinct island groups; source discovery and travel access must be checked separately. [FCDO travel advice](https://www.gov.uk/foreign-travel-advice/st-helena-ascension-and-tristan-da-cunha).
+- Macau is a Special Administrative Region of China, not a sovereign state.
+- Svalbard is under Norwegian sovereignty with treaty-specific arrangements; Jan Mayen is a separate Norwegian territory and should not be treated as a conventional inhabited destination.
+- Madeira and the Azores are autonomous regions of Portugal, not dependencies or sovereign countries.
+- Akrotiri and Dhekelia are UK Sovereign Base Areas on Cyprus, not ordinary UK Overseas Territories.
+- British Indian Ocean Territory, South Georgia and the South Sandwich Islands, and the Falkland Islands have sovereignty/claim sensitivities. Record administration and competing claims separately; do not present disputed sovereignty as settled.
+- Ashmore and Cartier, Coral Sea, and Heard and McDonald are remote Australian external territories; their inclusion is for jurisdictional and operational awareness, not an assumption of routine visitor access.
+- Antarctica is governed by the Antarctic Treaty system and should not be represented as a conventional sovereign dependency.
+
+**Known remaining audit work:** verify the actual source inventory and jurisdictional status for every pending territory row; distinguish Cook Islands and Niue (self-governing states in free association with New Zealand) from dependent territories; review Clipperton Island and other French-administered remote areas; confirm the full Australian, Norwegian and New Zealand outlying-island lists; review Indian Union Territories and Zanzibar's autonomous status where traveller-impact monitoring warrants separate routing; and verify whether any named areas are already covered under another regional heading before creating duplicates. The present pass is a geographic gap audit, not a claim that all territories are now source-complete.
+
+**Verification date:** 22 December 2026 EAT.  
+**Batch 11 status:** PARTIAL — geographic inventory expanded with identified omissions; primary immigration, aviation, weather, emergency, road/port, event and local-news sources for the newly added rows remain pending verification. No continuous monitoring is established.
