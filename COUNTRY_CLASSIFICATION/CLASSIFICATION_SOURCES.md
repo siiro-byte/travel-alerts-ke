@@ -4,7 +4,7 @@ Checked/retrieved for this framework on **22 December 2026**. Retrieval confirms
 
 | Organisation | Dataset / method | Official source | Current vintage located | Data population status |
 |---|---|---|---|---|
-| UN Statistics Division | M49 country/area codes, regions, LDC, LLDC, SIDS | https://unstats.un.org/unsd/methodology/M49/ | Current online M49 table | Official live reference only. No M49 content copied into the repository. Redistribution/derivative-use permission request prepared; not yet sent. |
+| UN Statistics Division | M49 country/area codes, regions, LDC, LLDC, SIDS | https://unstats.un.org/unsd/methodology/M49/ | Current online M49 table | Official live reference only. No M49 content copied into the repository. Reuse terms must be documented before any repository import or derivative mapping. |
 | IMF | WEO advanced economies / EMDE and LIDC | https://data.imf.org/Datasets/WEO | October 2026 WEO | No bulk extraction. Await explicit permission for automated bulk download and confirmation of any commercial reuse conditions. |
 | World Bank | Income groups and operational lending categories | https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups- | FY2027 | Source-specific CSV published: 218 economies. No M49 or UNDP reconciliation. |
 | UNDP | HDI category, value and rank | https://hdr.undp.org/content/human-development-report-2026 | HDR 2026; HDI data year 2025 | Source-specific CSV published: 193 classified rows and two explicit unavailable rows. No M49 or World Bank reconciliation. |
