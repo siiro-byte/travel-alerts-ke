@@ -16,6 +16,7 @@ on:
       - "COUNTRY_CLASSIFICATION/**"
       - "scripts/**country*"
       - "scripts/import_natural_earth_map_units.py"
+      - "scripts/build_source_crosswalk_candidates.py"
       - "tests/**"
       - ".github/workflows/entity_register_validation.yml"
   workflow_dispatch:
