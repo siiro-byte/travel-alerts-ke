@@ -21,6 +21,14 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Restore seen RSS URLs cache
+        uses: actions/cache@v4
+        with:
+          path: seen_rss_urls.json
+          key: rss-seen-urls-${{ github.run_id }}
+          restore-keys: |
+            rss-seen-urls-
+
       - name: Run zero-cost RSS poller
         run: python3 scripts/poll_rss.py
 
