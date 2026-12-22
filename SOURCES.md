@@ -634,6 +634,68 @@ Do not assume one ministry is authoritative for every subject. Record the exact 
 
 Media reports help discover and corroborate developments. For legal restrictions, entry requirements and operational status, seek the responsible primary source.
 
+## East Africa — source verification batch 1 (22 December 2026)
+
+**Scope:** Kenya, Tanzania, Uganda, Rwanda, Burundi, South Sudan, Somalia, Djibouti, Eritrea and Ethiopia. This is a first verified-source batch, not country-level completion. Entries below were directly inspected unless the access note says otherwise. A listed authority is authoritative only for the stated remit; it is not proof of live status or a complete alert feed.
+
+### Directly inspected official and operational sources
+
+| Country | Source | Category / what it establishes | Language | Access / verification note |
+|---|---|---|---|---|
+| Kenya | [Kenya National Highways Authority](https://kenha.co.ke/) | National trunk-road authority; media centre, press releases, public notices, incident reporting, corridor and regional-office links | EN | Direct page inspected 22 Dec 2026. Corridor directory is available; live traffic status still requires incident-specific checking. |
+| Kenya | [National Tourism Service Portal — Events](https://tourkenya.go.ke/events/) | Official tourism portal event search/calendar | EN | Direct page inspected 22 Dec 2026. Page rendered legacy December 2025 listings; do not treat as a current 2026/27 event calendar until refreshed. |
+| Kenya | [National Tourism Service Portal — Cultural & Heritage Tourism](https://tourkenya.go.ke/tourism/cultural-heritage-tourism/) | Cultural heritage context and named festivals including Maa Festival, Lamu Cultural Festival and Tobong'u Lore | EN | Direct page inspected 22 Dec 2026. Descriptive source, not a dated event schedule. |
+| Kenya | [Kenya Civil Aviation Authority](https://www.kcaa.or.ke/) | Civil aviation regulator; aviation updates and media centre | EN | Official search-index preview inspected; direct page open failed in this check. Access status: PARTIAL — retry direct access before relying on a notice. |
+| Tanzania | [Tanzania National Parks Authority — News](https://tanzaniaparks.go.tz/news) | Park authority press releases, visitor and conservation notices; wildlife-tourism operational context | SW / EN | Direct page inspected 22 Dec 2026. Page extraction showed a limited press-release view; use individual notices and park/operator confirmation. |
+| Tanzania | [Tanzania Civil Aviation Authority](https://www.tcaa.go.tz/) | Civil aviation regulator; aviation safety and operational notices | SW / EN | Official search-index result inspected; direct page open failed in this check. Access status: PARTIAL. |
+| Tanzania | [Tanzania National Roads Agency](https://www.tanroads.go.tz/) | Trunk and regional road management; road works, notices, news and event/tender pages | SW / EN | Official search-index result inspected; direct page open failed in this check. Access status: PARTIAL. |
+| Tanzania | [TANTRADE — Approved Events](https://tradefair.tantrade.go.tz/ePermit/approved_events) | Official trade-fair and exhibition event listings with date, venue and status fields | EN | Direct search result inspected 22 Dec 2026. Useful for exhibitions and fairs; not a comprehensive cultural-festival calendar. |
+| Rwanda | [Rwanda Civil Aviation Authority](https://www.caa.gov.rw/) | Civil aviation regulator; notices, regulations and safety updates | EN | Official search-index result inspected; direct page open failed in this check. Access status: PARTIAL. |
+| Rwanda | [Visit Rwanda — Festivals & Events](https://visitrwanda.com/interests/festivals-and-events/) | Official destination festival/event discovery, including Kwita Izina and KigaliUP | EN | Direct page inspected 22 Dec 2026. Annual descriptions are discovery leads; verify the current edition with organisers. |
+| Rwanda | [Rwanda Convention Bureau — Events Calendar](https://rcb.rw/calendar) | Official MICE/conference and event calendar | EN | Direct page inspected 22 Dec 2026. Calendar shell and year/month controls accessible; event content loaded inconsistently. Confirm individual events with organiser/venue. |
+| Burundi | [Burundi Civil Aviation Authority](https://aacb.gov.bi/en/) | Aviation regulation, safety, air traffic facilitation, AIP/AIC/NOTAM and airport services | FR / EN | Direct page inspected 22 Dec 2026. |
+| South Sudan | [South Sudan Civil Aviation Authority](https://www.sscaa.gov.ss/) | Civil aviation regulation, safety oversight, flight information and meteorological services | EN | Direct page inspected 22 Dec 2026. |
+| South Sudan | [Ministry of Roads and Bridges](https://mrb.gov.ss/) | National roads/bridges, road notices, road directory, project and safety information | EN | Direct page inspected 22 Dec 2026. Road-notice page was accessible; absence of listed notices is not independent proof that every route is clear. |
+| Somalia | [Somali Civil Aviation Authority](https://scaa.gov.so/) | National civil aviation regulator, air navigation, NOTAM/EAIP and aviation news | SO / EN | Official search result inspected; direct page returned no readable lines. Access status: PARTIAL — search-preview only. |
+| Somalia | [Ministry of Transport and Civil Aviation](https://www.motca.gov.so/) | Federal transport and aviation policy/oversight, including roads and airports | SO / EN | Official search-index preview inspected 22 Dec 2026; direct-page extraction not completed. Access status: PARTIAL. |
+| Djibouti | [Autorité de l'Aviation Civile de Djibouti](https://djibaviationcivile.com/Presentation) | Civil aviation regulator and safety/economic oversight | FR | Direct page returned a JavaScript-only shell; identity and remit visible in search preview. Access status: PARTIAL. |
+| Djibouti | [Agence Djiboutienne des Routes](https://adr.dj/) | National road network planning, construction, maintenance, notices and road-network mapping | FR | Direct page inspected 22 Dec 2026. |
+| Djibouti | [Agence Djiboutienne d’Information](https://www.adi.dj/) | National news agency; government, economy, health, sport and culture sections | FR / EN / AR | Direct page inspected 22 Dec 2026. |
+| Eritrea | [Ministry of Information — Shabait](https://shabait.com/) | Official news, regional/cultural activities and newspaper editions | EN; newspaper editions include local-language publications | Direct page inspected 22 Dec 2026. Current posts and newspaper dates were visible. |
+| Ethiopia | [Ethiopian Civil Aviation Authority](https://ecaa.gov.et/) | Civil aviation regulator; air navigation, safety and aviation legislation | AM / EN | Official search-index preview inspected; direct page open failed in this check. Access status: PARTIAL. |
+| Ethiopia | [Ethiopian Roads Administration — Events](https://www.era.gov.et/en/events) | Roads administration calendar and institutional notices | AM / EN | Direct calendar page appeared in search results; event/calendar content was inspected in the rendered result. It is not a live traffic-status feed. |
+| Ethiopia | [Visit Ethiopia — Events](https://visitethiopia.et/event?_layout=map) | Official tourism event listings with location and event dates | EN | Direct page inspected 22 Dec 2026. Results included past 2026 events; verify date filters and organiser confirmation before using as upcoming listings. |
+| Ethiopia | [Visit Ethiopia — Ethiopian Festivals guide](https://visitethiopia.et/brochures/ethiopian-festivals) | Official cultural/religious festival reference, including Timket, Meskel, Irreecha and regional festivals | EN | Direct page inspected 22 Dec 2026. Annual reference only; dates and current editions require fresh confirmation. |
+
+### Directly inspected domestic / local-language newsrooms
+
+| Country | Newsroom | Language | What it supports | Access / verification note |
+|---|---|---|---|---|
+| Burundi | [Iwacu](https://www.iwacu-burundi.org/) | FR / EN / Kirundi | Independent domestic reporting, including society, culture and public affairs | Direct page inspected 22 Dec 2026; current headlines and dates visible. |
+| Burundi | [Radio Isanganiro](https://isanganiro.org/) | Kirundi / SW / FR | Domestic radio newsroom; security, politics, economy, sport/culture and health sections | Direct page inspected 22 Dec 2026. |
+| Tanzania | [The Citizen](https://www.thecitizen.co.tz/tanzania) | EN | Domestic daily news; national, Zanzibar, business, sport and public notices | Direct page inspected 22 Dec 2026; current headlines and dates visible. Pair with Kiswahili sources for local-language coverage. |
+| South Sudan | [Radio Tamazuj](https://www.radiotamazuj.org/en) | EN; Arabic option | Independent daily news and current affairs covering South Sudan and borderlands | Direct page inspected 22 Dec 2026. |
+| Somalia | [Garowe Online](https://www.garoweonline.com/en) | SO / EN | Independent reporting with Somalia regional, ports/transport, security and health sections | Direct page inspected 22 Dec 2026. Treat as an independent newsroom, not a primary authority. |
+| Djibouti | [Agence Djiboutienne d’Information](https://www.adi.dj/) | FR / EN / AR | National news agency, including culture and official announcements | Direct page inspected 22 Dec 2026. Government agency; corroborate consequential claims independently where required. |
+| Eritrea | [Shabait](https://shabait.com/) | EN and newspaper editions | Ministry of Information reporting and official newspaper publications | Direct page inspected 22 Dec 2026. State source; use for official statements and corroborate material claims with independent sources where possible. |
+
+### Unresolved source discovery and access gaps
+
+- **Kenya:** KCAA direct access failed; Kenya Airports Authority, NTSA, KURA, KeRRA, police/traffic feeds, domestic Swahili newsroom checks and live corridor-status feeds still require direct inspection. Event calendar is stale in the inspected view.
+- **Tanzania:** TCAA and TANROADS direct access failed; the Tanzania Tourism Board, immigration, police/traffic and Kiswahili newsroom set still require direct inspection. TANAPA's inspected press-release page did not expose a full visitor-notice feed.
+- **Uganda:** UCAA was visible in official search results but not directly inspected; Ministry of Works and Transport is the current road-policy/agency route to verify (do not assume UNRA remains the operating road authority); tourism event sources and Luganda/local-language newsrooms remain pending.
+- **Rwanda:** RCAA direct access failed; Rwanda Transport Development Agency, immigration, police/traffic, local-language newsrooms and festival-organiser verification remain pending. RCB calendar content loaded inconsistently.
+- **Burundi:** Aviation authority verified; national road authority, tourism/culture/event calendar, immigration, police and additional Kirundi newsroom checks remain pending.
+- **South Sudan:** Aviation and roads authorities verified; tourism/culture/event authority, immigration, police, road-incident reporting channels and additional local-language newsroom checks remain pending.
+- **Somalia:** SCAA and MOTCA direct-page extraction incomplete; federal/state roads and airport operators, tourism/cultural-event authorities, immigration, police and Somali-language newsroom diversity remain pending. Account for federal and member-state jurisdiction when verifying claims.
+- **Djibouti:** Roads authority and national news agency verified; civil aviation site is JavaScript-limited; tourism authority/event organiser, airport/port operator, police and Arabic-language source checks remain pending.
+- **Eritrea:** Ministry of Information newsroom verified; independent newsroom diversity, civil aviation, roads, tourism/event calendar, immigration and Tigrinya/Arabic source checks remain pending.
+- **Ethiopia:** ECAA direct access failed; Ethiopian Roads Administration and Visit Ethiopia event/festival pages inspected, but transport/road live status, immigration, police, local Amharic/Oromo newsroom diversity and organiser confirmation remain pending.
+- **All ten countries:** no full named-priority-road corridor sweep was completed in this source-directory pass. This batch does not satisfy the separate daily incident-search requirement. Do not infer current road conditions from agency homepages.
+
+**Verification date:** 22 December 2026 EAT.  
+**Batch status:** PARTIAL — directly inspected source entries added; remaining sources and all ten country source profiles are not complete.
+
 ### Per-region domestic & local-language newsroom starter directory
 
 Added 19 December 2026 so first-pass discovery checks domestic and native-language newsrooms directly rather than relying solely on broad web queries or international wires. Populate progressively during active country runs with verified URLs, language codes, and check dates.
