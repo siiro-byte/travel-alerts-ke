@@ -77,3 +77,14 @@ The master register must not be described as complete until all of the following
 - Attempted to retrieve both official files into the available execution environment for structured parsing. Both file-download attempts failed. No local source file was obtained, parsed or transformed.
 - The web research view exposes the World Bank FY2027 group lists and parsed UNDP table content, but that is not a verified substitute for obtaining and validating the complete source files for a programmatic population run.
 - **Stop condition:** do not create country-level CSVs from partial excerpts or manually reconstructed lists. Population remains pending until the official files can be retrieved through a permitted, working route.
+
+
+## Feasibility workflow added — 22 December 2026
+
+- Added `scripts/fetch_classification_sources.py`, which downloads the two official XLSX sources, checks archive integrity, inventories workbook sheets/dimensions and searches for likely country/economy header rows.
+- Added `.github/workflows/classification_source_feasibility.yml`. It is manual-only (`workflow_dispatch`), uses read-only repository permissions, pins `openpyxl==3.1.5`, and uploads source files plus a manifest as a seven-day artifact.
+- Added synthetic workbook tests for successful header detection and fail-closed behaviour when no country header exists.
+- Added `COUNTRY_CLASSIFICATION/FEASIBILITY_TEST.md` describing scope and acceptance criteria.
+- Local syntax compilation and both synthetic workbook tests passed in the available container.
+- **Not yet executed on GitHub Actions:** the available GitHub connection supports repository writes and workflow/run reads, but exposes no workflow-dispatch action. The owner must start the manual run from GitHub Actions. No claim is made that the runner can download either file until that run completes.
+- No country-level dataset was extracted, reconciled, committed or merged into the master register.
