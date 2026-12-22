@@ -11,6 +11,7 @@ Provide a consistent, source-traceable country and territory reference layer for
 ## Files
 - `MASTER_COUNTRY_REGISTER_TEMPLATE.csv` — canonical schema for the eventual country/area register; still an unpopulated template.
 - `data/WORLD_BANK_FY2027.csv` — published source-specific World Bank snapshot (218 economies).
+- `data/WORLD_BANK_REGISTER_STAGE_FY2027.csv` — 218-row staging extract using only World Bank-cleared fields; not the canonical master register.
 - `data/UNDP_HDR2026_HDI.csv` — published source-specific UNDP snapshot (193 classified rows and two explicit unavailable rows).
 - `data/POPULATION_VALIDATION_REPORT.json` — source hashes, row counts and scope controls.
 - `data/README.md` — attribution, licence and rebuild instructions.
@@ -36,7 +37,7 @@ Provide a consistent, source-traceable country and territory reference layer for
 7. **Preserve history:** do not overwrite previous classification vintages. Append a new dated snapshot and record material changes.
 
 ## Data status and limitations
-The repository contains independent source-specific snapshots for 218 World Bank economies and 193 UNDP HDI-classified rows, plus two explicit UNDP unavailable records. These files are published and remain separate. The master register has **not** been populated or validated for every country/area. IMF, World Bank and UNDP classifications have different coverage universes; some entities may be absent or named differently. Do not infer a cross-source match from similar names.
+The repository contains independent source-specific snapshots for 218 World Bank economies and 193 UNDP HDI-classified rows, plus two explicit UNDP unavailable records. These files are published and remain separate. The canonical master register has **not** been populated or validated for every country/area. A separate 218-row World Bank-only staging extract is available; it deliberately leaves ISO/M49, IMF and UNDP fields blank rather than inferring identifiers or joining on names. IMF, World Bank and UNDP classifications have different coverage universes; some entities may be absent or named differently. Do not infer a cross-source match from similar names.
 
 No M49-derived rows, names, codes or geography have been copied into the repository. The M49 table is currently an external official reference only. The prepared permission request asks UNSD to clarify whether public repository storage, redistribution, derivative mapping, automated retrieval and potential commercial use are authorised. Do not import or redistribute M49-derived content until written permission or a documented alternative legal basis is approved.
 
