@@ -667,6 +667,39 @@ Media reports help discover and corroborate developments. For legal restrictions
 | Ethiopia | [Visit Ethiopia — Events](https://visitethiopia.et/event?_layout=map) | Official tourism event listings with location and event dates | EN | Direct page inspected 22 Dec 2026. Results included past 2026 events; verify date filters and organiser confirmation before using as upcoming listings. |
 | Ethiopia | [Visit Ethiopia — Ethiopian Festivals guide](https://visitethiopia.et/brochures/ethiopian-festivals) | Official cultural/religious festival reference, including Timket, Meskel, Irreecha and regional festivals | EN | Direct page inspected 22 Dec 2026. Annual reference only; dates and current editions require fresh confirmation. |
 
+### East Africa — source verification batch 2 (22 December 2026)
+
+This continuation adds sources surfaced and inspected during the second verification pass. **Search-result inspection is not equivalent to a successful direct-page retrieval**; access status is stated per row.
+
+| Country | Source | Category / what it establishes | Language | Access / verification note |
+|---|---|---|---|---|
+| Kenya | [National Transport and Safety Authority](https://ntsa.go.ke/) | National road-transport safety regulator; road-safety campaigns, incident reporting and transport services | EN / SW | Official search result inspected 22 Dec 2026; direct open failed in this retrieval. Access: SEARCH PREVIEW ONLY. |
+| Kenya | [Kenya Urban Roads Authority — eCitizen services](https://kura.ecitizen.go.ke/) | KURA mandate for management, development, rehabilitation and maintenance of national urban trunk roads; official contact details | EN | Official eCitizen page search result inspected 22 Dec 2026. It is a services/mandate page, not a live road-status feed. |
+| Uganda | [Uganda Civil Aviation Authority](https://caa.go.ug/) | Civil aviation regulator; air transport, aviation safety, aeronautical information and flight-schedule sections | EN | Official search result exposed current site sections and news; direct open failed. Access: SEARCH PREVIEW ONLY. |
+| Uganda | [Ministry of Works and Transport — Agencies](https://works.go.ug/agencies/) | Official ministry directory of current transport agencies and ministry remit | EN | Official search result inspected 22 Dec 2026; direct open failed. It lists UCAA, Uganda Railways Corporation and the ministry's transport oversight. |
+| Uganda | [Parliament of Uganda — Road agencies scrapped](https://fin.parliament.go.ug/news/3406/road-agencies-scrapped) | Parliamentary account of 2024 dissolution of UNRA and Uganda Road Fund and transfer of functions to the Ministry of Works and Transport | EN | Official parliamentary page surfaced in search; publication date shown as 7 Nov 2024. Historical institutional reference only; verify current implementation with the ministry before assigning a present operational road authority. |
+| Uganda | [Uganda Media Centre — UCAA](https://mediacentre.go.ug/ministry/ucaa) | Government ministry directory entry confirming UCAA remit, ministry reporting line and contact details | EN | Official page search result inspected 22 Dec 2026; direct open not attempted separately. |
+| Rwanda | [Rwanda National Police — Traffic and Road Safety](https://www.police.gov.rw/services/traffic-and-road-safety/) | Traffic enforcement, road-safety services and police contact | EN / RW | Official search result inspected 22 Dec 2026; direct open failed. Access: SEARCH PREVIEW ONLY. Not a live incident feed. |
+| Somalia | [Ministry of Information, Culture & Tourism — Contact and departments](https://www.moi.gov.so/contact.php) | Federal ministry remit and contacts for cultural heritage, tourism services, media and press office | SO / EN / AR | Direct page inspected 22 Dec 2026. Ministry contact page explicitly says its web contact form is not yet active; do not use it as a functioning submission channel. |
+| Somalia | [Office of the Prime Minister — National Tourism Conference](https://cabinet.gov.so/en/news/prime-minister-hamza-opens-somali-national-tourism-conference) | Official confirmation that a national tourism conference was held in Mogadishu on 30 Sep 2026 and hosted by the Ministry of Information, Culture & Tourism | EN | Official government news page inspected in search result. Historical event/organiser discovery only, not a current event listing. |
+| Ethiopia | [Addis Ababa Culture and Tourism Bureau](https://aactb.gov.et/en) | City-level culture and tourism bureau news, arts and cultural programming, event announcements | EN | Official search result showed dated items through 11 Dec 2026, including arts programming and a tourism technology exhibition; direct open failed. Access: SEARCH PREVIEW ONLY. |
+| Ethiopia | [Ethiopian Federal Police — Be-Alert](https://www.federalpolice.gov.et/en/federal/police/bealert) | Official police contact and alert channels; toll-free numbers and official social-channel directory | AM / OM / EN | Official search result inspected 22 Dec 2026; direct open failed. Access: SEARCH PREVIEW ONLY; independently confirm channel authenticity before operational reliance. |
+
+### Event-calendar data-quality warning — Tanzania
+
+The [TANTRADE Approved Events register](https://tradefair.tantrade.go.tz/ePermit/approved_events) is a directly inspected official event-permit register. It listed the Kilimanjaro Carnival at Moshi Sports Club for 22–24 December 2026, but the same record displayed **EVENT COMPLETED** while the listed date range includes 22 December 2026, the date of this check. Treat this as a **CONFLICTING status field**: the register is useful for event discovery, but do not state that the event is underway, completed or operationally affecting travel until the organiser or venue confirms the current status. The register is specifically for trade-promotion events and is not a complete cultural-events calendar.
+
+### Batch 2 access and verification notes
+
+- Search-preview-only entries are not marked as fully accessible sources. Reattempt direct retrieval during a relevant alert check.
+- Uganda road governance must not be represented using the historic UNRA website as if the authority still exists; Parliament records the 2024 dissolution, while the current Ministry of Works and Transport agency directory is the correct starting point for current jurisdiction.
+- Somalia's MoICT is a verified federal culture/tourism contact source, but state/member-state authorities and local organisers may have separate operational jurisdiction.
+- No live traffic feed, NOTAM feed, police incident feed or national event calendar was established as continuously monitored by this pass.
+- The second pass does not complete any of the ten country profiles and does not substitute for the required named-corridor road-incident checks.
+
+**Verification date:** 22 December 2026 EAT.  
+**Batch 2 status:** PARTIAL — additional primary-source identities and remits verified; several direct pages remain inaccessible or search-preview-only.
+  
 ### Directly inspected domestic / local-language newsrooms
 
 | Country | Newsroom | Language | What it supports | Access / verification note |
