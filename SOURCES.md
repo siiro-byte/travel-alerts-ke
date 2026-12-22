@@ -23,6 +23,42 @@
 | Australian Smartraveller | https://www.smartraveller.gov.au/ | Country advisories and traveller guidance |
 | European Union consular protection information | https://consular-protection.ec.europa.eu/ | Consular protection guidance; verify country-specific entry rules with the competent authority |
 
+
+## Cultural events, festivals & visitor-impact source register
+
+**Applies to every country and territory in this registry.** Cultural events are a mandatory discovery category alongside travel news, alerts, accidents and incidents. Monitor events only where there is a credible travel decision or likely visitor impact; do not turn ordinary event listings into alerts.
+
+### Event types to monitor
+
+- National days, independence and liberation commemorations, major public holidays and official ceremonies.
+- Religious observances, pilgrimages, processions and major faith gatherings, including changes to access, opening hours, dress rules, transport or security arrangements.
+- Traditional, cultural and heritage festivals; music, arts, film, food and city festivals.
+- Major sporting events and international tournaments where they affect visitor demand, transport, accommodation, road access or public safety.
+- Carnivals, parades, large concerts, exhibitions, conferences and other high-attendance gatherings.
+- UNESCO World Heritage, national-park, conservancy and heritage-site events where access, capacity, permits or operating arrangements change.
+
+### Required sources for each country / area
+
+During country research, discover and verify the most authoritative available sources in this order. Record the exact source and event page, not just a generic search result.
+
+1. National or territorial ministry responsible for tourism, culture, heritage, arts or sports; national tourism board and official destination calendar.
+2. Local/state/provincial tourism and culture departments, municipal/city event calendars and public-holiday notices.
+3. Event organiser, festival owner, venue, stadium, convention centre, heritage-site or park operator.
+4. Religious institution or competent authority for major public religious observances and pilgrimage arrangements.
+5. Transport operators, airport/rail/port authorities, road agencies, police and emergency-management agencies for event-related access and crowd measures.
+6. Credible domestic and native-language newsrooms for cancellations, postponements, attendance restrictions, protests, safety incidents and local transport effects.
+7. UNESCO and other recognised heritage/sport bodies for international event calendars and status, with local operators used to verify visitor access.
+
+### Cultural-event verification record
+
+For every event retained as a candidate, record: official event name; country and exact venue/city; event start/end dates and local timezone; publication/announcement date; organiser and official event URL; current-year edition confirmation; scheduled / confirmed / postponed / cancelled / underway / concluded status; ticketing or entry requirements where relevant; affected roads, airports, public transport and accommodation areas; expected crowd or access measures only where evidenced; traveller group affected; practical action; source language and faithful translation; last checked in EAT; and prior coverage / material delta.
+
+**Freshness and accuracy rules:** Confirm the edition and dates for the current year. Recurring annual events must not be assumed to be happening on last year's dates. Distinguish an announced future event from an event already underway or completed. Recheck cancellation, postponement, venue, ticketing and access status close to the event. Do not infer sold-out accommodation, road closures, crowd size, security restrictions or transport disruption from an event announcement alone. A cultural event qualifies for an alert when its verified occurrence or material update has actual or reasonably anticipated traveller relevance; the event need not already have caused disruption. Clearly separate event information from confirmed disruption.
+
+### Event source coverage status
+
+The country and area records elsewhere in this registry are the geographic scope. Event calendars and organiser/venue sources are **not yet verified by default**. For each country/area, add direct event-source URLs and verification dates as they are inspected. Use `PENDING — event source discovery` where no source has yet been checked; use `SOURCE UNAVAILABLE` only after an actual failed retrieval attempt. Do not claim exhaustive event coverage from a single tourism calendar.
+
 ## African health, aviation and continental bodies
 
 Added 1 December 2026. Links not yet checked; open each in a browser before first use.
@@ -579,6 +615,7 @@ For every country relevant to a candidate alert, identify and use the current of
 - Live official road-status, traffic-advisory, and diversion feeds (web notices and verified official X handles).
 - Rail, port and ferry operator or transport regulator.
 - Tourism ministry or national tourism board for visitor access and destination information.
+- Culture, heritage, arts and sports ministries; official national/local event calendars; festival and event organisers; venue/stadium/convention-centre operators; religious institutions where relevant; and heritage/park operators for cultural events and visitor access.
 - Official gazette or legal publication for regulatory changes.
 
 Do not assume one ministry is authoritative for every subject. Record the exact issuing authority and original notice.
@@ -638,7 +675,7 @@ For each source actually used in research, record:
 | Source name | Official organisation, publisher or original poster |
 | Direct URL | Exact page or notice, not just the homepage where possible |
 | Country / region | Geographic scope |
-| Category | Safety, health, immigration, aviation, transport, weather, tourism or media |
+| Category | Safety, health, immigration, aviation, transport, weather, tourism, cultural events or media |
 | Source class | Primary authority, independent media, specialist source or traveller lead |
 | What it establishes | The precise fact supported by the source |
 | Original published date | Initial publication timestamp shown by the source |
