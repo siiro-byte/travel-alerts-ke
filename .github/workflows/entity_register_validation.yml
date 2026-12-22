@@ -57,7 +57,11 @@ jobs:
             --output-dir "$STAGE_DIR" \
             --verified-date "$(date -u -d '+3 hours' +%F)" \
             > "$STAGE_DIR.import-report.json"
-          for table in ENTITY_RELATIONSHIPS.csv CLASSIFICATION_VALUES.csv ORGANISATION_MEMBERSHIPS.csv SOURCE_CROSSWALKS.csv; do
+          python scripts/build_source_crosswalk_candidates.py \\
+            --source-dir .cache/natural-earth-map-units \\
+            --output-dir "$STAGE_DIR" \\
+            > "$STAGE_DIR.classification-candidate-report.json"
+          for table in ENTITY_RELATIONSHIPS.csv ORGANISATION_MEMBERSHIPS.csv; do
             cp "COUNTRY_CLASSIFICATION/data/$table" "$STAGE_DIR/$table"
           done
           python scripts/validate_country_entity_register.py \
@@ -74,7 +78,13 @@ jobs:
           assert all(r["record_status"] == "PENDING_REVIEW" for r in rows)
           report = json.loads((p / "validation-report.json").read_text())
           assert report["valid"] and report["register_nonempty"] and not report["review_complete"]
-          print(json.dumps({"staged_entities": len(rows), "validation": report}, indent=2))
+          with (p / "SOURCE_CROSSWALKS.csv").open(encoding="utf-8", newline="") as f:
+              crosswalks = list(csv.DictReader(f))
+          with (p / "CLASSIFICATION_VALUES.csv").open(encoding="utf-8", newline="") as f:
+              classifications = list(csv.DictReader(f))
+          assert all(r["review_status"] == "PENDING_REVIEW" for r in crosswalks)
+          assert all(r["record_status"] == "PENDING_REVIEW" for r in classifications)
+          print(json.dumps({"staged_entities": len(rows), "crosswalk_candidates": len(crosswalks), "classification_candidates": len(classifications), "validation": report}, indent=2))
           PY
       - name: Upload validated staging CSVs and reports
         if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
@@ -84,5 +94,6 @@ jobs:
           path: |
             .staging/natural-earth-register/
             .staging/natural-earth-register.import-report.json
+            .staging/natural-earth-register.classification-candidate-report.json
           if-no-files-found: error
           retention-days: 7
