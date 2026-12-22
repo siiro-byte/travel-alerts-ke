@@ -33,3 +33,13 @@
 - Local Python compilation and both unit tests passed.
 - GitHub Actions execution remains pending because no workflow-dispatch capability is exposed through the connected GitHub tools; manual owner trigger required.
 - No classification data was committed and the master register remains unpopulated.
+
+
+## 2026-12-22 — World Bank and UNDP source-specific population
+
+- Retrieved and SHA-256 verified the official World Bank FY2027 and UNDP HDR 2026 Table 1 workbooks from the successful feasibility workflow artifact.
+- Added `data/WORLD_BANK_FY2027.csv` with 218 economies; excluded 48 aggregate/group rows; preserved 73 absent lending assignments as `NOT_CLASSIFIED`.
+- Added `data/UNDP_HDR2026_HDI.csv` with 193 classified rows and two explicit `NOT_AVAILABLE` records for Korea (Democratic People's Rep. of) and Monaco.
+- Added a hash-pinned extraction script, source attribution/licence notes, population report and three automated snapshot tests.
+- No M49-derived content, ISO reconciliation, cross-source name matching, master-register population, IMF data or automated refresh was introduced.
+- **Status:** source-specific extraction and validation complete; combined register remains pending M49 permission/reference strategy and reviewed entity mapping.
