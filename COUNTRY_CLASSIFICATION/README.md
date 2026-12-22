@@ -9,7 +9,10 @@
 Provide a consistent, source-traceable country and territory reference layer for regional research, global coverage, traveller-impact analysis and source discovery. This is a research taxonomy, not a ranking of destinations and not a measure of travel safety.
 
 ## Files
-- `MASTER_COUNTRY_REGISTER_TEMPLATE.csv` — canonical schema for the eventual country/area register; still an unpopulated template.
+- `data/MASTER_ENTITY_REGISTER.csv` and linked entity tables — new canonical relational register scaffold; currently header-only and not populated.
+- `REGISTER_SCHEMA.md`, `ENTITY_TYPES.md`, `RELATIONSHIP_RULES.md` and `CROSSWALK_RULES.md` — entity model and mapping rules.
+- `scripts/validate_country_entity_register.py` and `tests/test_country_entity_register.py` — structural and referential-integrity validation.
+- `MASTER_COUNTRY_REGISTER_TEMPLATE.csv` — legacy flat template retained for compatibility; the new relational model supersedes it for future population.
 - `data/WORLD_BANK_FY2027.csv` — published source-specific World Bank snapshot (218 economies).
 - `data/WORLD_BANK_REGISTER_STAGE_FY2027.csv` — 218-row staging extract using only World Bank-cleared fields; not the canonical master register.
 - `data/UNDP_HDR2026_HDI.csv` — published source-specific UNDP snapshot (193 classified rows and two explicit unavailable rows).
@@ -36,7 +39,7 @@ Provide a consistent, source-traceable country and territory reference layer for
 7. **Preserve history:** do not overwrite previous classification vintages. Append a new dated snapshot and record material changes.
 
 ## Data status and limitations
-The repository contains independent source-specific snapshots for 218 World Bank economies and 193 UNDP HDI-classified rows, plus two explicit UNDP unavailable records. These files are published and remain separate. The canonical master register has **not** been populated or validated for every country/area. A separate 218-row World Bank-only staging extract is available; it deliberately leaves ISO/M49, IMF and UNDP fields blank rather than inferring identifiers or joining on names. IMF, World Bank and UNDP classifications have different coverage universes; some entities may be absent or named differently. Do not infer a cross-source match from similar names.
+The repository contains independent source-specific snapshots for 218 World Bank economies and 193 UNDP HDI-classified rows, plus two explicit UNDP unavailable records. These files are published and remain separate. The canonical entity register scaffold has been added on a feature branch but remains header-only; it has **not** been populated or validated for every country/area. A separate 218-row World Bank-only staging extract is available; it deliberately leaves ISO/M49, IMF and UNDP fields blank rather than inferring identifiers or joining on names. IMF, World Bank and UNDP classifications have different coverage universes; some entities may be absent or named differently. Do not infer a cross-source match from similar names.
 
 M49 remains an external official reference. No M49-derived rows, names, codes or geography have been copied into the repository. No email permission request is planned. Before any M49 content is copied, cached, transformed or redistributed, document the applicable dataset-specific reuse terms and confirm that they cover the intended repository and use. If that cannot be established, keep M49 as a linked external reference or select another independently licensed geographic reference after reviewing its coverage and terms.
 
@@ -59,3 +62,10 @@ The source-specific snapshots contain no M49-derived identifiers and no cross-so
 - A sample cross-check from every world region matches the current official source.
 - Historical snapshots remain retrievable after refresh.
 - All source reuse conditions are satisfied for repository visibility and intended use.
+
+
+## Canonical entity-register implementation status
+
+The relational register design is documented in [REGISTER_SCHEMA.md](REGISTER_SCHEMA.md). The master entity table and linked identifier, relationship, alias, classification, membership and crosswalk tables have been added as header-only CSV scaffolds on the feature branch. No Natural Earth records or new cross-source mappings have been imported. The validator checks schema headers, internal entity references, identifier uniqueness within namespaces, controlled values and prohibited automatic name-only mappings. An empty scaffold is not a complete register; production validation fails closed unless `--allow-empty` is explicitly supplied for schema-only checks.
+
+Natural Earth remains a candidate geographic baseline. Import is blocked until the exact official archive is retrievable in the build environment and its version, checksum, schema and record-level controls are verified. Natural Earth is cartographic reference data, not a sovereignty authority. M49 and IMF reuse gates remain unchanged.
