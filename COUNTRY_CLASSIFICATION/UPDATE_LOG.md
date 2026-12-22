@@ -16,3 +16,11 @@
 - IMF bulk extraction is on hold because IMF terms prohibit automated bulk downloads without explicit permission; potential commercial reuse also requires contacting the IMF.
 - **Not completed:** no source-specific country-level data file or populated master register has been committed.
 - Next step: extract and validate World Bank FY2027 and UNDP HDR 2026 as separate datasets, then reconcile against the agreed M49 lookup approach.
+
+
+## 2026-12-22 — Source-file retrieval blocker
+
+- Located the official World Bank FY2027 classification XLSX and UNDP HDR 2026 HDI Table 1 PDF download resources.
+- Attempts to retrieve both files into the available execution environment failed; no source file was obtained, parsed or transformed.
+- The official web pages and parsed excerpts are not being substituted for complete machine-readable source files.
+- **Stopped before data population:** no reconstructed or partial country-level CSVs were created. Resume only when the official files can be retrieved through a permitted working route.
