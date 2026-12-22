@@ -7,3 +7,12 @@
 - Recorded latest source vintages located during setup: IMF WEO October 2026; World Bank FY2027; UNDP HDR 2026 (HDI reference data 2025); current online UN M49 table.
 - **Not completed:** country/area rows have not yet been imported; IMF, World Bank and UNDP country-level values have not yet been reconciled; automated validation and refresh are not implemented.
 - Next required phase: acquire official machine-readable datasets, populate the canonical register, manually resolve unmatched entity names, run acceptance tests and publish a dated first data snapshot.
+
+## 2026-12-22 — Data reuse audit
+
+- Added `DATA_REUSE_AUDIT.md` documenting verified source vintages and source-specific reuse conditions for UN M49, IMF WEO, World Bank FY2027 and UNDP HDR 2026.
+- Updated the source register to distinguish source-page access from actual dataset import and validation.
+- World Bank and UNDP datasets are eligible for a source-specific population pass subject to attribution, coverage and validation checks.
+- IMF bulk extraction is on hold because IMF terms prohibit automated bulk downloads without explicit permission; potential commercial reuse also requires contacting the IMF.
+- **Not completed:** no source-specific country-level data file or populated master register has been committed.
+- Next step: extract and validate World Bank FY2027 and UNDP HDR 2026 as separate datasets, then reconcile against the agreed M49 lookup approach.
