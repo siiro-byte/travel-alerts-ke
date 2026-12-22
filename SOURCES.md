@@ -883,7 +883,6 @@ The United States, Canada and Mexico remain in the existing North America table.
 | Bermuda | British Overseas Territory | Pending verification |
 | Greenland | Autonomous territory within the Kingdom of Denmark | Pending verification |
 | Saint Pierre and Miquelon | French overseas collectivity | Pending verification |
-| British Indian Ocean Territory (Chagos Archipelago) | British Overseas Territory; sovereignty status disputed internationally | Pending verification |
 
 ### Central America — full country coverage
 
@@ -934,7 +933,6 @@ The United States, Canada and Mexico remain in the existing North America table.
 | Sint Maarten | Kingdom of the Netherlands constituent country | Pending verification |
 | Turks and Caicos Islands | British Overseas Territory | Pending verification |
 | United States Virgin Islands | United States territory | Pending verification |
-| British Indian Ocean Territory | British Overseas Territory; sovereignty status disputed internationally | Pending verification |
 
 ### Africa — additional area records
 
