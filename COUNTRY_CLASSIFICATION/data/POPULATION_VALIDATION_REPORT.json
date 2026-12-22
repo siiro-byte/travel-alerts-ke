@@ -1,0 +1,40 @@
+{
+  "snapshot_date": "2026-12-22",
+  "retrieved_at_utc": "2026-12-22T15:50:50.207769+00:00",
+  "source_files": {
+    "world_bank": {
+      "sha256": "f164422e0c9868d12775727c88fc5fc4242512acc4006cc501fbcc5792c96b5d",
+      "source_url": "https://ddh-openapi.worldbank.org/resources/DR0095333/download",
+      "license": "CC BY 4.0"
+    },
+    "undp": {
+      "sha256": "43e9a5e75fb78da44c1efa6a5a8c0ba6dfa2d1ff3955e1f9a72ce3ff43005fd6",
+      "source_url": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.xlsx",
+      "license": "CC BY 3.0 IGO"
+    }
+  },
+  "world_bank": {
+    "classified_economy_rows": 218,
+    "aggregate_or_group_rows_excluded": 48,
+    "not_classified_lending_category": 73,
+    "duplicate_codes": 0
+  },
+  "undp": {
+    "classified_country_or_territory_rows": 193,
+    "unavailable_hdi_rows": 2,
+    "unavailable_names": [
+      "Korea (Democratic People's Rep. of)",
+      "Monaco"
+    ],
+    "total_rows": 195
+  },
+  "controls": {
+    "m49_imported": false,
+    "m49_used_for_matching": false,
+    "cross_source_name_matching_performed": false,
+    "master_register_populated": false,
+    "imf_imported": false,
+    "aggregate_world_bank_rows_excluded": true,
+    "source_vintage_and_sha_recorded": true
+  }
+}
