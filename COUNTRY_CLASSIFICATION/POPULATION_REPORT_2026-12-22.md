@@ -2,7 +2,7 @@
 
 ## Outcome
 
-A first source-specific population pass is complete for World Bank FY2027 and UNDP HDR 2026. This is **not** a complete global master register and does not include UN M49 or IMF WEO data.
+A first source-specific population pass has been generated and validated locally for World Bank FY2027 and UNDP HDR 2026. The CSV outputs are not yet committed to the repository; the manual GitHub Actions publication workflow must be run. This is **not** a complete global master register and does not include UN M49 or IMF WEO data.
 
 ## Extracted records
 
