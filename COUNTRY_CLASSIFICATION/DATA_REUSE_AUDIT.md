@@ -51,7 +51,7 @@
 
 ## Data population gate
 
-The master register must not be described as complete until all of the following are true:
+The combined master register must not be described as complete until all of the following are true:
 
 1. The selected official source file or table has been retrieved and its actual file format and coverage recorded.
 2. Each source's reuse terms have been checked for the intended storage and redistribution.
@@ -64,10 +64,11 @@ The master register must not be described as complete until all of the following
 
 ## Current execution status
 
-- **Verified:** repository write access; official source pages; source vintages; source-specific reuse terms summarised above.
-- **Not yet done:** no World Bank or UNDP country-level CSV has been committed; no master register has been populated; no automated validation or refresh process has been installed.
-- **Blocked:** IMF bulk dataset population pending explicit permission for automated bulk download and confirmation of any commercial reuse conditions.
-- **Next safe execution step:** extract and validate World Bank FY2027 and UNDP HDR 2026 into separate source-specific datasets first. Merge into the canonical master register only after the agreed M49 lookup strategy and entity matching are applied.
+- **Verified:** repository write access; official source pages; source vintages; source-specific reuse terms; successful GitHub Actions download and workbook inspection; source-file SHA-256 values.
+- **Completed:** source-specific World Bank FY2027 and UNDP HDR 2026 CSV snapshots are populated and validated. See `data/README.md` and `POPULATION_REPORT_2026-12-22.md`.
+- **Not completed:** no M49-derived country/area register or cross-source join has been created; the master register remains a template.
+- **Blocked:** IMF bulk dataset population pending explicit permission for automated bulk download and confirmation of any commercial reuse conditions. M49 redistribution remains on hold pending permission or an approved alternative reference strategy.
+- **Next safe execution step:** resolve M49 licensing/reference strategy, then create a reviewed mapping and merge only after unmatched and ambiguous entities are documented.
 
 
 ## Execution attempt — 22 December 2026
@@ -88,3 +89,14 @@ The master register must not be described as complete until all of the following
 - Local syntax compilation and both synthetic workbook tests passed in the available container.
 - **Not yet executed on GitHub Actions:** the available GitHub connection supports repository writes and workflow/run reads, but exposes no workflow-dispatch action. The owner must start the manual run from GitHub Actions. No claim is made that the runner can download either file until that run completes.
 - No country-level dataset was extracted, reconciled, committed or merged into the master register.
+
+
+## Source-specific population completed — 22 December 2026
+
+- Retrieved and SHA-256 verified the official World Bank FY2027 and UNDP HDR 2026 XLSX workbooks from the successful manual GitHub Actions artifact; SHA values match the feasibility manifest.
+- Created `data/WORLD_BANK_FY2027.csv`: 218 economy rows; 48 aggregate/group rows excluded; all income groups present; 73 lending categories explicitly marked `NOT_CLASSIFIED` where not supplied.
+- Created `data/UNDP_HDR2026_HDI.csv`: 193 classified rows and two explicit no-HDI rows (Korea (Democratic People's Rep. of) and Monaco) with `NOT_AVAILABLE`.
+- Added a reproducible, hash-pinned extraction script, validation report, attribution/licence notes and three automated snapshot tests.
+- **Scope control:** no M49 data copied; no M49/ISO join; no cross-source name matching; no master-register population; no IMF data; no automated refresh.
+- UNDP attribution follows CC BY 3.0 IGO and includes the annual recalculation comparability warning. World Bank attribution follows CC BY 4.0 dataset terms and includes a no-endorsement statement.
+- **Result:** source-specific extraction and snapshot validation PASS. Combined register remains pending.
