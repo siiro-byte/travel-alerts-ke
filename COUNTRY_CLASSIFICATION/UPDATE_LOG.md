@@ -38,8 +38,8 @@
 ## 2026-12-22 — World Bank and UNDP source-specific population
 
 - Retrieved and SHA-256 verified the official World Bank FY2027 and UNDP HDR 2026 Table 1 workbooks from the successful feasibility workflow artifact.
-- Added `data/WORLD_BANK_FY2027.csv` with 218 economies; excluded 48 aggregate/group rows; preserved 73 absent lending assignments as `NOT_CLASSIFIED`.
-- Added `data/UNDP_HDR2026_HDI.csv` with 193 classified rows and two explicit `NOT_AVAILABLE` records for Korea (Democratic People's Rep. of) and Monaco.
+- Generated locally `data/WORLD_BANK_FY2027.csv` with 218 economies; excluded 48 aggregate/group rows; preserved 73 absent lending assignments as `NOT_CLASSIFIED`. Repository publication awaits the manual workflow.
+- Generated locally `data/UNDP_HDR2026_HDI.csv` with 193 classified rows and two explicit `NOT_AVAILABLE` records for Korea (Democratic People's Rep. of) and Monaco. Repository publication awaits the manual workflow.
 - Added a hash-pinned extraction script, source attribution/licence notes, population report and three automated snapshot tests.
 - No M49-derived content, ISO reconciliation, cross-source name matching, master-register population, IMF data or automated refresh was introduced.
-- **Status:** source-specific extraction and validation complete; combined register remains pending M49 permission/reference strategy and reviewed entity mapping.
+- **Status:** local source-specific extraction and validation complete; manual GitHub Actions publication remains pending; combined register remains pending M49 permission/reference strategy and reviewed entity mapping.
