@@ -4,6 +4,8 @@
 
 ## Files
 
+**Publication status:** the CSVs have been generated and validated in the current implementation session, but are not yet committed to this folder. Run the manual [Classification Source Population workflow](https://github.com/siiro-byte/travel-alerts-ke/actions/workflows/classification_source_population.yml) on `main`; it will retrieve the pinned official workbooks, rebuild the CSVs, run tests and commit the generated snapshots. This workflow is manual-only; it does not schedule refreshes.
+
 - `WORLD_BANK_FY2027.csv` — 218 country/economy records from the World Bank FY2027 country and lending groups workbook. The workbook's 48 aggregate/group rows are excluded. World Bank codes and economy names are preserved as published. `NOT_CLASSIFIED` is used for lending category where the source has no lending assignment.
 - `UNDP_HDR2026_HDI.csv` — 193 classified country/territory rows plus two rows explicitly shown by UNDP under “Other countries or territories” with no HDI value: Korea (Democratic People's Rep. of) and Monaco. Those two are recorded as `NOT_AVAILABLE`, not zero and not assigned an HDI category.
 - `POPULATION_VALIDATION_REPORT.json` — row counts, source SHA-256 values, source references and scope controls.
