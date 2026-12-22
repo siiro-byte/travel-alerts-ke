@@ -29,3 +29,9 @@
 - Corrected stale documentation that incorrectly described the already-published World Bank and UNDP CSV snapshots as pending publication.
 - Updated M49 capture instructions to make repository import conditional on written permission or a documented alternative lawful basis.
 - No M49 data was imported, no master register was populated, and no IMF data was downloaded.
+
+## 2026-12-22 — World Bank-only register staging
+- Added `data/WORLD_BANK_REGISTER_STAGE_FY2027.csv` with 218 World Bank economy records and unique World Bank codes.
+- Preserved the source's economy names, World Bank regional assignments, FY2027 income groups and lending categories.
+- Left ISO, UN M49, IMF and UNDP fields blank; no cross-source name matching or identifier inference was performed.
+- Marked every row `SOURCE_SPECIFIC_ONLY`. This is a staging extract, not a completed or comprehensive country/area master register.
