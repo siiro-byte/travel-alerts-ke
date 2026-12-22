@@ -2,7 +2,7 @@
 
 ## Geographic classification: UN M49
 
-Use the UN Statistics Division's Standard Country or Area Codes for Statistical Use (M49) as the intended canonical geographic hierarchy, subject to a verified permission basis for copying or deriving its contents into this repository:
+Use the UN Statistics Division's Standard Country or Area Codes for Statistical Use (M49) as the intended canonical geographic hierarchy, subject to a documented reuse basis before copying or deriving its contents into this repository:
 
 - World
 - Region
@@ -16,7 +16,7 @@ Official source: https://unstats.un.org/unsd/methodology/M49/
 Detailed table: https://unstats.un.org/unsd/methodology/m49/overview/
 UN website terms: https://www.un.org/en/about-us/terms-of-use/
 
-**Repository reuse status:** M49 is currently an external live reference only. No M49 names, codes, geographic groupings or derived mapping have been copied into the repository. The UN website terms restrict redistribution and derivative works absent permission, unless specific material terms state otherwise. A written permission request is prepared in [UN_M49_PERMISSION_REQUEST.md](UN_M49_PERMISSION_REQUEST.md), but has not been sent and no permission has been granted. Do not import, scrape, cache, transform or redistribute M49 data until written permission or a documented alternative lawful basis is approved.
+**Repository reuse status:** M49 is currently an external live reference only. No M49 names, codes, geographic groupings or derived mapping have been copied into the repository. No email permission request is planned. Before any M49-derived content is imported, cached, transformed or redistributed, document the applicable dataset-specific reuse terms and verify that they cover the intended repository and use. If this cannot be established, retain M49 as an external reference or select another independently licensed geographic reference after reviewing its coverage and terms.
 
 ## UN special groupings
 
@@ -26,7 +26,7 @@ Record these as independent multi-select flags, not as geographic regions or inc
 - Landlocked Developing Countries (LLDC)
 - Small Island Developing States (SIDS)
 
-The official M49 dataset identifies these groupings in its “Other groupings” fields. Membership is not mutually exclusive; a country may belong to more than one group. Import these fields only if the permission decision covers them.
+The official M49 dataset identifies these groupings in its “Other groupings” fields. Membership is not mutually exclusive; a country may belong to more than one group. Import these fields only if the documented reuse basis covers them.
 
 ## Important terminology rule
 
@@ -34,7 +34,7 @@ Do not describe M49 as maintaining a universal developed-country/developing-coun
 
 UN explanation: https://unstats.un.org/unsd/methodology/m49/
 
-## Data capture — conditional on permission
+## Data capture — conditional on reuse review
 
 If written permission or another documented lawful basis authorises repository use, retain: official short name as shown by UNTERM/M49; M49 code as a three-character string; ISO alpha-2 and alpha-3 codes; region, subregion and intermediate region; LDC/LLDC/SIDS flags; exact source URL; retrieval date; source snapshot/version; and required attribution and licence notice.
 

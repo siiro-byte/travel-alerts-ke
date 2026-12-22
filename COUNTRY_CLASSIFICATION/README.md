@@ -1,6 +1,6 @@
 # Global Country Classification System
 
-**Status:** World Bank FY2027 and UNDP HDR 2026 source-specific CSV snapshots are committed to the repository and were verified on `main`. The combined country/area register remains unpopulated. UN M49 redistribution is on hold pending written permission or an approved alternative reference strategy; IMF WEO bulk extraction remains on hold pending explicit permission.
+**Status:** World Bank FY2027 and UNDP HDR 2026 source-specific CSV snapshots are committed to the repository and were verified on `main`. The combined country/area register remains unpopulated. M49 remains an external reference pending a documented source-specific reuse assessment; IMF WEO bulk extraction remains on hold pending confirmation of applicable reuse conditions.
 **Owner:** Travel Alerts.ke
 **Scope:** All countries and territories relevant to global travel research.
 **Reference snapshot:** 22 December 2026
@@ -24,7 +24,6 @@ Provide a consistent, source-traceable country and territory reference layer for
 - `RESEARCH_INTEGRATION.md` — how research uses these fields.
 - `CLASSIFICATION_SOURCES.md` — authoritative source register and reference vintages.
 - `DATA_REUSE_AUDIT.md` — source-specific reuse decisions and outstanding permission gates.
-- `UN_M49_PERMISSION_REQUEST.md` — prepared request for written permission; not yet sent.
 - `UPDATE_LOG.md` — change history and data-population status.
 
 ## Core design rules
@@ -39,12 +38,12 @@ Provide a consistent, source-traceable country and territory reference layer for
 ## Data status and limitations
 The repository contains independent source-specific snapshots for 218 World Bank economies and 193 UNDP HDI-classified rows, plus two explicit UNDP unavailable records. These files are published and remain separate. The canonical master register has **not** been populated or validated for every country/area. A separate 218-row World Bank-only staging extract is available; it deliberately leaves ISO/M49, IMF and UNDP fields blank rather than inferring identifiers or joining on names. IMF, World Bank and UNDP classifications have different coverage universes; some entities may be absent or named differently. Do not infer a cross-source match from similar names.
 
-No M49-derived rows, names, codes or geography have been copied into the repository. The M49 table is currently an external official reference only. The prepared permission request asks UNSD to clarify whether public repository storage, redistribution, derivative mapping, automated retrieval and potential commercial use are authorised. Do not import or redistribute M49-derived content until written permission or a documented alternative legal basis is approved.
+M49 remains an external official reference. No M49-derived rows, names, codes or geography have been copied into the repository. No email permission request is planned. Before any M49 content is copied, cached, transformed or redistributed, document the applicable dataset-specific reuse terms and confirm that they cover the intended repository and use. If that cannot be established, keep M49 as a linked external reference or select another independently licensed geographic reference after reviewing its coverage and terms.
 
 The source-specific snapshots contain no M49-derived identifiers and no cross-source name joins. Do not manufacture a value to fill a gap.
 
 ## Update cadence
-- UN M49: check for changes at each scheduled quarterly register review and before major scope expansion, subject to the approved reuse method.
+- UN M49: check for changes at each scheduled quarterly register review and before major scope expansion; keep the source as an external reference unless a compliant reuse method is documented.
 - IMF WEO: refresh when a new April or October WEO vintage is released, only after applicable permission conditions are met.
 - World Bank income groups: refresh each 1 July fiscal-year release.
 - UNDP HDI: refresh on each Human Development Report/data release.

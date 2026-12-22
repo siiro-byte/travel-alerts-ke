@@ -35,3 +35,9 @@
 - Preserved the source's economy names, World Bank regional assignments, FY2027 income groups and lending categories.
 - Left ISO, UN M49, IMF and UNDP fields blank; no cross-source name matching or identifier inference was performed.
 - Marked every row `SOURCE_SPECIFIC_ONLY`. This is a staging extract, not a completed or comprehensive country/area master register.
+
+## 2026-12-22 — Retire M49 email permission request workflow
+- Removed the unsent draft permission request and references to sending it.
+- Recorded that no email request will be pursued.
+- Retained the source-reuse compliance gate: no M49-derived content is to be copied, cached, transformed or redistributed until the applicable reuse terms are documented for the intended repository use.
+- M49 remains an external reference; this change does not assert that its data are unrestricted for redistribution.
