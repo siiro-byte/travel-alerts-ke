@@ -1961,3 +1961,7 @@ The mandatory research rules (official, industry and legislative updates; parks 
 
 **Verification date:** 22 December 2026 EAT.  
 **Batch 12 status:** PARTIAL — verified official travel, immigration, civil-protection, port, weather and aeronautical source routes for selected jurisdictions; operational feeds, local media and several authority categories remain open.
+## Police, organized-crime & ongoing terrorism monitoring (23 December 2026)
+- Primary security channels: National police forces, traffic/highway police directorates, border/port security agencies, and official foreign-mission/consular security notices (supplemented by independent domestic newsrooms).
+- Organized-crime & terrorism signals: Kidnapping/extortion corridors, illegal roadblocks, smuggling/interdiction operations affecting ports or crossings, active counter-terrorism alerts, curfews, and embassy/consulate closures or suspension windows.
+- Verification rule: Confirm jurisdiction, affected corridors/locations, event/effective date, and current status (Active, Ongoing/Reference, Resolved) before drafting or publishing; keep uncorroborated social leads out of Confirmed tiers.
