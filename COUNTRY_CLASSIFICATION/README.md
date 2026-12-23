@@ -13,7 +13,7 @@ Provide a consistent, source-traceable country and territory reference layer for
 - `REGISTER_SCHEMA.md`, `ENTITY_TYPES.md`, `RELATIONSHIP_RULES.md` and `CROSSWALK_RULES.md` — entity model and mapping rules.
 - `scripts/validate_country_entity_register.py` and `tests/test_country_entity_register.py` — structural and referential-integrity validation.
 - `scripts/build_source_crosswalk_candidates.py` — review-only WB/UNDP candidate generation; it does not verify or promote mappings.
-- `scripts/build_entity_review_queue.py` and `ENTITY_REVIEW_QUEUE.md` — unresolved/ambiguous entity worklist and manual review rules.
+- `scripts/build_entity_review_queue.py` and `ENTITY_REVIEW_QUEUE.md` — unresolved/ambiguous entity worklist and manual review rules.\n- `ENTITY_REVIEW_DECISIONS_2026-12-23.md` — first evidence-backed review of parent/component cases and the Channel Islands statistical composite; no production mappings promoted.
 - `MASTER_COUNTRY_REGISTER_TEMPLATE.csv` — legacy flat template retained for compatibility; the new relational model supersedes it for future population.
 - `data/WORLD_BANK_FY2027.csv` — published source-specific World Bank snapshot (218 economies).
 - `data/WORLD_BANK_REGISTER_STAGE_FY2027.csv` — 218-row staging extract using only World Bank-cleared fields; not the canonical master register.
