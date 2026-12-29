@@ -22,7 +22,7 @@ UNDP recalculates the HDI series annually. Values and rankings from different HD
 
 ## Scope limits
 - No UN M49 rows, names, codes or geography were copied or derived into these files. M49 remains an external reference pending written permission or an approved alternative reuse strategy.
-- No cross-source country-name matching was performed. In particular, do not join the UNDP names to World Bank codes without a separately documented, reviewed mapping.
+- Review-only cross-source matching candidates have been generated in temporary staging; none are verified and no production joins are made. Do not join UNDP names to World Bank codes without a separately documented, reviewed mapping.
 - These files do not populate `MASTER_COUNTRY_REGISTER_TEMPLATE.csv`.
 - IMF WEO bulk data is excluded pending explicit permission for automated bulk retrieval and confirmation of reuse conditions.
 - World Bank “country/economy” and UNDP “country” labels do not determine sovereignty or political status.

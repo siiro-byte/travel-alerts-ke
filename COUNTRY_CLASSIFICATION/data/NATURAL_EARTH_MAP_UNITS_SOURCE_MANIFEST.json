@@ -1,0 +1,40 @@
+{
+  "publisher": "Natural Earth",
+  "repository": "https://github.com/nvkelso/natural-earth-vector",
+  "tag": "v5.1.1",
+  "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+  "layer": "10m_cultural/ne_10m_admin_0_map_units",
+  "expected_feature_count": 298,
+  "integrity_method": "Git object SHA-1: SHA1('blob ' + decimal byte length + NUL + raw file bytes); byte lengths are pinned.",
+  "files": {
+    "ne_10m_admin_0_map_units.README.html": {
+      "git_blob_sha1": "942c663309c66fa613c0f4616ab867524674fbe9",
+      "bytes": 92821
+    },
+    "ne_10m_admin_0_map_units.VERSION.txt": {
+      "git_blob_sha1": "ac14c3dfaa865ea332c62348d1bca867bdbbd1cf",
+      "bytes": 6
+    },
+    "ne_10m_admin_0_map_units.cpg": {
+      "git_blob_sha1": "3ad133c048f2189041151425a73485649e6c32c0",
+      "bytes": 5
+    },
+    "ne_10m_admin_0_map_units.dbf": {
+      "git_blob_sha1": "d4cdfae2ad126ca34dc3e6a2aa6027cf5c6a15c7",
+      "bytes": 1124400
+    },
+    "ne_10m_admin_0_map_units.prj": {
+      "git_blob_sha1": "f45cbadf0074d8b7b2669559a93bc50bb95f82d4",
+      "bytes": 145
+    },
+    "ne_10m_admin_0_map_units.shp": {
+      "git_blob_sha1": "2af840c84a4a36d15cea949537fadb29fb1a28af",
+      "bytes": 8878092
+    },
+    "ne_10m_admin_0_map_units.shx": {
+      "git_blob_sha1": "2e24dcd3d92f1827ac811aa84921eaf6c34b3589",
+      "bytes": 2484
+    }
+  },
+  "classification_policy": "Imported map units remain UNDETERMINED_PENDING_REVIEW, PENDING_REVIEW and REVIEW_REQUIRED. No sovereignty or legal-status inference; no World Bank, UNDP, UN M49 or IMF joins."
+}
