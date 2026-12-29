@@ -1965,3 +1965,38 @@ The mandatory research rules (official, industry and legislative updates; parks 
 - Primary security channels: National police forces, traffic/highway police directorates, border/port security agencies, and official foreign-mission/consular security notices (supplemented by independent domestic newsrooms).
 - Organized-crime & terrorism signals: Kidnapping/extortion corridors, illegal roadblocks, smuggling/interdiction operations affecting ports or crossings, active counter-terrorism alerts, curfews, and embassy/consulate closures or suspension windows.
 - Verification rule: Confirm jurisdiction, affected corridors/locations, event/effective date, and current status (Active, Ongoing/Reference, Resolved) before drafting or publishing; keep uncorroborated social leads out of Confirmed tiers.
+
+
+## Regulatory source directory — initial Tanzania Mainland and Zanzibar entries (29 December 2026)
+
+This is a source-discovery directory, not a statement that every listed authority has a complete or current alert feed. Verify the specific instrument, legal stage and page before relying on a rule. Keep Mainland Tanzania and Zanzibar distinct. URLs below were found on official institutional domains during the 29 Dec 2026 regulatory-source discovery pass; access to individual pages and feeds must be recorded at each use.
+
+### Zanzibar — separate jurisdictional source set
+
+| Authority / source | Official link | Regulatory remit / use | Verification note |
+|---|---|---|---|
+| Zanzibar House of Representatives | https://zanzibarassembly.go.tz/ | Zanzibar legislation, bills and assembly records; verify the final instrument and its legislative stage. | Official assembly domain surfaced with Zanzibar tourism legislation; inspect the exact Act and current amendments for each claim. |
+| Zanzibar Commission for Tourism (ZCT) | https://zct.co.tz/ | Tourism business licensing, registration, inspection, tourism activities and operator compliance. | Official commission portal surfaced with online licensing and tourism activity registration; verify exact licence conditions and current notices. |
+| Zanzibar Ministry of Tourism and Heritage — Tourism Commission institutional page | https://utaliismz.go.tz/administration/instituions/zanzibar-tourism-commission | Official description of the Commission's statutory remit and institutional relationship. | Official ministry page; use as institutional context, not as a substitute for the underlying law or current licence notice. |
+| Zanzibar Revenue Authority (ZRA) — Seaport Service Charge | https://zanrevenue.org/tax/seaport-service-charge | Passenger seaport charges, exemptions and applicable Port Service Charge Act. | Official ZRA page; confirm the current schedule and any later Gazette amendments before quoting rates. |
+| Zanzibar Revenue Authority (ZRA) — Infrastructure Tax | https://www.zanrevenue.org/tax/category/seaport-service-charge | Official tax-category page that describes infrastructure tax and applicable consolidated legislation. | Official ZRA domain; use the direct Infrastructure Tax page/document linked from the authority when validating hotel rates. |
+| Zanzibar Revenue Authority — consolidated Port Service Charge Act | https://www.zanrevenue.org/uploads/THE_PORT_SERVICE_CHARGE_ACT_No._2_of_1999_consolidated_2024.pdf | Primary legal text and schedule for port passenger charges and exemptions. | Official authority-hosted instrument; verify any later schedule or Gazette amendment. |
+| Zanzibar Revenue Authority — consolidated Infrastructure Tax Act | https://www.zanrevenue.org/uploads/THE_INFRASTRUCTURE_TAX_2015_consolidated_2025.pdf | Primary legal text and schedule for hotel infrastructure tax and related charges. | Official authority-hosted instrument; check amendment notes and exact applicable rate category. |
+| Zanzibar inbound travel insurance authority / insurer | PENDING VERIFICATION | Verify whether any inbound insurance requirement is in force, its legal basis, issuing insurer, coverage, entry-point scope and exemptions. | Do not treat a Bill or external travel-advice summary as proof of an operative requirement. Locate final law, Gazette/commencement and official implementation instructions first. |
+| Zanzibar tourism/insurance legal notices and current Gazette collection | PENDING VERIFICATION | Amendments, commencement notices, licence conditions, insurance rules and enforcement notices. | Discover and verify the exact official publication route; do not infer completeness from the sources above. |
+
+### Tanzania Mainland / United Republic — separate source set
+
+| Authority / source | Official link | Regulatory remit / use | Verification note |
+|---|---|---|---|
+| National Assembly of Tanzania | https://www.parliament.go.tz/ | Bills, parliamentary proceedings and passage status. | Parliamentary source; a bill or passed text is not by itself proof of assent, Gazette publication or commencement. |
+| Office of the Attorney General — OAGMIS Acts portal | https://oagmis.oag.go.tz/portal/acts | Enacted Acts and enactment numbers/publication dates. | Official legal portal; check the full Act, amendments and commencement provision. |
+| Judiciary of Tanzania — e-Maktaba | https://emaktaba.judiciary.go.tz/ | Judgments, legislation and Government Gazette collections. | Official judiciary legal-information portal; verify original Gazette or judgment text and dates. |
+| Tanzania Immigration Services Department | https://www.immigration.go.tz/ | Visa, entry, residence and immigration requirements. | Official authority portal; check nationality, visa class, entry point, exemptions and current notices. |
+| Tanzania Civil Aviation Authority (TCAA) | https://tcaa.go.tz/ | Civil aviation legislation, licensing, safety, air services and aviation regulations. | Official regulator; use for regulatory remit and original notices, while airport/operator sources establish operational status. |
+| Tanzania Insurance Regulatory Authority | PENDING VERIFICATION | Insurance legislation, insurer authorisation and any inbound travel-insurance implementation. | Confirm official portal and current instrument before relying on insurance guidance. |
+| Tanzania Tourism Board / Mainland tourism licensing authority | PENDING VERIFICATION | Mainland tourism promotion, licensing and operator regulation; distinguish board promotion from regulator powers. | Identify the exact competent ministry/regulator and current licensing authority before use. |
+| Government Gazette / official publication access | PENDING VERIFICATION | Gazette supplements, subsidiary legislation, commencement notices and amendments. | Use OAGMIS and e-Maktaba as discovery routes; verify the official Gazette issue and publication reference. |
+
+**Maintenance rule:** when a country research pass identifies a missing gazette, parliament, revenue authority, immigration, tourism regulator or sector regulator, add it only after opening the official source and recording the exact URL, language, remit, access result and EAT verification date. Do not mark a source verified solely from a search snippet. Do not claim all regulations are covered because a general government portal is listed.
+
