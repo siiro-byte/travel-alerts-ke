@@ -65,6 +65,7 @@ def assess_country_coverage(records):
                 status in SATISFYING_STATUSES
                 and role == "PRIMARY"
                 and checked
+                and (status != "FINDING_RECORDED" or evidence_id)
                 and source_url
                 and source_name
             ):
@@ -138,6 +139,19 @@ class ResearchCoverageTests(unittest.TestCase):
             "checked_at_eat": "2026-12-29 10:00 EAT",
             "source_url": "https://example.invalid/authority",
             "source_name": "Synthetic authority",
+        }]
+        result = assess_country_coverage(records)
+        self.assertEqual(result["status"], "PARTIAL_COVERAGE")
+
+    def test_finding_without_evidence_record_cannot_complete_category(self):
+        records = [{
+            "category": "aviation_airports_airlines",
+            "check_status": "FINDING_RECORDED",
+            "source_role": "PRIMARY",
+            "checked_at_eat": "2026-12-29 10:00 EAT",
+            "source_url": "https://example.invalid/authority",
+            "source_name": "Synthetic authority",
+            "evidence_id": "",
         }]
         result = assess_country_coverage(records)
         self.assertEqual(result["status"], "PARTIAL_COVERAGE")
