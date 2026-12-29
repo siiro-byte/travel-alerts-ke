@@ -25,6 +25,7 @@ REQUIRED_CATEGORIES = {
     "security_safety_incidents",
     "weather_environment_disasters",
     "health_public_health",
+    "cultural_events_festivals_major_gatherings",
     "previous_coverage_reconciliation",
 }
 SATISFYING_STATUSES = {"CHECKED_NO_ALERT", "FINDING_RECORDED"}
@@ -102,7 +103,7 @@ class ResearchCoverageTests(unittest.TestCase):
         result = assess_country_coverage([])
         self.assertEqual(result["status"], "PARTIAL_COVERAGE")
         self.assertEqual(result["complete_categories"], 0)
-        self.assertEqual(result["required_categories"], 12)
+        self.assertEqual(result["required_categories"], 13)
 
     def test_secondary_source_cannot_complete_category(self):
         records = [{
@@ -168,7 +169,7 @@ class ResearchCoverageTests(unittest.TestCase):
         } for category in REQUIRED_CATEGORIES]
         result = assess_country_coverage(records)
         self.assertEqual(result["status"], "COVERAGE_COMPLETE")
-        self.assertEqual(result["complete_categories"], 12)
+        self.assertEqual(result["complete_categories"], 13)
         self.assertEqual(result["gaps"], [])
 
     def test_not_applicable_requires_reason(self):
