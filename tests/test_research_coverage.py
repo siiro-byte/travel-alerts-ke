@@ -51,6 +51,7 @@ def assess_country_coverage(records):
             status = record.get("check_status", "")
             role = record.get("source_role", "")
             checked = record.get("checked_at_eat", "").strip()
+            evidence_id = record.get("evidence_id", "").strip()
             source_url = record.get("source_url", "").strip()
             source_name = record.get("source_name", "").strip()
 
