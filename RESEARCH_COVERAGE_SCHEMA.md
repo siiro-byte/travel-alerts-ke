@@ -28,7 +28,8 @@ Use one coverage record for each category in every country/jurisdiction in scope
 9. `security_safety_incidents`
 10. `weather_environment_disasters`
 11. `health_public_health`
-12. `previous_coverage_reconciliation`
+12. `cultural_events_festivals_major_gatherings`
+13. `previous_coverage_reconciliation`
 
 Split a category into multiple jurisdiction-specific records where legal or operational jurisdiction differs. In particular, Zanzibar and Mainland Tanzania must never be treated as one legal jurisdiction.
 
